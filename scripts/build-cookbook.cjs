@@ -22,7 +22,7 @@ function portions(paths){
   const next=Math.max(t.l,Math.min(t.h,prev+delta/(t.penalty+c.reduce((s,k)=>s+k*k,0))));
   a[t.n]=next;for(let i=0;i<3;i++)v[i]+=(next-prev)*c[i];
  }
- for(const t of slots)t.meal.a[t.n]=Math.round(t.meal.a[t.n]*10)/10;
+ for(const t of slots)t.meal.a[t.n]=Math.round(t.meal.a[t.n]);
  return meals;
 }
 for(const w of weeks)for(const d of w.days)d.meals=portions(d.paths);
@@ -31,8 +31,14 @@ for(const w of weeks)for(const d of w.days)d.meals=portions(d.paths);
 const files={};
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=x=>new Intl.NumberFormat("en-US",{maximumFractionDigits:1}).format(x);
-const kcal=(m,b=0)=>m[0]*4+m[1]*4+m[2]*9+b;
-const line=(m,b=0)=>[Math.round(kcal(m,b)).toLocaleString("en-US")+" kcal",...m.map((v,i)=>fmt(v)+" g "+["protein","carbs","fat"][i])].join(" · ");
+function nutrients(a) {
+  return Object.entries(a).reduce((sum, [name, grams]) =>
+    sum.map((value, i) => value + items[name].extra[i] * grams), [0,0,0,0]);
+}
+function nutritionLine(m, extra) {
+  const [energy, fiber, sodium, saturated] = extra;
+  return [Math.round(energy).toLocaleString("en-US")+" kcal",fmt(m[0])+" g protein",fmt(m[1])+" g carbs",fmt(m[2])+" g fat",fmt(fiber)+" g fiber",Math.round(sodium)+" mg sodium",fmt(saturated)+" g saturated fat"].join(" · ");
+}
 const amount=(n,q)=>fmt(q)+" "+(items[n].u==="bottle"?(q===1?"bottle":"bottles"):items[n].u)+" "+n;
 const grams=(n,q)=>fmt(q)+" "+(items[n].u==="bottle"?(q===1?"bottle":"bottles"):items[n].u);
 const list=a=>Object.entries(a).map(([n,q])=>amount(n,q));
@@ -42,7 +48,7 @@ const safety="https://www.foodsafety.gov/food-safety-charts/safe-minimum-interna
 const imgs = source.images;
 const oldCSS = source.css;
 files["cookbook.css"]=oldCSS+`
-:root{color-scheme:light}a{color:inherit}nav{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}nav a,header a,.button,button{min-height:44px;display:inline-flex;align-items:center}button{font:inherit;cursor:pointer;background:#304b37;color:white;border:0;border-radius:30px;padding:8px 16px}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}img{display:block;max-width:100%}figure{margin:0 0 1.5rem}figure img{width:min(100%,650px);max-height:365px;object-fit:cover;border-radius:12px}figcaption{font-size:.85rem;margin-top:.3rem}li+li{margin-top:.3em}.steps li+li{margin-top:.8em}summary{min-height:44px}h1{overflow-wrap:anywhere}.market-row{border-top:1px solid #dedace;padding:12px 0}.market-row:first-of-type{border-top:0}.market-row label{display:flex;align-items:center;gap:.65rem;min-height:44px}.market-row input{width:20px;height:20px;flex:none;accent-color:#304b37}.market-row input:checked+span{text-decoration:line-through;color:#64705f}.market-meta{margin:0 0 0 2.1rem}.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}time{white-space:nowrap}[hidden]{display:none!important}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #a15827;outline-offset:3px} @media(max-width:480px){main,header{padding:16px}details,.card{padding:14px}h2{font-size:29px}ul,ol{padding-left:1.4em}}`;
+:root{color-scheme:light}body{overflow-wrap:anywhere}summary small{display:block;letter-spacing:0;text-transform:none;font-weight:400;line-height:1.6}input[data-extra-shake]{width:22px;height:22px;vertical-align:middle;accent-color:#304b37}input[type=number]{max-width:9rem;margin:.3rem}main>figure img{width:min(100%,510px);height:auto;max-height:none}.card img{aspect-ratio:1;object-fit:cover}a{color:inherit}nav{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}nav a,header a,.button,button{min-height:44px;display:inline-flex;align-items:center}button{font:inherit;cursor:pointer;background:#304b37;color:white;border:0;border-radius:30px;padding:8px 16px}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}img{display:block;max-width:100%}figure{margin:0 0 1.5rem}figure img{width:min(100%,650px);max-height:365px;object-fit:cover;border-radius:12px}figcaption{font-size:.85rem;margin-top:.3rem}li+li{margin-top:.3em}.steps li+li{margin-top:.8em}summary{min-height:44px}h1{overflow-wrap:anywhere}.market-row{border-top:1px solid #dedace;padding:12px 0}.market-row:first-of-type{border-top:0}.market-row label{display:flex;align-items:center;gap:.65rem;min-height:44px}.market-row input{width:20px;height:20px;flex:none;accent-color:#304b37}.market-row input:checked+span{text-decoration:line-through;color:#64705f}.market-meta{margin:0 0 0 2.1rem}.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}time{white-space:nowrap}[hidden]{display:none!important}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #a15827;outline-offset:3px} @media(max-width:480px){main,header{padding:16px}details,.card{padding:14px}h2{font-size:29px}ul,ol{padding-left:1.4em}}`;
 files["cookbook.js"]=`
 function readChecked(key) {
   try { return localStorage.getItem(key) === "1"; } catch { return false; }
@@ -112,7 +118,7 @@ if (plan && market) {
     field.min = "0";
     field.step = name === product ? "1" : "0.1";
     field.value = inventory[name] || 0;
-    label.append(name + (name === product ? " (bottles) " : " (g) "), field);
+    label.append(name + (name === product ? " (bottles) " : " (" + (item.unit || "g") + ") "), field);
     label.style.display = "block";
     field.addEventListener("change", () => {
       const entered = Math.max(0, Number(field.value) || 0);
@@ -158,7 +164,7 @@ if (plan && market) {
     for (const row of market.querySelectorAll("[data-product]")) {
       const name = row.dataset.product;
       const {need, own, buy, left, cost, item} = current.get(name);
-      const unit = name === product ? " bottles" : " g";
+      const unit = name === product ? " bottles" : " " + (item.unit || "g");
       row.querySelector("[data-need]").textContent = qty(need) + unit + " needed";
       row.querySelector("[data-purchase]").textContent =
         (item.url ? (buy ? buy + " × " + item.size + " · " + money(item.price) + " each · " + money(cost) : "Use pantry stock") : "Buy separately") +
@@ -168,8 +174,8 @@ if (plan && market) {
     market.querySelector("[data-cost]").textContent = "Estimated week " + money(weekly) + " · through Week " + week + " " + money(cumulative);
     for (const total of document.querySelectorAll("[data-nutrition]")) {
       const base = JSON.parse(total.dataset.nutrition);
-      const extra = shakes[base[0]] ? [160,30,3,3] : [0,0,0,0];
-      total.textContent = base.slice(1).map((value,i) => (i === 0 ? Math.round(value + extra[i]).toLocaleString("en-US") : qty(value + extra[i])) + [" kcal"," g protein"," g carbs"," g fat"][i]).join(" · ");
+      const extra = shakes[base[0]] ? [160,30,3,3,1,230,0.5] : [0,0,0,0,0,0,0];
+      total.textContent = base.slice(1).map((value,i) => (i === 0 || i === 5 ? Math.round(value + extra[i]).toLocaleString("en-US") : qty(value + extra[i])) + [" kcal"," g protein"," g carbs"," g fat"," g fiber"," mg sodium"," g saturated fat"][i]).join(" · ");
     }
   }
   render();
@@ -227,15 +233,28 @@ function storage(path) {
     (cold ? "Keep cut produce and yogurt refrigerated. Assemble this snack just before eating." :
     "Freeze cooked portions you will not eat within that window. Leave fresh greens and yogurt sauces out of the freezer. Thaw in the refrigerator and heat cooked leftovers to 165°F (74°C) before adding fresh toppings.");
 }
+function toolsFor(path, steps) {
+  const text = steps.join(" ").toLowerCase();
+  const equipment = ["kitchen scale"];
+  if (path === "w1-drinks.html") return "Coffee maker, measuring cup, glass and spoon";
+  equipment.push("knife", "cutting board", "bowl");
+  if (/skillet|sear|sauté|brown chicken|patties/.test(text)) equipment.push("skillet and spatula");
+  if (/oven|roast|broil/.test(text)) equipment.push("oven and rimmed baking sheet");
+  if (/rice|pasta|oats/.test(text)) equipment.push("saucepan with lid");
+  if (/skewer/.test(text)) equipment.push("metal skewers");
+  if (/toast the bread|toast bread/.test(text)) equipment.push("toaster");
+  if (/°f/.test(text)) equipment.push("food thermometer");
+  return equipment.join(", ");
+}
 const rawHint='Weigh meat raw, eggs without shells, chickpeas drained, and grains and pasta dry. Weigh fruits and vegetables after trimming.';
 function recipe(path,a,output=path,week=null){
  const {n,s}=r[path];const rel=output.includes("/")?"../":"";
  const m=macros(a), b=a["H-E-B 30g Protein Nutritional Shake, Vanilla"]||0;
  const [prep,cook]=times[path.replace(".html","")];
- const schema={"@context":"https://schema.org","@type":"Recipe",name:n,url:origin+output,description:n+", one measured serving from Deonte’s Mediterranean Kitchen.",author:{"@type":"Organization",name:"Deonte’s Mediterranean Kitchen"},recipeYield:"1 serving",recipeCuisine:"Mediterranean",prepTime:"PT"+prep+"M",cookTime:"PT"+cook+"M",totalTime:"PT"+(prep+cook)+"M",recipeIngredient:list(a),recipeInstructions:s.map((step,i)=>({"@type":"HowToStep",position:i+1,text:step})),nutrition:{"@type":"NutritionInformation",calories:Math.round(kcal(m,b))+" calories",proteinContent:fmt(m[0])+" g",carbohydrateContent:fmt(m[1])+" g",fatContent:fmt(m[2])+" g"}};
+ const schema={"@context":"https://schema.org","@type":"Recipe",name:n,url:origin+output,description:n+", one measured serving from Deonte’s Mediterranean Kitchen.",author:{"@type":"Organization",name:"Deonte’s Mediterranean Kitchen"},recipeYield:"1 serving",recipeCuisine:"Mediterranean",prepTime:"PT"+prep+"M",cookTime:"PT"+cook+"M",totalTime:"PT"+(prep+cook)+"M",recipeIngredient:list(a),recipeInstructions:s.map((step,i)=>({"@type":"HowToStep",position:i+1,text:step})),nutrition:{"@type":"NutritionInformation",calories:Math.round(nutrients(a)[0])+" calories",proteinContent:fmt(m[0])+" g",carbohydrateContent:fmt(m[1])+" g",fatContent:fmt(m[2])+" g",fiberContent:fmt(nutrients(a)[1])+" g",sodiumContent:Math.round(nutrients(a)[2])+" mg",saturatedFatContent:fmt(nutrients(a)[3])+" g"}};
  if(imgs[path])schema.image=[imgs[path].local ? origin+imgs[path].u : imgs[path].u];
  const link=week?"week"+week+".html":"recipe-library.html";
- return page(n,'<main>'+nav(rel,link,'<a href="'+rel+'recipe-library.html">Recipe library</a>')+'<h1>'+esc(n)+'</h1><p>1 serving · '+prep+' min prep · '+cook+' min cook · '+(prep+cook)+' min total · '+esc(line(m,b))+'</p>'+photo(path,rel,true)+'<section class="card"><h2>Ingredients</h2><p class="muted">'+rawHint+'</p><ul>'+list(a).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></section><section class="card"><h2>Cooking instructions</h2><ol class="steps">'+s.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ol></section><section class="card"><h2>Meal prep and storage</h2><p>'+esc(storage(path))+'</p><a href="'+storageSource+'">Food storage guidance</a></section>'+(b?'<p>Optional second bottle: +160 kcal · 30 g protein · 3 g carbs · 3 g fat.</p>':'<p class="muted">Use a food thermometer for meat and egg dishes. <a href="'+safety+'">Safe cooking temperatures</a>.</p>')+'</main>',{schema,rel});
+ return page(n,'<main>'+nav(rel,link,'<a href="'+rel+'recipe-library.html">Recipe library</a>')+'<h1>'+esc(n)+'</h1><p>1 serving · '+prep+' min prep · '+cook+' min cook · '+(prep+cook)+' min total · '+esc(nutritionLine(m,nutrients(a)))+'</p>'+photo(path,rel,true)+'<section class="card"><h2>Equipment</h2><p>'+esc(toolsFor(path,s))+'</p><h2>Ingredients</h2><p class="muted">'+rawHint+'</p><ul>'+list(a).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></section><section class="card"><h2>Cooking instructions</h2><ol class="steps">'+s.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ol></section><section class="card"><h2>Meal prep and storage</h2><p>'+esc(storage(path))+'</p><a href="'+storageSource+'">Food storage guidance</a></section>'+(b?'<p>Optional second bottle: +160 kcal · 30 g protein · 3 g carbs · 3 g fat.</p>':'<p class="muted">Use a food thermometer for meat and egg dishes. <a href="'+safety+'">Safe cooking temperatures</a>.</p>')+'</main>',{schema,rel});
 }
 for(const p of Object.keys(r))files[p]=recipe(p,r[p].a);
 files["lemon-chicken.html"]=recipe("w1-lemon.html",r["w1-lemon.html"].a,"lemon-chicken.html");
@@ -284,11 +303,11 @@ for(const [wi,w] of weeks.entries()){
    const type=["Morning coffee","Breakfast","Lunch","Dinner","Snack","Snack"][mi];
    return {type,p,path,a};
   });
-  const m=total(d.meals);
-  baseData.push({week,date:d.date,meals,macros:m});
-  return '<details id="day-'+(di+1)+'"><summary>'+esc(d.label)+'<br><small data-nutrition="'+esc(JSON.stringify([d.date,kcal(m,1),...m]))+'">'+esc(line(m,1))+'</small></summary>'+meals.map(({type,p,path,a})=>'<article class="card"><h3>'+type+' · '+esc(r[p].n)+'</h3><p>'+esc(line(macros(a),a["H-E-B 30g Protein Nutritional Shake, Vanilla"]||0))+'</p><ul>'+list(a).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul><a href="'+path+'">Open recipe and steps</a></article>').join("")+'<p><label><input type="checkbox" data-extra-shake="'+d.date+'"> Optional second H-E-B shake</label> · adds 160 kcal, 30 g protein, 3 g carbs and 3 g fat.</p></details>';
+  const m=total(d.meals); const extra=d.meals.reduce((sum,meal)=>sum.map((x,i)=>x+nutrients(meal.a)[i]),[0,0,0,0]);
+  baseData.push({week,date:d.date,meals,macros:m,extra});
+  return '<details id="day-'+(di+1)+'"><summary>'+esc(d.label)+'<br><small data-nutrition="'+esc(JSON.stringify([d.date,extra[0],...m,...extra.slice(1)]))+'">'+esc(nutritionLine(m,extra))+'</small></summary>'+meals.map(({type,p,path,a})=>'<article class="card"><h3>'+type+' · '+esc(r[p].n)+'</h3><p>'+esc(nutritionLine(macros(a),nutrients(a)))+'</p><ul>'+list(a).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul><a href="'+path+'">Open recipe and steps</a></article>').join("")+'<p><label><input type="checkbox" data-extra-shake="'+d.date+'"> Optional second H-E-B shake</label> · adds 160 kcal, 30 g protein, 3 g carbs and 3 g fat.</p></details>';
  }).join("\n");
- files["week"+week+".html"]=page(w.name,'<main>'+nav("","index.html#calendar",'<a href="#market">Market</a>'+(week>1?'<a href="week'+(week-1)+'.html">Previous week</a>':'')+(week<12?'<a href="week'+(week+1)+'.html">Next week</a>':''))+'<h1>'+esc(w.name)+'</h1><p>'+esc(dates(w))+'</p><p>Daily targets: 2,400 kcal · 215 g protein · 228 g carbs · 70 g fat. The morning H-E-B vanilla shake is included. The second bottle is optional and shown separately.</p><p class="muted">Nutrition estimates use the listed ingredient weights and verified labels where available. Calories use 4/4/9 for foods and 160 kcal per H-E-B vanilla shake. Individual product labels and cooking losses can vary.</p>'+menu+marketRows(ingredients,week)+'<script src="shopping-data.js"></script></main>');
+ files["week"+week+".html"]=page(w.name,'<main>'+nav("","index.html#calendar",'<a href="#market">Market</a>'+(week>1?'<a href="week'+(week-1)+'.html">Previous week</a>':'')+(week<12?'<a href="week'+(week+1)+'.html">Next week</a>':''))+'<h1>'+esc(w.name)+'</h1><p>'+esc(dates(w))+'</p><p>Daily targets: 2,400 kcal · 215 g protein · 228 g carbs · 70 g fat. The morning H-E-B vanilla shake is included. The second bottle is optional and shown separately.</p><p class="muted">Nutrition estimates use the listed ingredient weights and verified labels where available. Calories come from food records and labels. <a href="nutrition.html">View nutrition sources and assumptions</a>. Individual product labels and cooking losses can vary.</p>'+menu+marketRows(ingredients,week)+'<script src="shopping-data.js"></script></main>');
 }
 const recipeCards=Object.entries(r).map(([p,{n}])=>'<article class="card" data-recipe="'+esc(n)+'">'+photo(p)+'<h3>'+esc(n)+'</h3><a class="button" href="'+p+'">View recipe</a></article>').join("\n");
 const searchbox='<label>Search recipes <input id="search" type="search" placeholder="Chicken, steak, breakfast…"></label>';
@@ -297,7 +316,8 @@ files["groceries.html"]=page("Weekly market",'<main>'+nav("","index.html#market"
 const calendar=weeks.map((w,i)=>'<details><summary>'+esc(w.name.replace(" kitchen",""))+' · '+esc(dates(w))+'</summary><div class="controls"><a class="button" href="week'+(i+1)+'.html">Open weekly menu</a><a href="week'+(i+1)+'.html#market">Grocery checklist</a></div></details>').join("\n");
 files["index.html"]=page("Deonte’s Mediterranean Kitchen",'<header><strong>DEONTE\'S KITCHEN</strong><a href="#today">Today</a><a href="#calendar">Calendar</a><a href="#recipes">Recipes</a><a href="#market">Market</a></header><main><div class="hero"><small>THE 12-WEEK COLLECTION · DEC 21 — MAR 14</small><h1>Deonte\'s<br>Mediterranean Kitchen</h1><p>Good food. Bold flavors. Your own kitchen.</p></div><figure class="card"><img src="assets/mediterranean-table.jpg" width="1050" height="700" alt="Lemon chicken with potatoes, a souvlaki rice bowl and a caprese sandwich"><figcaption>Mediterranean table · generated serving inspiration</figcaption></figure><section id="today"><h2>Daily menu</h2><div class="card"><p>Daily targets: 2,400 calories · 215 g protein · 228 g carbs · 70 g fat.</p><a class="button" data-today="'+esc(JSON.stringify(baseData.map(d=>d.date)))+'" href="week1.html#day-1">Start with Week 1</a></div></section><section id="calendar"><h2>Explore your weeks</h2>'+calendar+'</section><section id="recipes"><h2>Recipe library</h2>'+searchbox+'<div class="grid">'+recipeCards+'</div><p id="empty" hidden>No recipes match your search.</p></section><section id="market"><h2>The weekly market</h2><div class="card">'+picker("#market")+'</div></section></main>');
 files["shopping-data.js"]="window.cookbookShopping = "+JSON.stringify({catalog,markets:marketByWeek,days:weeks.map(w=>w.days.map(d=>d.date)),shake:"H-E-B 30g Protein Nutritional Shake, Vanilla"})+";\n";
-files["meal-plan.json"]=JSON.stringify({targets:{calories:2400,protein:215,carbohydrate:228,fat:70},units:["g protein","g carbohydrates","g fat"],items,catalog,days:baseData,markets:marketByWeek},null,1)+"\n";
+files["nutrition.html"]=page("Nutrition sources",'<main>'+nav("","index.html")+'<h1>Nutrition sources</h1><p>Values per listed reference quantity. Energy is in kcal, sodium in mg, other nutrients in grams. USDA values were checked through WhatYouEat. Generic foods approximate the varieties used. The herb blend uses dried thyme as a proxy. Dry spices are measured by weight. Meat is raw, produce is trimmed, rice and pasta are dry, and canned chickpeas are drained.</p>'+Object.entries(items).map(([name,item])=>'<article class="card"><h3>'+esc(name)+'</h3><p>'+item.basis+' '+item.u+' · '+esc(nutritionLine(item.values.slice(0,3),item.values.slice(3)))+'</p><a href="'+esc(item.source)+'">'+esc(item.reference)+'</a></article>').join("")+'</main>');
+files["meal-plan.json"]=JSON.stringify({targets:{calories:2400,protein:215,carbohydrate:228,fat:70},units:["g protein","g carbohydrates","g fat"],extraUnits:["kcal","g fiber","mg sodium","g saturated fat"],items,catalog,days:baseData,markets:marketByWeek},null,1)+"\n";
 
 const check = process.argv.includes("--check");
 let drift = false;

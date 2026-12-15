@@ -67,7 +67,7 @@ if (plan && market) {
     field.min = "0";
     field.step = name === product ? "1" : "0.1";
     field.value = inventory[name] || 0;
-    label.append(name + (name === product ? " (bottles) " : " (g) "), field);
+    label.append(name + (name === product ? " (bottles) " : " (" + (item.unit || "g") + ") "), field);
     label.style.display = "block";
     field.addEventListener("change", () => {
       const entered = Math.max(0, Number(field.value) || 0);
@@ -113,7 +113,7 @@ if (plan && market) {
     for (const row of market.querySelectorAll("[data-product]")) {
       const name = row.dataset.product;
       const {need, own, buy, left, cost, item} = current.get(name);
-      const unit = name === product ? " bottles" : " g";
+      const unit = name === product ? " bottles" : " " + (item.unit || "g");
       row.querySelector("[data-need]").textContent = qty(need) + unit + " needed";
       row.querySelector("[data-purchase]").textContent =
         (item.url ? (buy ? buy + " × " + item.size + " · " + money(item.price) + " each · " + money(cost) : "Use pantry stock") : "Buy separately") +
@@ -123,8 +123,8 @@ if (plan && market) {
     market.querySelector("[data-cost]").textContent = "Estimated week " + money(weekly) + " · through Week " + week + " " + money(cumulative);
     for (const total of document.querySelectorAll("[data-nutrition]")) {
       const base = JSON.parse(total.dataset.nutrition);
-      const extra = shakes[base[0]] ? [160,30,3,3] : [0,0,0,0];
-      total.textContent = base.slice(1).map((value,i) => (i === 0 ? Math.round(value + extra[i]).toLocaleString("en-US") : qty(value + extra[i])) + [" kcal"," g protein"," g carbs"," g fat"][i]).join(" · ");
+      const extra = shakes[base[0]] ? [160,30,3,3,1,230,0.5] : [0,0,0,0,0,0,0];
+      total.textContent = base.slice(1).map((value,i) => (i === 0 || i === 5 ? Math.round(value + extra[i]).toLocaleString("en-US") : qty(value + extra[i])) + [" kcal"," g protein"," g carbs"," g fat"," g fiber"," mg sodium"," g saturated fat"][i]).join(" · ");
     }
   }
   render();

@@ -1,11 +1,7 @@
 # Deonte’s Mediterranean Kitchen
 
-A static GitHub Pages cookbook with 12 weekly menus and 84 days. Edit the approved meal schedule, ingredient nutrition assumptions, recipe instructions and grocery catalog in `scripts/cookbook-source.json`. The build balances portions for each day, renders linked recipe servings with Schema.org Recipe markup, and totals the same ingredient amounts for the weekly market.
+Edit scripts/cookbook-source.json and run `node scripts/build-cookbook.cjs` to generate the static website. Run `node scripts/validate.cjs` to independently check recipe portions, nutrition and weekly shopping totals. The site uses no server-side code.
 
-Run `node scripts/build-cookbook.cjs` to regenerate the site or `node scripts/build-cookbook.cjs --check` to check the generated files. The site requires no server-side code. Grocery checkbox state is stored in the browser. Shelf-stable carryover assumes an empty pantry at Week 1 and purchases made as listed. Product prices are snapshots and do not include optional shakes, taxes, delivery or local inventory.
+See [nutrition sources](nutrition.html) for label and USDA references, reference portions and assumptions. The USDA records were checked through WhatYouEat. The herb blend uses a dried thyme proxy. Prices are December 15, 2026 snapshots for the Austin Lamar and Rundberg store. Items flagged as unavailable are included at their displayed price for budgeting. Variable weights, drained yields and sale prices can change the actual cost.
 
-## Verification and estimates
-
-Food images are AI-generated illustrations of the listed recipes. The nutrition source file links H-E-B labels used for 16 gram-based packaged foods, the bottled shake label, and USDA FoodData Central for raw boneless skinless chicken breast. Other ingredients retain reference estimates. Food calories are estimated from macros and the shake uses its 160 calorie label. Nutrition is not independently verified for every ingredient.
-
-Prices checked at Lamar and Rundberg H-E-B in Austin on December 15, 2026. The listed estimates include items flagged as unavailable. Yield assumptions for variable-weight products and drained ingredients remain estimates. Opening inventory and optional shake choices are browser-local. Opening inventory applies from Week 1, including to later weeks.
+Opening inventory, shopping progress and optional shake choices are stored in the current browser. Fresh products are budgeted weekly. The shopping estimate assumes listed packages are purchased and shelf-stable leftovers are kept.
