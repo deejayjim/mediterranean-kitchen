@@ -31,7 +31,7 @@ for(const w of weeks)for(const d of w.days)d.meals=portions(d.paths);
 const files={};
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=x=>new Intl.NumberFormat("en-US",{maximumFractionDigits:1}).format(x);
-const kcal=(m,b=0)=>m[0]*4+m[1]*4+m[2]*9-b*8.5;
+const kcal=(m,b=0)=>m[0]*4+m[1]*4+m[2]*9+b;
 const line=(m,b=0)=>[Math.round(kcal(m,b)).toLocaleString("en-US")+" kcal",...m.map((v,i)=>fmt(v)+" g "+["protein","carbs","fat"][i])].join(" · ");
 const amount=(n,q)=>fmt(q)+" "+(items[n].u==="bottle"?(q===1?"bottle":"bottles"):items[n].u)+" "+n;
 const grams=(n,q)=>fmt(q)+" "+(items[n].u==="bottle"?(q===1?"bottle":"bottles"):items[n].u);
@@ -132,12 +132,12 @@ const times={
 const rawHint='Weigh meat raw, eggs without shells, chickpeas drained, and grains and pasta dry. Weigh fruits and vegetables after trimming.';
 function recipe(path,a,output=path,week=null){
  const {n,s}=r[path];const rel=output.includes("/")?"../":"";
- const m=macros(a), b=a["Fairlife Nutrition Plan vanilla"]||0;
+ const m=macros(a), b=a["H-E-B 30g Protein Nutritional Shake, Vanilla"]||0;
  const [prep,cook]=times[path.replace(".html","")];
  const schema={"@context":"https://schema.org","@type":"Recipe",name:n,url:origin+output,description:n+", one measured serving from Deonte’s Mediterranean Kitchen.",author:{"@type":"Organization",name:"Deonte’s Mediterranean Kitchen"},recipeYield:"1 serving",recipeCuisine:"Mediterranean",prepTime:"PT"+prep+"M",cookTime:"PT"+cook+"M",totalTime:"PT"+(prep+cook)+"M",recipeIngredient:list(a),recipeInstructions:s.map((step,i)=>({"@type":"HowToStep",position:i+1,text:step})),nutrition:{"@type":"NutritionInformation",calories:Math.round(kcal(m,b))+" calories",proteinContent:fmt(m[0])+" g",carbohydrateContent:fmt(m[1])+" g",fatContent:fmt(m[2])+" g"}};
  if(imgs[path])schema.image=[imgs[path].u];
  const link=week?"week"+week+".html":"recipe-library.html";
- return page(n,'<main>'+nav(rel,link,'<a href="'+rel+'recipe-library.html">Recipe library</a>')+'<h1>'+esc(n)+'</h1><p>1 serving · '+(prep+cook)+' min · '+esc(line(m,b))+'</p>'+photo(path,rel,true)+'<section class="card"><h2>Ingredients</h2><p class="muted">'+rawHint+'</p><ul>'+list(a).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></section><section class="card"><h2>Cooking instructions</h2><ol class="steps">'+s.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ol></section>'+(b?'<p>Optional second bottle: +150 kcal · 30 g protein · 4 g carbs · 2.5 g fat.</p>':'<p class="muted">Use a food thermometer for meat and egg dishes. <a href="'+safety+'">Safe cooking temperatures</a>.</p>')+'</main>',{schema,rel});
+ return page(n,'<main>'+nav(rel,link,'<a href="'+rel+'recipe-library.html">Recipe library</a>')+'<h1>'+esc(n)+'</h1><p>1 serving · '+(prep+cook)+' min · '+esc(line(m,b))+'</p>'+photo(path,rel,true)+'<section class="card"><h2>Ingredients</h2><p class="muted">'+rawHint+'</p><ul>'+list(a).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></section><section class="card"><h2>Cooking instructions</h2><ol class="steps">'+s.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ol></section>'+(b?'<p>Optional second bottle: +160 kcal · 30 g protein · 3 g carbs · 3 g fat.</p>':'<p class="muted">Use a food thermometer for meat and egg dishes. <a href="'+safety+'">Safe cooking temperatures</a>.</p>')+'</main>',{schema,rel});
 }
 for(const p of Object.keys(r))files[p]=recipe(p,r[p].a);
 files["lemon-chicken.html"]=recipe("w1-lemon.html",r["w1-lemon.html"].a,"lemon-chicken.html");
@@ -159,11 +159,11 @@ function marketRows(ingredients,week){
    rows.push({n,need,own,buy,left,subtotal:c.price===null?null:buy*c.price});
  }
  marketByWeek.push(rows);
- return '<section class="card" id="market" data-market><h2>Weekly H-E-B grocery checklist</h2><p><strong>Estimated subtotal '+currency(subtotal)+'</strong> for priced items. Fairlife is separate. Online H-E-B prices and package sizes checked December 15, 2026. The displayed store was generally Victoria H-E-B plus! Check your selected store for price and stock.</p><p>Pantry quantities assume you start Week 1 with an empty pantry and keep unused dry goods and shelf-stable staples. “On hand” is the planned amount at the start of each week. Fresh items are budgeted weekly. Approximate yields and variable-weight packs can affect quantities.</p><div class="controls"><span data-status aria-live="polite"></span><button type="button" data-reset>Reset Week '+week+' checklist</button></div>'+rows.map(({n,need,own,buy,left,subtotal})=>{
+ return '<section class="card" id="market" data-market><h2>Weekly H-E-B grocery checklist</h2><p><strong>Estimated subtotal '+currency(subtotal)+'</strong> for priced items. Online H-E-B prices and package sizes checked December 15, 2026. The displayed store was generally Victoria H-E-B plus! Check your selected store for price and stock.</p><p>Pantry quantities assume you start Week 1 with an empty pantry and keep unused dry goods and shelf-stable staples. “On hand” is the planned amount at the start of each week. Unopened shelf-stable shakes carry forward. Fresh items are budgeted weekly. Approximate yields and variable-weight packs can affect quantities.</p><div class="controls"><span data-status aria-live="polite"></span><button type="button" data-reset>Reset Week '+week+' checklist</button></div>'+rows.map(({n,need,own,buy,left,subtotal})=>{
   const c=catalog[n];
   const buyText=c.url?(buy?buy+' × '+c.size+' · '+currency(c.price)+' each · '+currency(subtotal):'Use pantry stock'):'Buy '+grams(n,buy)+' separately · no matching H-E-B SKU verified';
   return '<div class="market-row"><label><input type="checkbox" data-key="'+esc("med-kitchen:"+week+":"+n)+'"><span><strong>'+esc(n)+'</strong> · '+esc(grams(n,need))+' needed</span></label><p class="market-meta">'+esc(buyText)+(c.est?' · estimated yield/weight':'')+(c.pantry?' · '+esc(grams(n,own))+' on hand · '+esc(grams(n,left))+' carried forward':'')+(c.url?' · <a href="'+esc(c.url)+'">H-E-B product</a>':'')+'</p></div>';
- }).join("")+'<p class="muted">Seven Fairlife bottles cover the morning coffees. Add up to seven extra bottles if you choose the optional shake on all seven days.</p></section>';
+ }).join("")+'<p class="muted">Seven bottles cover the morning coffees. Optional shakes are extra. If you drink any from the same pack, subtract them from the planned carryover.</p></section>';
 }
 const options=weeks.map((_,i)=>'<option value="'+(i+1)+'">Week '+(i+1)+'</option>').join("");
 const picker=anchor=>'<div class="controls" data-week-picker="'+anchor+'"><label>Choose week <select>'+options+'</select></label><a class="button" href="week1.html'+anchor+'">Open Week 1'+(anchor?' grocery list':'')+'</a></div>';
@@ -188,9 +188,9 @@ for(const [wi,w] of weeks.entries()){
   });
   const m=total(d.meals);
   baseData.push({week,date:d.date,meals,macros:m});
-  return '<details id="day-'+(di+1)+'"><summary>'+esc(d.label)+'<br><small>'+esc(line(m,1))+'</small></summary>'+meals.map(({type,p,path,a})=>'<article class="card"><h3>'+type+' · '+esc(r[p].n)+'</h3><p>'+esc(line(macros(a),a["Fairlife Nutrition Plan vanilla"]||0))+'</p><ul>'+list(a).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul><a href="'+path+'">Open recipe and steps</a></article>').join("")+'<p><strong>Optional second Fairlife</strong> · adds 150 kcal, 30 g protein, 4 g carbs and 2.5 g fat.</p></details>';
+  return '<details id="day-'+(di+1)+'"><summary>'+esc(d.label)+'<br><small>'+esc(line(m,1))+'</small></summary>'+meals.map(({type,p,path,a})=>'<article class="card"><h3>'+type+' · '+esc(r[p].n)+'</h3><p>'+esc(line(macros(a),a["H-E-B 30g Protein Nutritional Shake, Vanilla"]||0))+'</p><ul>'+list(a).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul><a href="'+path+'">Open recipe and steps</a></article>').join("")+'<p><strong>Optional second H-E-B shake</strong> · adds 160 kcal, 30 g protein, 3 g carbs and 3 g fat.</p></details>';
  }).join("\n");
- files["week"+week+".html"]=page(w.name,'<main>'+nav("","index.html#calendar",'<a href="#market">Market</a>'+(week>1?'<a href="week'+(week-1)+'.html">Previous week</a>':'')+(week<12?'<a href="week'+(week+1)+'.html">Next week</a>':''))+'<h1>'+esc(w.name)+'</h1><p>'+esc(dates(w))+'</p><p>Daily targets: 2,400 kcal · 215 g protein · 228 g carbs · 70 g fat. The morning Fairlife is included. The second bottle is optional and shown separately.</p><p class="muted">Nutrition is estimated from the ingredient weights. Calories use 4/4/9 for foods and 150 kcal per Fairlife bottle. Individual product labels and cooking losses can vary.</p>'+menu+marketRows(ingredients,week)+'</main>');
+ files["week"+week+".html"]=page(w.name,'<main>'+nav("","index.html#calendar",'<a href="#market">Market</a>'+(week>1?'<a href="week'+(week-1)+'.html">Previous week</a>':'')+(week<12?'<a href="week'+(week+1)+'.html">Next week</a>':''))+'<h1>'+esc(w.name)+'</h1><p>'+esc(dates(w))+'</p><p>Daily targets: 2,400 kcal · 215 g protein · 228 g carbs · 70 g fat. The morning H-E-B vanilla shake is included. The second bottle is optional and shown separately.</p><p class="muted">Nutrition is estimated from the ingredient weights. Calories use 4/4/9 for foods and 160 kcal per H-E-B vanilla shake. Individual product labels and cooking losses can vary.</p>'+menu+marketRows(ingredients,week)+'</main>');
 }
 const recipeCards=Object.entries(r).map(([p,{n}])=>'<article class="card" data-recipe="'+esc(n)+'">'+photo(p)+'<h3>'+esc(n)+'</h3><a class="button" href="'+p+'">View recipe</a></article>').join("\n");
 const searchbox='<label>Search recipes <input id="search" type="search" placeholder="Chicken, steak, breakfast…"></label>';

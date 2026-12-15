@@ -368,14 +368,6 @@
       ],
       "u": "g"
     },
-    "Fairlife Nutrition Plan vanilla": {
-      "m": [
-        30,
-        4,
-        2.5
-      ],
-      "u": "bottle"
-    },
     "Ground coffee": {
       "m": [
         0,
@@ -383,6 +375,14 @@
         0
       ],
       "u": "g"
+    },
+    "H-E-B 30g Protein Nutritional Shake, Vanilla": {
+      "m": [
+        30,
+        3,
+        3
+      ],
+      "u": "bottle"
     }
   },
   "recipes": {
@@ -886,14 +886,14 @@
       ]
     },
     "w1-drinks.html": {
-      "n": "Morning Fairlife protein coffee",
+      "n": "Morning vanilla protein coffee",
       "a": {
-        "Fairlife Nutrition Plan vanilla": 1,
+        "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
         "Ground coffee": 12
       },
       "s": [
         "Brew 120 mL (½ cup) coffee from the measured grounds and water. Cool for 5 minutes, or pour over ice for an iced coffee.",
-        "Stir in one chilled 11 fl oz vanilla Fairlife Nutrition Plan bottle. Serve immediately."
+        "Stir in one chilled 11 fl oz H-E-B 30g vanilla protein shake. Serve immediately."
       ]
     },
     "recipe-herb-steak.html": {
@@ -984,6 +984,77 @@
             "w1-lemon.html",
             "w1-snack.html",
             "w1-hummus.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 152.6,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 23.1,
+                "Whole grain bread": 69.4,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-souvlaki.html",
+              "a": {
+                "Chicken breast": 210,
+                "Brown rice, dry": 80.8,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Plain nonfat Greek yogurt": 80.5,
+                "Feta": 22.9,
+                "Extra virgin olive oil": 5.9,
+                "Lemon juice": 20,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-lemon.html",
+              "a": {
+                "Chicken breast": 146.8,
+                "Baby potatoes": 167.3,
+                "Broccoli": 150,
+                "Extra virgin olive oil": 3.5,
+                "Plain nonfat Greek yogurt": 45,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 169.6,
+                "Apple": 148.7,
+                "Smooth almond butter": 16.5
+              }
+            },
+            {
+              "p": "w1-hummus.html",
+              "a": {
+                "Hummus": 65,
+                "Whole wheat pita": 41.9,
+                "Cucumber": 100
+              }
+            }
           ]
         },
         {
@@ -996,6 +1067,72 @@
             "w1-burger.html",
             "w1-snack.html",
             "w1-hummus.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 44,
+                "Plain nonfat Greek yogurt": 141.5,
+                "Smooth almond butter": 10,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "w1-gyro.html",
+              "a": {
+                "Chicken breast": 202.9,
+                "Whole wheat pita": 55.1,
+                "Plain nonfat Greek yogurt": 78.7,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Extra virgin olive oil": 3.5,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-burger.html",
+              "a": {
+                "93% lean ground turkey": 230.2,
+                "Baby potatoes": 229.3,
+                "Whole grain bread": 54.5,
+                "Feta": 23.2,
+                "Extra virgin olive oil": 3.5,
+                "Plain nonfat Greek yogurt": 64.7,
+                "Garlic": 6,
+                "Cherry tomatoes": 80,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 185.2,
+                "Apple": 137.5,
+                "Smooth almond butter": 16.6
+              }
+            },
+            {
+              "p": "w1-hummus.html",
+              "a": {
+                "Hummus": 59.9,
+                "Whole wheat pita": 33.6,
+                "Cucumber": 100
+              }
+            }
           ]
         },
         {
@@ -1008,6 +1145,77 @@
             "w1-lemon.html",
             "w1-snack.html",
             "w1-hummus.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 153.6,
+                "Whole wheat pita": 72.4,
+                "Spinach": 40,
+                "Feta": 22.9,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-souvlaki.html",
+              "a": {
+                "Chicken breast": 201.1,
+                "Brown rice, dry": 60.3,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Plain nonfat Greek yogurt": 71.1,
+                "Feta": 22.7,
+                "Extra virgin olive oil": 6.1,
+                "Lemon juice": 20,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-lemon.html",
+              "a": {
+                "Chicken breast": 166.4,
+                "Baby potatoes": 175.5,
+                "Broccoli": 150,
+                "Extra virgin olive oil": 4.3,
+                "Plain nonfat Greek yogurt": 45,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 170,
+                "Apple": 147.3,
+                "Smooth almond butter": 16.6
+              }
+            },
+            {
+              "p": "w1-hummus.html",
+              "a": {
+                "Hummus": 66.3,
+                "Whole wheat pita": 50,
+                "Cucumber": 100
+              }
+            }
           ]
         },
         {
@@ -1020,6 +1228,76 @@
             "w1-burger.html",
             "w1-snack.html",
             "w1-hummus.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 154.6,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 18.5,
+                "Whole grain bread": 52.9,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-gyro.html",
+              "a": {
+                "Chicken breast": 173.4,
+                "Whole wheat pita": 58.5,
+                "Plain nonfat Greek yogurt": 76.5,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Extra virgin olive oil": 3.5,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-burger.html",
+              "a": {
+                "93% lean ground turkey": 175.9,
+                "Baby potatoes": 264.9,
+                "Whole grain bread": 57.2,
+                "Feta": 18.8,
+                "Extra virgin olive oil": 3.5,
+                "Plain nonfat Greek yogurt": 62.7,
+                "Garlic": 6,
+                "Cherry tomatoes": 80,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 190.6,
+                "Apple": 165.7,
+                "Smooth almond butter": 12.5
+              }
+            },
+            {
+              "p": "w1-hummus.html",
+              "a": {
+                "Hummus": 53.3,
+                "Whole wheat pita": 46.5,
+                "Cucumber": 100
+              }
+            }
           ]
         },
         {
@@ -1032,6 +1310,73 @@
             "w1-lemon.html",
             "w1-snack.html",
             "w1-hummus.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 44.2,
+                "Plain nonfat Greek yogurt": 146.8,
+                "Smooth almond butter": 13.1,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "w1-souvlaki.html",
+              "a": {
+                "Chicken breast": 248.4,
+                "Brown rice, dry": 62.9,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Plain nonfat Greek yogurt": 89.8,
+                "Feta": 24.2,
+                "Extra virgin olive oil": 8.5,
+                "Lemon juice": 20,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-lemon.html",
+              "a": {
+                "Chicken breast": 186.8,
+                "Baby potatoes": 168.2,
+                "Broccoli": 150,
+                "Extra virgin olive oil": 6,
+                "Plain nonfat Greek yogurt": 45,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 171.6,
+                "Apple": 141,
+                "Smooth almond butter": 17.9
+              }
+            },
+            {
+              "p": "w1-hummus.html",
+              "a": {
+                "Hummus": 66.9,
+                "Whole wheat pita": 44.6,
+                "Cucumber": 100
+              }
+            }
           ]
         },
         {
@@ -1044,6 +1389,76 @@
             "w1-burger.html",
             "w1-snack.html",
             "w1-hummus.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 150.8,
+                "Whole wheat pita": 67.8,
+                "Spinach": 40,
+                "Feta": 17.8,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-gyro.html",
+              "a": {
+                "Chicken breast": 177,
+                "Whole wheat pita": 57.1,
+                "Plain nonfat Greek yogurt": 76.7,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Extra virgin olive oil": 3.5,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-burger.html",
+              "a": {
+                "93% lean ground turkey": 189.6,
+                "Baby potatoes": 255.4,
+                "Whole grain bread": 54.7,
+                "Feta": 19.2,
+                "Extra virgin olive oil": 3.5,
+                "Plain nonfat Greek yogurt": 61.9,
+                "Garlic": 6,
+                "Cherry tomatoes": 80,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 174,
+                "Apple": 141.5,
+                "Smooth almond butter": 12.5
+              }
+            },
+            {
+              "p": "w1-hummus.html",
+              "a": {
+                "Hummus": 53.6,
+                "Whole wheat pita": 33.6,
+                "Cucumber": 100
+              }
+            }
           ]
         },
         {
@@ -1056,6 +1471,77 @@
             "w1-lemon.html",
             "w1-snack.html",
             "w1-hummus.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 152.6,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 23.1,
+                "Whole grain bread": 69.4,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-souvlaki.html",
+              "a": {
+                "Chicken breast": 210,
+                "Brown rice, dry": 80.8,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Plain nonfat Greek yogurt": 80.5,
+                "Feta": 22.9,
+                "Extra virgin olive oil": 5.9,
+                "Lemon juice": 20,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-lemon.html",
+              "a": {
+                "Chicken breast": 146.8,
+                "Baby potatoes": 167.3,
+                "Broccoli": 150,
+                "Extra virgin olive oil": 3.5,
+                "Plain nonfat Greek yogurt": 45,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 169.6,
+                "Apple": 148.7,
+                "Smooth almond butter": 16.5
+              }
+            },
+            {
+              "p": "w1-hummus.html",
+              "a": {
+                "Hummus": 65,
+                "Whole wheat pita": 41.9,
+                "Cucumber": 100
+              }
+            }
           ]
         }
       ]
@@ -1072,6 +1558,64 @@
             "recipe-caprese.html",
             "recipe-tuscan.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 138.5,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 23.5,
+                "Whole grain bread": 89.3,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-caprese.html",
+              "a": {
+                "Chicken breast": 158.3,
+                "Whole grain bread": 115.7,
+                "Tomato": 100,
+                "Mozzarella": 36.3,
+                "Extra virgin olive oil": 4.2,
+                "Dried basil": 1,
+                "Balsamic vinegar": 10,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-tuscan.html",
+              "a": {
+                "Chicken breast": 163.6,
+                "Brown rice, dry": 90.4,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 95.3,
+                "Extra virgin olive oil": 4.2,
+                "Garlic": 6,
+                "Sun-dried tomatoes": 12,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 194,
+                "Apple": 193.2,
+                "Smooth almond butter": 21.8
+              }
+            }
           ]
         },
         {
@@ -1083,6 +1627,60 @@
             "recipe-tuscan.html",
             "recipe-caprese.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 79.6,
+                "Plain nonfat Greek yogurt": 170.5,
+                "Smooth almond butter": 17.9,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-tuscan.html",
+              "a": {
+                "Chicken breast": 192.7,
+                "Brown rice, dry": 63.2,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 99.2,
+                "Extra virgin olive oil": 5.3,
+                "Garlic": 6,
+                "Sun-dried tomatoes": 12,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-caprese.html",
+              "a": {
+                "Chicken breast": 188.6,
+                "Whole grain bread": 97.7,
+                "Tomato": 100,
+                "Mozzarella": 38.1,
+                "Extra virgin olive oil": 5.5,
+                "Dried basil": 1,
+                "Balsamic vinegar": 10,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 202.3,
+                "Apple": 180.8,
+                "Smooth almond butter": 23.1
+              }
+            }
           ]
         },
         {
@@ -1094,6 +1692,64 @@
             "recipe-caprese.html",
             "recipe-tuscan.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 143.1,
+                "Whole wheat pita": 85.5,
+                "Spinach": 40,
+                "Feta": 23.6,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-caprese.html",
+              "a": {
+                "Chicken breast": 162.5,
+                "Whole grain bread": 111.6,
+                "Tomato": 100,
+                "Mozzarella": 36.8,
+                "Extra virgin olive oil": 4.9,
+                "Dried basil": 1,
+                "Balsamic vinegar": 10,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-tuscan.html",
+              "a": {
+                "Chicken breast": 170.6,
+                "Brown rice, dry": 81.4,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 95.1,
+                "Extra virgin olive oil": 4.7,
+                "Garlic": 6,
+                "Sun-dried tomatoes": 12,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 195.2,
+                "Apple": 191.6,
+                "Smooth almond butter": 22.1
+              }
+            }
           ]
         },
         {
@@ -1105,6 +1761,64 @@
             "recipe-tuscan.html",
             "recipe-caprese.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 138.5,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 23.5,
+                "Whole grain bread": 89.3,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-tuscan.html",
+              "a": {
+                "Chicken breast": 163.6,
+                "Brown rice, dry": 90.4,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 95.3,
+                "Extra virgin olive oil": 4.2,
+                "Garlic": 6,
+                "Sun-dried tomatoes": 12,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-caprese.html",
+              "a": {
+                "Chicken breast": 158.3,
+                "Whole grain bread": 115.7,
+                "Tomato": 100,
+                "Mozzarella": 36.3,
+                "Extra virgin olive oil": 4.2,
+                "Dried basil": 1,
+                "Balsamic vinegar": 10,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 194,
+                "Apple": 193.2,
+                "Smooth almond butter": 21.8
+              }
+            }
           ]
         },
         {
@@ -1116,6 +1830,60 @@
             "recipe-caprese.html",
             "recipe-tuscan.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 79.6,
+                "Plain nonfat Greek yogurt": 170.5,
+                "Smooth almond butter": 17.9,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-caprese.html",
+              "a": {
+                "Chicken breast": 188.6,
+                "Whole grain bread": 97.7,
+                "Tomato": 100,
+                "Mozzarella": 38.1,
+                "Extra virgin olive oil": 5.5,
+                "Dried basil": 1,
+                "Balsamic vinegar": 10,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-tuscan.html",
+              "a": {
+                "Chicken breast": 192.7,
+                "Brown rice, dry": 63.2,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 99.2,
+                "Extra virgin olive oil": 5.3,
+                "Garlic": 6,
+                "Sun-dried tomatoes": 12,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 202.3,
+                "Apple": 180.8,
+                "Smooth almond butter": 23.1
+              }
+            }
           ]
         },
         {
@@ -1127,6 +1895,64 @@
             "recipe-tuscan.html",
             "recipe-caprese.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 143.1,
+                "Whole wheat pita": 85.5,
+                "Spinach": 40,
+                "Feta": 23.6,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-tuscan.html",
+              "a": {
+                "Chicken breast": 170.6,
+                "Brown rice, dry": 81.4,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 95.1,
+                "Extra virgin olive oil": 4.7,
+                "Garlic": 6,
+                "Sun-dried tomatoes": 12,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-caprese.html",
+              "a": {
+                "Chicken breast": 162.5,
+                "Whole grain bread": 111.6,
+                "Tomato": 100,
+                "Mozzarella": 36.8,
+                "Extra virgin olive oil": 4.9,
+                "Dried basil": 1,
+                "Balsamic vinegar": 10,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 195.2,
+                "Apple": 191.6,
+                "Smooth almond butter": 22.1
+              }
+            }
           ]
         },
         {
@@ -1138,6 +1964,64 @@
             "recipe-caprese.html",
             "recipe-tuscan.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 138.5,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 23.5,
+                "Whole grain bread": 89.3,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-caprese.html",
+              "a": {
+                "Chicken breast": 158.3,
+                "Whole grain bread": 115.7,
+                "Tomato": 100,
+                "Mozzarella": 36.3,
+                "Extra virgin olive oil": 4.2,
+                "Dried basil": 1,
+                "Balsamic vinegar": 10,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-tuscan.html",
+              "a": {
+                "Chicken breast": 163.6,
+                "Brown rice, dry": 90.4,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 95.3,
+                "Extra virgin olive oil": 4.2,
+                "Garlic": 6,
+                "Sun-dried tomatoes": 12,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 194,
+                "Apple": 193.2,
+                "Smooth almond butter": 21.8
+              }
+            }
           ]
         }
       ]
@@ -1154,6 +2038,66 @@
             "recipe-shawarma.html",
             "recipe-steak-bites.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 159.2,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 22.6,
+                "Whole grain bread": 82.4,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-shawarma.html",
+              "a": {
+                "Chicken breast": 204.1,
+                "Brown rice, dry": 85.5,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 91.8,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Ground coriander": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-steak-bites.html",
+              "a": {
+                "Sirloin steak": 186,
+                "Brown rice, dry": 73.4,
+                "Broccoli": 150,
+                "Butter": 6.8,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried parsley": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 207.9,
+                "Apple": 183.4,
+                "Smooth almond butter": 18.5
+              }
+            }
           ]
         },
         {
@@ -1165,6 +2109,62 @@
             "recipe-steak-bites.html",
             "recipe-shawarma.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 77.7,
+                "Plain nonfat Greek yogurt": 181.6,
+                "Smooth almond butter": 16.2,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-steak-bites.html",
+              "a": {
+                "Sirloin steak": 211.6,
+                "Brown rice, dry": 60.4,
+                "Broccoli": 150,
+                "Butter": 7.3,
+                "Extra virgin olive oil": 3.2,
+                "Garlic": 6,
+                "Dried parsley": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-shawarma.html",
+              "a": {
+                "Chicken breast": 239.1,
+                "Brown rice, dry": 57.5,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 95.9,
+                "Extra virgin olive oil": 3.1,
+                "Ground cumin": 1,
+                "Ground coriander": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 212.4,
+                "Apple": 178.1,
+                "Smooth almond butter": 21.2
+              }
+            }
           ]
         },
         {
@@ -1176,6 +2176,66 @@
             "recipe-shawarma.html",
             "recipe-steak-bites.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 159.6,
+                "Whole wheat pita": 82,
+                "Spinach": 40,
+                "Feta": 23.1,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-shawarma.html",
+              "a": {
+                "Chicken breast": 208.9,
+                "Brown rice, dry": 76.5,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 90.2,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Ground coriander": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-steak-bites.html",
+              "a": {
+                "Sirloin steak": 192.4,
+                "Brown rice, dry": 69.5,
+                "Broccoli": 150,
+                "Butter": 7.1,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried parsley": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 207.4,
+                "Apple": 182.8,
+                "Smooth almond butter": 19.8
+              }
+            }
           ]
         },
         {
@@ -1187,6 +2247,66 @@
             "recipe-steak-bites.html",
             "recipe-shawarma.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 159.2,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 22.6,
+                "Whole grain bread": 82.4,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-steak-bites.html",
+              "a": {
+                "Sirloin steak": 186,
+                "Brown rice, dry": 73.4,
+                "Broccoli": 150,
+                "Butter": 6.8,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried parsley": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-shawarma.html",
+              "a": {
+                "Chicken breast": 204.1,
+                "Brown rice, dry": 85.5,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 91.8,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Ground coriander": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 207.9,
+                "Apple": 183.4,
+                "Smooth almond butter": 18.5
+              }
+            }
           ]
         },
         {
@@ -1198,6 +2318,62 @@
             "recipe-shawarma.html",
             "recipe-steak-bites.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 77.7,
+                "Plain nonfat Greek yogurt": 181.6,
+                "Smooth almond butter": 16.2,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-shawarma.html",
+              "a": {
+                "Chicken breast": 239.1,
+                "Brown rice, dry": 57.5,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 95.9,
+                "Extra virgin olive oil": 3.1,
+                "Ground cumin": 1,
+                "Ground coriander": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-steak-bites.html",
+              "a": {
+                "Sirloin steak": 211.6,
+                "Brown rice, dry": 60.4,
+                "Broccoli": 150,
+                "Butter": 7.3,
+                "Extra virgin olive oil": 3.2,
+                "Garlic": 6,
+                "Dried parsley": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 212.4,
+                "Apple": 178.1,
+                "Smooth almond butter": 21.2
+              }
+            }
           ]
         },
         {
@@ -1209,6 +2385,66 @@
             "recipe-steak-bites.html",
             "recipe-shawarma.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 159.6,
+                "Whole wheat pita": 82,
+                "Spinach": 40,
+                "Feta": 23.1,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-steak-bites.html",
+              "a": {
+                "Sirloin steak": 192.4,
+                "Brown rice, dry": 69.5,
+                "Broccoli": 150,
+                "Butter": 7.1,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried parsley": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-shawarma.html",
+              "a": {
+                "Chicken breast": 208.9,
+                "Brown rice, dry": 76.5,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 90.2,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Ground coriander": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 207.4,
+                "Apple": 182.8,
+                "Smooth almond butter": 19.8
+              }
+            }
           ]
         },
         {
@@ -1220,6 +2456,66 @@
             "recipe-shawarma.html",
             "recipe-steak-bites.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 159.2,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 22.6,
+                "Whole grain bread": 82.4,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-shawarma.html",
+              "a": {
+                "Chicken breast": 204.1,
+                "Brown rice, dry": 85.5,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 91.8,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Ground coriander": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-steak-bites.html",
+              "a": {
+                "Sirloin steak": 186,
+                "Brown rice, dry": 73.4,
+                "Broccoli": 150,
+                "Butter": 6.8,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried parsley": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 207.9,
+                "Apple": 183.4,
+                "Smooth almond butter": 18.5
+              }
+            }
           ]
         }
       ]
@@ -1236,6 +2532,64 @@
             "recipe-paprika.html",
             "recipe-parmesan.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 146.9,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 24.2,
+                "Whole grain bread": 85.9,
+                "Extra virgin olive oil": 2.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-paprika.html",
+              "a": {
+                "Chicken breast": 174.6,
+                "Brown rice, dry": 86.7,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 76.7,
+                "Extra virgin olive oil": 5.9,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-parmesan.html",
+              "a": {
+                "Chicken breast": 182.5,
+                "Baby potatoes": 281.5,
+                "Broccoli": 150,
+                "Parmesan": 23.7,
+                "Extra virgin olive oil": 5.7,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 198.8,
+                "Apple": 187,
+                "Smooth almond butter": 23.4
+              }
+            }
           ]
         },
         {
@@ -1247,6 +2601,60 @@
             "recipe-parmesan.html",
             "recipe-paprika.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 78.3,
+                "Plain nonfat Greek yogurt": 170.6,
+                "Smooth almond butter": 19.3,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-parmesan.html",
+              "a": {
+                "Chicken breast": 205.7,
+                "Baby potatoes": 239.1,
+                "Broccoli": 150,
+                "Parmesan": 24.8,
+                "Extra virgin olive oil": 7,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-paprika.html",
+              "a": {
+                "Chicken breast": 209.4,
+                "Brown rice, dry": 57.6,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 81.6,
+                "Extra virgin olive oil": 7.1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 203,
+                "Apple": 178.8,
+                "Smooth almond butter": 24.4
+              }
+            }
           ]
         },
         {
@@ -1258,6 +2666,64 @@
             "recipe-paprika.html",
             "recipe-parmesan.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 149.4,
+                "Whole wheat pita": 83.2,
+                "Spinach": 40,
+                "Feta": 24.4,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 3.3,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-paprika.html",
+              "a": {
+                "Chicken breast": 180.8,
+                "Brown rice, dry": 77.8,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 76.3,
+                "Extra virgin olive oil": 6.2,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-parmesan.html",
+              "a": {
+                "Chicken breast": 187.1,
+                "Baby potatoes": 269.3,
+                "Broccoli": 150,
+                "Parmesan": 23.9,
+                "Extra virgin olive oil": 6,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 199.7,
+                "Apple": 187.3,
+                "Smooth almond butter": 23.5
+              }
+            }
           ]
         },
         {
@@ -1269,6 +2735,64 @@
             "recipe-parmesan.html",
             "recipe-paprika.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 146.9,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 24.2,
+                "Whole grain bread": 85.9,
+                "Extra virgin olive oil": 2.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-parmesan.html",
+              "a": {
+                "Chicken breast": 182.5,
+                "Baby potatoes": 281.5,
+                "Broccoli": 150,
+                "Parmesan": 23.7,
+                "Extra virgin olive oil": 5.7,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-paprika.html",
+              "a": {
+                "Chicken breast": 174.6,
+                "Brown rice, dry": 86.7,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 76.7,
+                "Extra virgin olive oil": 5.9,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 198.8,
+                "Apple": 187,
+                "Smooth almond butter": 23.4
+              }
+            }
           ]
         },
         {
@@ -1280,6 +2804,60 @@
             "recipe-paprika.html",
             "recipe-parmesan.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 78.3,
+                "Plain nonfat Greek yogurt": 170.6,
+                "Smooth almond butter": 19.3,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-paprika.html",
+              "a": {
+                "Chicken breast": 209.4,
+                "Brown rice, dry": 57.6,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 81.6,
+                "Extra virgin olive oil": 7.1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-parmesan.html",
+              "a": {
+                "Chicken breast": 205.7,
+                "Baby potatoes": 239.1,
+                "Broccoli": 150,
+                "Parmesan": 24.8,
+                "Extra virgin olive oil": 7,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 203,
+                "Apple": 178.8,
+                "Smooth almond butter": 24.4
+              }
+            }
           ]
         },
         {
@@ -1291,6 +2869,64 @@
             "recipe-parmesan.html",
             "recipe-paprika.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 149.4,
+                "Whole wheat pita": 83.2,
+                "Spinach": 40,
+                "Feta": 24.4,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 3.3,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-parmesan.html",
+              "a": {
+                "Chicken breast": 187.1,
+                "Baby potatoes": 269.3,
+                "Broccoli": 150,
+                "Parmesan": 23.9,
+                "Extra virgin olive oil": 6,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-paprika.html",
+              "a": {
+                "Chicken breast": 180.8,
+                "Brown rice, dry": 77.8,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 76.3,
+                "Extra virgin olive oil": 6.2,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 199.7,
+                "Apple": 187.3,
+                "Smooth almond butter": 23.5
+              }
+            }
           ]
         },
         {
@@ -1302,6 +2938,64 @@
             "recipe-paprika.html",
             "recipe-parmesan.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 146.9,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 24.2,
+                "Whole grain bread": 85.9,
+                "Extra virgin olive oil": 2.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-paprika.html",
+              "a": {
+                "Chicken breast": 174.6,
+                "Brown rice, dry": 86.7,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 76.7,
+                "Extra virgin olive oil": 5.9,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-parmesan.html",
+              "a": {
+                "Chicken breast": 182.5,
+                "Baby potatoes": 281.5,
+                "Broccoli": 150,
+                "Parmesan": 23.7,
+                "Extra virgin olive oil": 5.7,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 198.8,
+                "Apple": 187,
+                "Smooth almond butter": 23.4
+              }
+            }
           ]
         }
       ]
@@ -1318,6 +3012,66 @@
             "recipe-moroccan.html",
             "recipe-beef-skillet.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 149.7,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 22.3,
+                "Whole grain bread": 87.8,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-moroccan.html",
+              "a": {
+                "Chicken breast": 190.6,
+                "Chickpeas, drained": 208.1,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 86.3,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Ground cinnamon": 0.5,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-beef-skillet.html",
+              "a": {
+                "93% lean ground beef": 170.3,
+                "Brown rice, dry": 96.7,
+                "Bell pepper": 150,
+                "Feta": 22.3,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 199.4,
+                "Apple": 191,
+                "Smooth almond butter": 17.8
+              }
+            }
           ]
         },
         {
@@ -1329,6 +3083,62 @@
             "recipe-beef-skillet.html",
             "recipe-moroccan.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 78.8,
+                "Plain nonfat Greek yogurt": 178.9,
+                "Smooth almond butter": 16.1,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-beef-skillet.html",
+              "a": {
+                "93% lean ground beef": 203.3,
+                "Brown rice, dry": 66.4,
+                "Bell pepper": 150,
+                "Feta": 23.8,
+                "Extra virgin olive oil": 3.1,
+                "Ground cumin": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-moroccan.html",
+              "a": {
+                "Chicken breast": 220.4,
+                "Chickpeas, drained": 181.2,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 89.4,
+                "Extra virgin olive oil": 3,
+                "Ground cumin": 1,
+                "Ground cinnamon": 0.5,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 208.4,
+                "Apple": 179.4,
+                "Smooth almond butter": 21.1
+              }
+            }
           ]
         },
         {
@@ -1340,6 +3150,66 @@
             "recipe-moroccan.html",
             "recipe-beef-skillet.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 150.9,
+                "Whole wheat pita": 85.2,
+                "Spinach": 40,
+                "Feta": 22.8,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-moroccan.html",
+              "a": {
+                "Chicken breast": 194.5,
+                "Chickpeas, drained": 199.2,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 85.3,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Ground cinnamon": 0.5,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-beef-skillet.html",
+              "a": {
+                "93% lean ground beef": 177.9,
+                "Brown rice, dry": 86.4,
+                "Bell pepper": 150,
+                "Feta": 22.8,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 203.4,
+                "Apple": 192.2,
+                "Smooth almond butter": 19.5
+              }
+            }
           ]
         },
         {
@@ -1351,6 +3221,66 @@
             "recipe-beef-skillet.html",
             "recipe-moroccan.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 149.7,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 22.3,
+                "Whole grain bread": 87.8,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-beef-skillet.html",
+              "a": {
+                "93% lean ground beef": 170.3,
+                "Brown rice, dry": 96.7,
+                "Bell pepper": 150,
+                "Feta": 22.3,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-moroccan.html",
+              "a": {
+                "Chicken breast": 190.6,
+                "Chickpeas, drained": 208.1,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 86.3,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Ground cinnamon": 0.5,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 199.4,
+                "Apple": 191,
+                "Smooth almond butter": 17.8
+              }
+            }
           ]
         },
         {
@@ -1362,6 +3292,62 @@
             "recipe-moroccan.html",
             "recipe-beef-skillet.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 78.8,
+                "Plain nonfat Greek yogurt": 178.9,
+                "Smooth almond butter": 16.1,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-moroccan.html",
+              "a": {
+                "Chicken breast": 220.4,
+                "Chickpeas, drained": 181.2,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 89.4,
+                "Extra virgin olive oil": 3,
+                "Ground cumin": 1,
+                "Ground cinnamon": 0.5,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-beef-skillet.html",
+              "a": {
+                "93% lean ground beef": 203.3,
+                "Brown rice, dry": 66.4,
+                "Bell pepper": 150,
+                "Feta": 23.8,
+                "Extra virgin olive oil": 3.1,
+                "Ground cumin": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 208.4,
+                "Apple": 179.4,
+                "Smooth almond butter": 21.1
+              }
+            }
           ]
         },
         {
@@ -1373,6 +3359,66 @@
             "recipe-beef-skillet.html",
             "recipe-moroccan.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 150.9,
+                "Whole wheat pita": 85.2,
+                "Spinach": 40,
+                "Feta": 22.8,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-beef-skillet.html",
+              "a": {
+                "93% lean ground beef": 177.9,
+                "Brown rice, dry": 86.4,
+                "Bell pepper": 150,
+                "Feta": 22.8,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-moroccan.html",
+              "a": {
+                "Chicken breast": 194.5,
+                "Chickpeas, drained": 199.2,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 85.3,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Ground cinnamon": 0.5,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 203.4,
+                "Apple": 192.2,
+                "Smooth almond butter": 19.5
+              }
+            }
           ]
         },
         {
@@ -1384,6 +3430,66 @@
             "recipe-moroccan.html",
             "recipe-beef-skillet.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 149.7,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 22.3,
+                "Whole grain bread": 87.8,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-moroccan.html",
+              "a": {
+                "Chicken breast": 190.6,
+                "Chickpeas, drained": 208.1,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 86.3,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Ground cinnamon": 0.5,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-beef-skillet.html",
+              "a": {
+                "93% lean ground beef": 170.3,
+                "Brown rice, dry": 96.7,
+                "Bell pepper": 150,
+                "Feta": 22.3,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Smoked paprika": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 199.4,
+                "Apple": 191,
+                "Smooth almond butter": 17.8
+              }
+            }
           ]
         }
       ]
@@ -1400,6 +3506,64 @@
             "recipe-kebab-wrap.html",
             "recipe-skewers.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 140.5,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 24.8,
+                "Whole grain bread": 88.2,
+                "Extra virgin olive oil": 4.5,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-kebab-wrap.html",
+              "a": {
+                "Chicken breast": 170.9,
+                "Whole wheat pita": 114.6,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 75,
+                "Extra virgin olive oil": 7.5,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-skewers.html",
+              "a": {
+                "Chicken breast": 182.6,
+                "Baby potatoes": 302.9,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 80.3,
+                "Extra virgin olive oil": 7.5,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 192.4,
+                "Apple": 190.3,
+                "Smooth almond butter": 24.4
+              }
+            }
           ]
         },
         {
@@ -1411,6 +3575,60 @@
             "recipe-skewers.html",
             "recipe-kebab-wrap.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 78.4,
+                "Plain nonfat Greek yogurt": 169.9,
+                "Smooth almond butter": 21.1,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-skewers.html",
+              "a": {
+                "Chicken breast": 205.3,
+                "Baby potatoes": 236.1,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 79.6,
+                "Extra virgin olive oil": 9.2,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-kebab-wrap.html",
+              "a": {
+                "Chicken breast": 208.2,
+                "Whole wheat pita": 83.7,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 81.4,
+                "Extra virgin olive oil": 9.2,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 201.5,
+                "Apple": 177.7,
+                "Smooth almond butter": 25.9
+              }
+            }
           ]
         },
         {
@@ -1422,6 +3640,64 @@
             "recipe-kebab-wrap.html",
             "recipe-skewers.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 142.8,
+                "Whole wheat pita": 84,
+                "Spinach": 40,
+                "Feta": 24.8,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 4.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-kebab-wrap.html",
+              "a": {
+                "Chicken breast": 178.2,
+                "Whole wheat pita": 105.1,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 74.7,
+                "Extra virgin olive oil": 7.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-skewers.html",
+              "a": {
+                "Chicken breast": 187.6,
+                "Baby potatoes": 283.6,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 79.7,
+                "Extra virgin olive oil": 7.9,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 197.3,
+                "Apple": 190.9,
+                "Smooth almond butter": 25
+              }
+            }
           ]
         },
         {
@@ -1433,6 +3709,64 @@
             "recipe-skewers.html",
             "recipe-kebab-wrap.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 140.5,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 24.8,
+                "Whole grain bread": 88.2,
+                "Extra virgin olive oil": 4.5,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-skewers.html",
+              "a": {
+                "Chicken breast": 182.6,
+                "Baby potatoes": 302.9,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 80.3,
+                "Extra virgin olive oil": 7.5,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-kebab-wrap.html",
+              "a": {
+                "Chicken breast": 170.9,
+                "Whole wheat pita": 114.6,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 75,
+                "Extra virgin olive oil": 7.5,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 192.4,
+                "Apple": 190.3,
+                "Smooth almond butter": 24.4
+              }
+            }
           ]
         },
         {
@@ -1444,6 +3778,60 @@
             "recipe-kebab-wrap.html",
             "recipe-skewers.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 78.4,
+                "Plain nonfat Greek yogurt": 169.9,
+                "Smooth almond butter": 21.1,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-kebab-wrap.html",
+              "a": {
+                "Chicken breast": 208.2,
+                "Whole wheat pita": 83.7,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 81.4,
+                "Extra virgin olive oil": 9.2,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-skewers.html",
+              "a": {
+                "Chicken breast": 205.3,
+                "Baby potatoes": 236.1,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 79.6,
+                "Extra virgin olive oil": 9.2,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 201.5,
+                "Apple": 177.7,
+                "Smooth almond butter": 25.9
+              }
+            }
           ]
         },
         {
@@ -1455,6 +3843,64 @@
             "recipe-skewers.html",
             "recipe-kebab-wrap.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 142.8,
+                "Whole wheat pita": 84,
+                "Spinach": 40,
+                "Feta": 24.8,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 4.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-skewers.html",
+              "a": {
+                "Chicken breast": 187.6,
+                "Baby potatoes": 283.6,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 79.7,
+                "Extra virgin olive oil": 7.9,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-kebab-wrap.html",
+              "a": {
+                "Chicken breast": 178.2,
+                "Whole wheat pita": 105.1,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 74.7,
+                "Extra virgin olive oil": 7.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 197.3,
+                "Apple": 190.9,
+                "Smooth almond butter": 25
+              }
+            }
           ]
         },
         {
@@ -1466,6 +3912,64 @@
             "recipe-kebab-wrap.html",
             "recipe-skewers.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 140.5,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 24.8,
+                "Whole grain bread": 88.2,
+                "Extra virgin olive oil": 4.5,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-kebab-wrap.html",
+              "a": {
+                "Chicken breast": 170.9,
+                "Whole wheat pita": 114.6,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 75,
+                "Extra virgin olive oil": 7.5,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-skewers.html",
+              "a": {
+                "Chicken breast": 182.6,
+                "Baby potatoes": 302.9,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 80.3,
+                "Extra virgin olive oil": 7.5,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 192.4,
+                "Apple": 190.3,
+                "Smooth almond butter": 24.4
+              }
+            }
           ]
         }
       ]
@@ -1482,6 +3986,68 @@
             "w1-gyro.html",
             "w1-burger.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 128.3,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 22,
+                "Whole grain bread": 67.5,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-gyro.html",
+              "a": {
+                "Chicken breast": 179.5,
+                "Whole wheat pita": 100.4,
+                "Plain nonfat Greek yogurt": 85.7,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Extra virgin olive oil": 3.6,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-burger.html",
+              "a": {
+                "93% lean ground turkey": 181,
+                "Baby potatoes": 270.7,
+                "Whole grain bread": 62.7,
+                "Feta": 22.2,
+                "Extra virgin olive oil": 3.5,
+                "Plain nonfat Greek yogurt": 45,
+                "Garlic": 6,
+                "Cherry tomatoes": 80,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 196.1,
+                "Apple": 183.9,
+                "Smooth almond butter": 19.7
+              }
+            }
           ]
         },
         {
@@ -1493,6 +4059,64 @@
             "w1-burger.html",
             "w1-gyro.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 63.2,
+                "Plain nonfat Greek yogurt": 154.1,
+                "Smooth almond butter": 14.9,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "w1-burger.html",
+              "a": {
+                "93% lean ground turkey": 217,
+                "Baby potatoes": 252.8,
+                "Whole grain bread": 56,
+                "Feta": 23.2,
+                "Extra virgin olive oil": 4.9,
+                "Plain nonfat Greek yogurt": 50.7,
+                "Garlic": 6,
+                "Cherry tomatoes": 80,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-gyro.html",
+              "a": {
+                "Chicken breast": 208.4,
+                "Whole wheat pita": 65,
+                "Plain nonfat Greek yogurt": 85.2,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Extra virgin olive oil": 4.1,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 207.5,
+                "Apple": 168.1,
+                "Smooth almond butter": 21.8
+              }
+            }
           ]
         },
         {
@@ -1504,6 +4128,68 @@
             "w1-gyro.html",
             "w1-burger.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 149.8,
+                "Whole wheat pita": 79.3,
+                "Spinach": 40,
+                "Feta": 22.9,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-gyro.html",
+              "a": {
+                "Chicken breast": 177.1,
+                "Whole wheat pita": 85,
+                "Plain nonfat Greek yogurt": 75.1,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Extra virgin olive oil": 3.8,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-burger.html",
+              "a": {
+                "93% lean ground turkey": 192,
+                "Baby potatoes": 261.8,
+                "Whole grain bread": 57.4,
+                "Feta": 22.5,
+                "Extra virgin olive oil": 4,
+                "Plain nonfat Greek yogurt": 45.2,
+                "Garlic": 6,
+                "Cherry tomatoes": 80,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 189.9,
+                "Apple": 170.6,
+                "Smooth almond butter": 19.4
+              }
+            }
           ]
         },
         {
@@ -1515,6 +4201,68 @@
             "w1-burger.html",
             "w1-gyro.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 128.3,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 22,
+                "Whole grain bread": 67.5,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-burger.html",
+              "a": {
+                "93% lean ground turkey": 181,
+                "Baby potatoes": 270.7,
+                "Whole grain bread": 62.7,
+                "Feta": 22.2,
+                "Extra virgin olive oil": 3.5,
+                "Plain nonfat Greek yogurt": 45,
+                "Garlic": 6,
+                "Cherry tomatoes": 80,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-gyro.html",
+              "a": {
+                "Chicken breast": 179.5,
+                "Whole wheat pita": 100.4,
+                "Plain nonfat Greek yogurt": 85.7,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Extra virgin olive oil": 3.6,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 196.1,
+                "Apple": 183.9,
+                "Smooth almond butter": 19.7
+              }
+            }
           ]
         },
         {
@@ -1526,6 +4274,64 @@
             "w1-gyro.html",
             "w1-burger.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 63.2,
+                "Plain nonfat Greek yogurt": 154.1,
+                "Smooth almond butter": 14.9,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "w1-gyro.html",
+              "a": {
+                "Chicken breast": 208.4,
+                "Whole wheat pita": 65,
+                "Plain nonfat Greek yogurt": 85.2,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Extra virgin olive oil": 4.1,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-burger.html",
+              "a": {
+                "93% lean ground turkey": 217,
+                "Baby potatoes": 252.8,
+                "Whole grain bread": 56,
+                "Feta": 23.2,
+                "Extra virgin olive oil": 4.9,
+                "Plain nonfat Greek yogurt": 50.7,
+                "Garlic": 6,
+                "Cherry tomatoes": 80,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 207.5,
+                "Apple": 168.1,
+                "Smooth almond butter": 21.8
+              }
+            }
           ]
         },
         {
@@ -1537,6 +4343,68 @@
             "w1-burger.html",
             "w1-gyro.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 149.8,
+                "Whole wheat pita": 79.3,
+                "Spinach": 40,
+                "Feta": 22.9,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-burger.html",
+              "a": {
+                "93% lean ground turkey": 192,
+                "Baby potatoes": 261.8,
+                "Whole grain bread": 57.4,
+                "Feta": 22.5,
+                "Extra virgin olive oil": 4,
+                "Plain nonfat Greek yogurt": 45.2,
+                "Garlic": 6,
+                "Cherry tomatoes": 80,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-gyro.html",
+              "a": {
+                "Chicken breast": 177.1,
+                "Whole wheat pita": 85,
+                "Plain nonfat Greek yogurt": 75.1,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Extra virgin olive oil": 3.8,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 189.9,
+                "Apple": 170.6,
+                "Smooth almond butter": 19.4
+              }
+            }
           ]
         },
         {
@@ -1548,6 +4416,68 @@
             "w1-gyro.html",
             "w1-burger.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 128.3,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 22,
+                "Whole grain bread": 67.5,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-gyro.html",
+              "a": {
+                "Chicken breast": 179.5,
+                "Whole wheat pita": 100.4,
+                "Plain nonfat Greek yogurt": 85.7,
+                "Cucumber": 100,
+                "Cherry tomatoes": 100,
+                "Extra virgin olive oil": 3.6,
+                "Lemon juice": 15,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-burger.html",
+              "a": {
+                "93% lean ground turkey": 181,
+                "Baby potatoes": 270.7,
+                "Whole grain bread": 62.7,
+                "Feta": 22.2,
+                "Extra virgin olive oil": 3.5,
+                "Plain nonfat Greek yogurt": 45,
+                "Garlic": 6,
+                "Cherry tomatoes": 80,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 196.1,
+                "Apple": 183.9,
+                "Smooth almond butter": 19.7
+              }
+            }
           ]
         }
       ]
@@ -1564,6 +4494,63 @@
             "recipe-pesto.html",
             "recipe-pasta.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 148.3,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 21.7,
+                "Whole grain bread": 86.7,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-pesto.html",
+              "a": {
+                "Chicken breast": 178.2,
+                "Whole grain bread": 110.5,
+                "Tomato": 100,
+                "Basil pesto": 20.4,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Black pepper": 0.3,
+                "Fine salt": 0.6
+              }
+            },
+            {
+              "p": "recipe-pasta.html",
+              "a": {
+                "Chicken breast": 164.4,
+                "Whole wheat pasta, dry": 103.2,
+                "Tomato sauce": 150,
+                "Parmesan": 20.1,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 199.2,
+                "Apple": 190.7,
+                "Smooth almond butter": 16.4
+              }
+            }
           ]
         },
         {
@@ -1575,6 +4562,59 @@
             "recipe-pasta.html",
             "recipe-pesto.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 77.7,
+                "Plain nonfat Greek yogurt": 173.7,
+                "Smooth almond butter": 15.5,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-pasta.html",
+              "a": {
+                "Chicken breast": 205.3,
+                "Whole wheat pasta, dry": 73,
+                "Tomato sauce": 150,
+                "Parmesan": 23.3,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-pesto.html",
+              "a": {
+                "Chicken breast": 203.7,
+                "Whole grain bread": 95.9,
+                "Tomato": 100,
+                "Basil pesto": 22.4,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Black pepper": 0.3,
+                "Fine salt": 0.6
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 207.6,
+                "Apple": 179.2,
+                "Smooth almond butter": 20.8
+              }
+            }
           ]
         },
         {
@@ -1586,6 +4626,63 @@
             "recipe-pesto.html",
             "recipe-pasta.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 151.2,
+                "Whole wheat pita": 85,
+                "Spinach": 40,
+                "Feta": 22.2,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-pesto.html",
+              "a": {
+                "Chicken breast": 183.2,
+                "Whole grain bread": 105.8,
+                "Tomato": 100,
+                "Basil pesto": 21,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Black pepper": 0.3,
+                "Fine salt": 0.6
+              }
+            },
+            {
+              "p": "recipe-pasta.html",
+              "a": {
+                "Chicken breast": 171.4,
+                "Whole wheat pasta, dry": 92.7,
+                "Tomato sauce": 150,
+                "Parmesan": 20.8,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 201.5,
+                "Apple": 189.9,
+                "Smooth almond butter": 17.9
+              }
+            }
           ]
         },
         {
@@ -1597,6 +4694,63 @@
             "recipe-pasta.html",
             "recipe-pesto.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 148.3,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 21.7,
+                "Whole grain bread": 86.7,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-pasta.html",
+              "a": {
+                "Chicken breast": 164.4,
+                "Whole wheat pasta, dry": 103.2,
+                "Tomato sauce": 150,
+                "Parmesan": 20.1,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-pesto.html",
+              "a": {
+                "Chicken breast": 178.2,
+                "Whole grain bread": 110.5,
+                "Tomato": 100,
+                "Basil pesto": 20.4,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Black pepper": 0.3,
+                "Fine salt": 0.6
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 199.2,
+                "Apple": 190.7,
+                "Smooth almond butter": 16.4
+              }
+            }
           ]
         },
         {
@@ -1608,6 +4762,59 @@
             "recipe-pesto.html",
             "recipe-pasta.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 77.7,
+                "Plain nonfat Greek yogurt": 173.7,
+                "Smooth almond butter": 15.5,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-pesto.html",
+              "a": {
+                "Chicken breast": 203.7,
+                "Whole grain bread": 95.9,
+                "Tomato": 100,
+                "Basil pesto": 22.4,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Black pepper": 0.3,
+                "Fine salt": 0.6
+              }
+            },
+            {
+              "p": "recipe-pasta.html",
+              "a": {
+                "Chicken breast": 205.3,
+                "Whole wheat pasta, dry": 73,
+                "Tomato sauce": 150,
+                "Parmesan": 23.3,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 207.6,
+                "Apple": 179.2,
+                "Smooth almond butter": 20.8
+              }
+            }
           ]
         },
         {
@@ -1619,6 +4826,63 @@
             "recipe-pasta.html",
             "recipe-pesto.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 151.2,
+                "Whole wheat pita": 85,
+                "Spinach": 40,
+                "Feta": 22.2,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-pasta.html",
+              "a": {
+                "Chicken breast": 171.4,
+                "Whole wheat pasta, dry": 92.7,
+                "Tomato sauce": 150,
+                "Parmesan": 20.8,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-pesto.html",
+              "a": {
+                "Chicken breast": 183.2,
+                "Whole grain bread": 105.8,
+                "Tomato": 100,
+                "Basil pesto": 21,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Black pepper": 0.3,
+                "Fine salt": 0.6
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 201.5,
+                "Apple": 189.9,
+                "Smooth almond butter": 17.9
+              }
+            }
           ]
         },
         {
@@ -1630,6 +4894,63 @@
             "recipe-pesto.html",
             "recipe-pasta.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 148.3,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 21.7,
+                "Whole grain bread": 86.7,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-pesto.html",
+              "a": {
+                "Chicken breast": 178.2,
+                "Whole grain bread": 110.5,
+                "Tomato": 100,
+                "Basil pesto": 20.4,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Black pepper": 0.3,
+                "Fine salt": 0.6
+              }
+            },
+            {
+              "p": "recipe-pasta.html",
+              "a": {
+                "Chicken breast": 164.4,
+                "Whole wheat pasta, dry": 103.2,
+                "Tomato sauce": 150,
+                "Parmesan": 20.1,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 199.2,
+                "Apple": 190.7,
+                "Smooth almond butter": 16.4
+              }
+            }
           ]
         }
       ]
@@ -1646,6 +4967,64 @@
             "recipe-dijon.html",
             "recipe-provencal.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 144.4,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 24.4,
+                "Whole grain bread": 100.4,
+                "Extra virgin olive oil": 2.2,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-dijon.html",
+              "a": {
+                "Chicken breast": 153.9,
+                "Whole grain bread": 127.4,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 75.7,
+                "Extra virgin olive oil": 5.3,
+                "Dijon mustard": 10,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-provencal.html",
+              "a": {
+                "Chicken breast": 183.8,
+                "Baby potatoes": 355.2,
+                "Tomato": 150,
+                "Feta": 24.5,
+                "Extra virgin olive oil": 5.5,
+                "Herbes de Provence": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 192.7,
+                "Apple": 204.9,
+                "Smooth almond butter": 22.5
+              }
+            }
           ]
         },
         {
@@ -1657,6 +5036,60 @@
             "recipe-provencal.html",
             "recipe-dijon.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 82.2,
+                "Plain nonfat Greek yogurt": 172.6,
+                "Smooth almond butter": 18.8,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-provencal.html",
+              "a": {
+                "Chicken breast": 201,
+                "Baby potatoes": 268.9,
+                "Tomato": 150,
+                "Feta": 24.7,
+                "Extra virgin olive oil": 6.6,
+                "Herbes de Provence": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-dijon.html",
+              "a": {
+                "Chicken breast": 202.8,
+                "Whole grain bread": 106.2,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 84.1,
+                "Extra virgin olive oil": 6.7,
+                "Dijon mustard": 10,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 199.6,
+                "Apple": 182.7,
+                "Smooth almond butter": 23.9
+              }
+            }
           ]
         },
         {
@@ -1668,6 +5101,64 @@
             "recipe-dijon.html",
             "recipe-provencal.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 138.9,
+                "Whole wheat pita": 89.9,
+                "Spinach": 40,
+                "Feta": 24.1,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 2.4,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-dijon.html",
+              "a": {
+                "Chicken breast": 166.1,
+                "Whole grain bread": 122.3,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 75.5,
+                "Extra virgin olive oil": 5.7,
+                "Dijon mustard": 10,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-provencal.html",
+              "a": {
+                "Chicken breast": 187.6,
+                "Baby potatoes": 327.8,
+                "Tomato": 150,
+                "Feta": 24.5,
+                "Extra virgin olive oil": 5.8,
+                "Herbes de Provence": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 203.1,
+                "Apple": 206.9,
+                "Smooth almond butter": 23.5
+              }
+            }
           ]
         },
         {
@@ -1679,6 +5170,64 @@
             "recipe-provencal.html",
             "recipe-dijon.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 144.4,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 24.4,
+                "Whole grain bread": 100.4,
+                "Extra virgin olive oil": 2.2,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-provencal.html",
+              "a": {
+                "Chicken breast": 183.8,
+                "Baby potatoes": 355.2,
+                "Tomato": 150,
+                "Feta": 24.5,
+                "Extra virgin olive oil": 5.5,
+                "Herbes de Provence": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-dijon.html",
+              "a": {
+                "Chicken breast": 153.9,
+                "Whole grain bread": 127.4,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 75.7,
+                "Extra virgin olive oil": 5.3,
+                "Dijon mustard": 10,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 192.7,
+                "Apple": 204.9,
+                "Smooth almond butter": 22.5
+              }
+            }
           ]
         },
         {
@@ -1690,6 +5239,60 @@
             "recipe-dijon.html",
             "recipe-provencal.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 82.2,
+                "Plain nonfat Greek yogurt": 172.6,
+                "Smooth almond butter": 18.8,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-dijon.html",
+              "a": {
+                "Chicken breast": 202.8,
+                "Whole grain bread": 106.2,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 84.1,
+                "Extra virgin olive oil": 6.7,
+                "Dijon mustard": 10,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-provencal.html",
+              "a": {
+                "Chicken breast": 201,
+                "Baby potatoes": 268.9,
+                "Tomato": 150,
+                "Feta": 24.7,
+                "Extra virgin olive oil": 6.6,
+                "Herbes de Provence": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 199.6,
+                "Apple": 182.7,
+                "Smooth almond butter": 23.9
+              }
+            }
           ]
         },
         {
@@ -1701,6 +5304,64 @@
             "recipe-provencal.html",
             "recipe-dijon.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 138.9,
+                "Whole wheat pita": 89.9,
+                "Spinach": 40,
+                "Feta": 24.1,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 2.4,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-provencal.html",
+              "a": {
+                "Chicken breast": 187.6,
+                "Baby potatoes": 327.8,
+                "Tomato": 150,
+                "Feta": 24.5,
+                "Extra virgin olive oil": 5.8,
+                "Herbes de Provence": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-dijon.html",
+              "a": {
+                "Chicken breast": 166.1,
+                "Whole grain bread": 122.3,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 75.5,
+                "Extra virgin olive oil": 5.7,
+                "Dijon mustard": 10,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 203.1,
+                "Apple": 206.9,
+                "Smooth almond butter": 23.5
+              }
+            }
           ]
         },
         {
@@ -1712,6 +5373,64 @@
             "recipe-dijon.html",
             "recipe-provencal.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 144.4,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 24.4,
+                "Whole grain bread": 100.4,
+                "Extra virgin olive oil": 2.2,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-dijon.html",
+              "a": {
+                "Chicken breast": 153.9,
+                "Whole grain bread": 127.4,
+                "Spinach": 100,
+                "Plain nonfat Greek yogurt": 75.7,
+                "Extra virgin olive oil": 5.3,
+                "Dijon mustard": 10,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-provencal.html",
+              "a": {
+                "Chicken breast": 183.8,
+                "Baby potatoes": 355.2,
+                "Tomato": 150,
+                "Feta": 24.5,
+                "Extra virgin olive oil": 5.5,
+                "Herbes de Provence": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 192.7,
+                "Apple": 204.9,
+                "Smooth almond butter": 22.5
+              }
+            }
           ]
         }
       ]
@@ -1728,6 +5447,64 @@
             "recipe-hummus-bowl.html",
             "recipe-steak-kebab.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 161.7,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 22.2,
+                "Whole grain bread": 84.1,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-hummus-bowl.html",
+              "a": {
+                "Chicken breast": 202.9,
+                "Brown rice, dry": 83.7,
+                "Cucumber": 150,
+                "Hummus": 66.7,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-steak-kebab.html",
+              "a": {
+                "Sirloin steak": 183.8,
+                "Baby potatoes": 280,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 88.2,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 209.6,
+                "Apple": 185,
+                "Smooth almond butter": 17.3
+              }
+            }
           ]
         },
         {
@@ -1739,6 +5516,60 @@
             "recipe-steak-kebab.html",
             "recipe-hummus-bowl.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 76.2,
+                "Plain nonfat Greek yogurt": 180.6,
+                "Smooth almond butter": 16,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-steak-kebab.html",
+              "a": {
+                "Sirloin steak": 211,
+                "Baby potatoes": 237.1,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 95.8,
+                "Extra virgin olive oil": 3,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-hummus-bowl.html",
+              "a": {
+                "Chicken breast": 237.8,
+                "Brown rice, dry": 55.1,
+                "Cucumber": 150,
+                "Hummus": 67,
+                "Extra virgin olive oil": 2.9,
+                "Ground cumin": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 212,
+                "Apple": 176.7,
+                "Smooth almond butter": 21
+              }
+            }
           ]
         },
         {
@@ -1750,6 +5581,64 @@
             "recipe-hummus-bowl.html",
             "recipe-steak-kebab.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 161.6,
+                "Whole wheat pita": 82.5,
+                "Spinach": 40,
+                "Feta": 22.7,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-hummus-bowl.html",
+              "a": {
+                "Chicken breast": 207.6,
+                "Brown rice, dry": 74.4,
+                "Cucumber": 150,
+                "Hummus": 66.8,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-steak-kebab.html",
+              "a": {
+                "Sirloin steak": 190.3,
+                "Baby potatoes": 266.3,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 87.9,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 209.3,
+                "Apple": 184.4,
+                "Smooth almond butter": 18.8
+              }
+            }
           ]
         },
         {
@@ -1761,6 +5650,64 @@
             "recipe-steak-kebab.html",
             "recipe-hummus-bowl.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 161.7,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 22.2,
+                "Whole grain bread": 84.1,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-steak-kebab.html",
+              "a": {
+                "Sirloin steak": 183.8,
+                "Baby potatoes": 280,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 88.2,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-hummus-bowl.html",
+              "a": {
+                "Chicken breast": 202.9,
+                "Brown rice, dry": 83.7,
+                "Cucumber": 150,
+                "Hummus": 66.7,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 209.6,
+                "Apple": 185,
+                "Smooth almond butter": 17.3
+              }
+            }
           ]
         },
         {
@@ -1772,6 +5719,60 @@
             "recipe-hummus-bowl.html",
             "recipe-steak-kebab.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 76.2,
+                "Plain nonfat Greek yogurt": 180.6,
+                "Smooth almond butter": 16,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-hummus-bowl.html",
+              "a": {
+                "Chicken breast": 237.8,
+                "Brown rice, dry": 55.1,
+                "Cucumber": 150,
+                "Hummus": 67,
+                "Extra virgin olive oil": 2.9,
+                "Ground cumin": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-steak-kebab.html",
+              "a": {
+                "Sirloin steak": 211,
+                "Baby potatoes": 237.1,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 95.8,
+                "Extra virgin olive oil": 3,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 212,
+                "Apple": 176.7,
+                "Smooth almond butter": 21
+              }
+            }
           ]
         },
         {
@@ -1783,6 +5784,64 @@
             "recipe-steak-kebab.html",
             "recipe-hummus-bowl.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 161.6,
+                "Whole wheat pita": 82.5,
+                "Spinach": 40,
+                "Feta": 22.7,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-steak-kebab.html",
+              "a": {
+                "Sirloin steak": 190.3,
+                "Baby potatoes": 266.3,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 87.9,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-hummus-bowl.html",
+              "a": {
+                "Chicken breast": 207.6,
+                "Brown rice, dry": 74.4,
+                "Cucumber": 150,
+                "Hummus": 66.8,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 209.3,
+                "Apple": 184.4,
+                "Smooth almond butter": 18.8
+              }
+            }
           ]
         },
         {
@@ -1794,6 +5853,64 @@
             "recipe-hummus-bowl.html",
             "recipe-steak-kebab.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 161.7,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 22.2,
+                "Whole grain bread": 84.1,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-hummus-bowl.html",
+              "a": {
+                "Chicken breast": 202.9,
+                "Brown rice, dry": 83.7,
+                "Cucumber": 150,
+                "Hummus": 66.7,
+                "Extra virgin olive oil": 2.8,
+                "Ground cumin": 1,
+                "Garlic": 6,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-steak-kebab.html",
+              "a": {
+                "Sirloin steak": 183.8,
+                "Baby potatoes": 280,
+                "Bell pepper": 150,
+                "Plain nonfat Greek yogurt": 88.2,
+                "Extra virgin olive oil": 2.8,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 209.6,
+                "Apple": 185,
+                "Smooth almond butter": 17.3
+              }
+            }
           ]
         }
       ]
@@ -1810,6 +5927,64 @@
             "recipe-lemon-wrap.html",
             "recipe-meatballs.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 144.4,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 23.2,
+                "Whole grain bread": 82.9,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-lemon-wrap.html",
+              "a": {
+                "Chicken breast": 169.7,
+                "Whole wheat pita": 102.2,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 72.5,
+                "Extra virgin olive oil": 2.8,
+                "Lemon juice": 15,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-meatballs.html",
+              "a": {
+                "93% lean ground turkey": 173,
+                "Whole wheat pasta, dry": 89.6,
+                "Tomato sauce": 150,
+                "Parmesan": 22.6,
+                "Extra virgin olive oil": 2.9,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 197.9,
+                "Apple": 185.2,
+                "Smooth almond butter": 20.8
+              }
+            }
           ]
         },
         {
@@ -1821,6 +5996,60 @@
             "recipe-meatballs.html",
             "recipe-lemon-wrap.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 76.9,
+                "Plain nonfat Greek yogurt": 175.1,
+                "Smooth almond butter": 17,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-meatballs.html",
+              "a": {
+                "93% lean ground turkey": 192.1,
+                "Whole wheat pasta, dry": 69.6,
+                "Tomato sauce": 150,
+                "Parmesan": 23.5,
+                "Extra virgin olive oil": 3.6,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-lemon-wrap.html",
+              "a": {
+                "Chicken breast": 211.8,
+                "Whole wheat pita": 73.7,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 83.2,
+                "Extra virgin olive oil": 3.7,
+                "Lemon juice": 15,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 211.9,
+                "Apple": 177.3,
+                "Smooth almond butter": 22.4
+              }
+            }
           ]
         },
         {
@@ -1832,6 +6061,64 @@
             "recipe-lemon-wrap.html",
             "recipe-meatballs.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 151.5,
+                "Whole wheat pita": 82,
+                "Spinach": 40,
+                "Feta": 23.5,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-lemon-wrap.html",
+              "a": {
+                "Chicken breast": 176.8,
+                "Whole wheat pita": 93.2,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 72.6,
+                "Extra virgin olive oil": 3.2,
+                "Lemon juice": 15,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-meatballs.html",
+              "a": {
+                "93% lean ground turkey": 177,
+                "Whole wheat pasta, dry": 83.7,
+                "Tomato sauce": 150,
+                "Parmesan": 22.9,
+                "Extra virgin olive oil": 3.4,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 198.2,
+                "Apple": 183.1,
+                "Smooth almond butter": 21.1
+              }
+            }
           ]
         },
         {
@@ -1843,6 +6130,64 @@
             "recipe-meatballs.html",
             "recipe-lemon-wrap.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 144.4,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 23.2,
+                "Whole grain bread": 82.9,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-meatballs.html",
+              "a": {
+                "93% lean ground turkey": 173,
+                "Whole wheat pasta, dry": 89.6,
+                "Tomato sauce": 150,
+                "Parmesan": 22.6,
+                "Extra virgin olive oil": 2.9,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-lemon-wrap.html",
+              "a": {
+                "Chicken breast": 169.7,
+                "Whole wheat pita": 102.2,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 72.5,
+                "Extra virgin olive oil": 2.8,
+                "Lemon juice": 15,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 197.9,
+                "Apple": 185.2,
+                "Smooth almond butter": 20.8
+              }
+            }
           ]
         },
         {
@@ -1854,6 +6199,60 @@
             "recipe-lemon-wrap.html",
             "recipe-meatballs.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 76.9,
+                "Plain nonfat Greek yogurt": 175.1,
+                "Smooth almond butter": 17,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-lemon-wrap.html",
+              "a": {
+                "Chicken breast": 211.8,
+                "Whole wheat pita": 73.7,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 83.2,
+                "Extra virgin olive oil": 3.7,
+                "Lemon juice": 15,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-meatballs.html",
+              "a": {
+                "93% lean ground turkey": 192.1,
+                "Whole wheat pasta, dry": 69.6,
+                "Tomato sauce": 150,
+                "Parmesan": 23.5,
+                "Extra virgin olive oil": 3.6,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 211.9,
+                "Apple": 177.3,
+                "Smooth almond butter": 22.4
+              }
+            }
           ]
         },
         {
@@ -1865,6 +6264,64 @@
             "recipe-meatballs.html",
             "recipe-lemon-wrap.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 151.5,
+                "Whole wheat pita": 82,
+                "Spinach": 40,
+                "Feta": 23.5,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-meatballs.html",
+              "a": {
+                "93% lean ground turkey": 177,
+                "Whole wheat pasta, dry": 83.7,
+                "Tomato sauce": 150,
+                "Parmesan": 22.9,
+                "Extra virgin olive oil": 3.4,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-lemon-wrap.html",
+              "a": {
+                "Chicken breast": 176.8,
+                "Whole wheat pita": 93.2,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 72.6,
+                "Extra virgin olive oil": 3.2,
+                "Lemon juice": 15,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 198.2,
+                "Apple": 183.1,
+                "Smooth almond butter": 21.1
+              }
+            }
           ]
         },
         {
@@ -1876,6 +6333,64 @@
             "recipe-lemon-wrap.html",
             "recipe-meatballs.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 144.4,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 23.2,
+                "Whole grain bread": 82.9,
+                "Extra virgin olive oil": 1.8,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-lemon-wrap.html",
+              "a": {
+                "Chicken breast": 169.7,
+                "Whole wheat pita": 102.2,
+                "Tomato": 150,
+                "Plain nonfat Greek yogurt": 72.5,
+                "Extra virgin olive oil": 2.8,
+                "Lemon juice": 15,
+                "Smoked paprika": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-meatballs.html",
+              "a": {
+                "93% lean ground turkey": 173,
+                "Whole wheat pasta, dry": 89.6,
+                "Tomato sauce": 150,
+                "Parmesan": 22.6,
+                "Extra virgin olive oil": 2.9,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 197.9,
+                "Apple": 185.2,
+                "Smooth almond butter": 20.8
+              }
+            }
           ]
         }
       ]
@@ -1892,6 +6407,65 @@
             "recipe-herb-steak.html",
             "recipe-roast-garlic.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 147.9,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 24.1,
+                "Whole grain bread": 85.6,
+                "Extra virgin olive oil": 2.2,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-herb-steak.html",
+              "a": {
+                "Sirloin steak": 177.2,
+                "Brown rice, dry": 87.3,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 86.2,
+                "Extra virgin olive oil": 5.7,
+                "Dried parsley": 1,
+                "Garlic": 6,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-roast-garlic.html",
+              "a": {
+                "Chicken breast": 182.8,
+                "Baby potatoes": 281.2,
+                "Broccoli": 150,
+                "Plain nonfat Greek yogurt": 80.6,
+                "Extra virgin olive oil": 5.1,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 198.8,
+                "Apple": 186.8,
+                "Smooth almond butter": 22.9
+              }
+            }
           ]
         },
         {
@@ -1903,6 +6477,61 @@
             "recipe-roast-garlic.html",
             "recipe-herb-steak.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 77.7,
+                "Plain nonfat Greek yogurt": 172.3,
+                "Smooth almond butter": 18.4,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-roast-garlic.html",
+              "a": {
+                "Chicken breast": 212.2,
+                "Baby potatoes": 241.6,
+                "Broccoli": 150,
+                "Plain nonfat Greek yogurt": 83.1,
+                "Extra virgin olive oil": 6,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-herb-steak.html",
+              "a": {
+                "Sirloin steak": 210.7,
+                "Brown rice, dry": 58.3,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 83.5,
+                "Extra virgin olive oil": 6.1,
+                "Dried parsley": 1,
+                "Garlic": 6,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 204.2,
+                "Apple": 178.4,
+                "Smooth almond butter": 23.6
+              }
+            }
           ]
         },
         {
@@ -1914,6 +6543,65 @@
             "recipe-herb-steak.html",
             "recipe-roast-garlic.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 149.8,
+                "Whole wheat pita": 83,
+                "Spinach": 40,
+                "Feta": 24.2,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 2.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-herb-steak.html",
+              "a": {
+                "Sirloin steak": 183.1,
+                "Brown rice, dry": 78.4,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 84.3,
+                "Extra virgin olive oil": 5.9,
+                "Dried parsley": 1,
+                "Garlic": 6,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-roast-garlic.html",
+              "a": {
+                "Chicken breast": 188.7,
+                "Baby potatoes": 269,
+                "Broccoli": 150,
+                "Plain nonfat Greek yogurt": 80.6,
+                "Extra virgin olive oil": 5.4,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 200.7,
+                "Apple": 187.1,
+                "Smooth almond butter": 23
+              }
+            }
           ]
         },
         {
@@ -1925,6 +6613,65 @@
             "recipe-roast-garlic.html",
             "recipe-herb-steak.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 147.9,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 24.1,
+                "Whole grain bread": 85.6,
+                "Extra virgin olive oil": 2.2,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-roast-garlic.html",
+              "a": {
+                "Chicken breast": 182.8,
+                "Baby potatoes": 281.2,
+                "Broccoli": 150,
+                "Plain nonfat Greek yogurt": 80.6,
+                "Extra virgin olive oil": 5.1,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-herb-steak.html",
+              "a": {
+                "Sirloin steak": 177.2,
+                "Brown rice, dry": 87.3,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 86.2,
+                "Extra virgin olive oil": 5.7,
+                "Dried parsley": 1,
+                "Garlic": 6,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 198.8,
+                "Apple": 186.8,
+                "Smooth almond butter": 22.9
+              }
+            }
           ]
         },
         {
@@ -1936,6 +6683,61 @@
             "recipe-herb-steak.html",
             "recipe-roast-garlic.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-oats.html",
+              "a": {
+                "Rolled oats": 77.7,
+                "Plain nonfat Greek yogurt": 172.3,
+                "Smooth almond butter": 18.4,
+                "Strawberries": 150
+              }
+            },
+            {
+              "p": "recipe-herb-steak.html",
+              "a": {
+                "Sirloin steak": 210.7,
+                "Brown rice, dry": 58.3,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 83.5,
+                "Extra virgin olive oil": 6.1,
+                "Dried parsley": 1,
+                "Garlic": 6,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-roast-garlic.html",
+              "a": {
+                "Chicken breast": 212.2,
+                "Baby potatoes": 241.6,
+                "Broccoli": 150,
+                "Plain nonfat Greek yogurt": 83.1,
+                "Extra virgin olive oil": 6,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 204.2,
+                "Apple": 178.4,
+                "Smooth almond butter": 23.6
+              }
+            }
           ]
         },
         {
@@ -1947,6 +6749,65 @@
             "recipe-roast-garlic.html",
             "recipe-herb-steak.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-wrap.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 149.8,
+                "Whole wheat pita": 83,
+                "Spinach": 40,
+                "Feta": 24.2,
+                "Cherry tomatoes": 80,
+                "Extra virgin olive oil": 2.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-roast-garlic.html",
+              "a": {
+                "Chicken breast": 188.7,
+                "Baby potatoes": 269,
+                "Broccoli": 150,
+                "Plain nonfat Greek yogurt": 80.6,
+                "Extra virgin olive oil": 5.4,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-herb-steak.html",
+              "a": {
+                "Sirloin steak": 183.1,
+                "Brown rice, dry": 78.4,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 84.3,
+                "Extra virgin olive oil": 5.9,
+                "Dried parsley": 1,
+                "Garlic": 6,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 200.7,
+                "Apple": 187.1,
+                "Smooth almond butter": 23
+              }
+            }
           ]
         },
         {
@@ -1958,6 +6819,65 @@
             "recipe-herb-steak.html",
             "recipe-roast-garlic.html",
             "w1-snack.html"
+          ],
+          "meals": [
+            {
+              "p": "w1-drinks.html",
+              "a": {
+                "H-E-B 30g Protein Nutritional Shake, Vanilla": 1,
+                "Ground coffee": 12
+              }
+            },
+            {
+              "p": "w1-eggs.html",
+              "a": {
+                "Eggs": 100,
+                "Liquid egg whites": 147.9,
+                "Spinach": 40,
+                "Cherry tomatoes": 80,
+                "Feta": 24.1,
+                "Whole grain bread": 85.6,
+                "Extra virgin olive oil": 2.2,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-herb-steak.html",
+              "a": {
+                "Sirloin steak": 177.2,
+                "Brown rice, dry": 87.3,
+                "Cucumber": 150,
+                "Plain nonfat Greek yogurt": 86.2,
+                "Extra virgin olive oil": 5.7,
+                "Dried parsley": 1,
+                "Garlic": 6,
+                "Lemon juice": 15,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "recipe-roast-garlic.html",
+              "a": {
+                "Chicken breast": 182.8,
+                "Baby potatoes": 281.2,
+                "Broccoli": 150,
+                "Plain nonfat Greek yogurt": 80.6,
+                "Extra virgin olive oil": 5.1,
+                "Garlic": 6,
+                "Dried oregano": 1,
+                "Fine salt": 0.6,
+                "Black pepper": 0.3
+              }
+            },
+            {
+              "p": "w1-snack.html",
+              "a": {
+                "Plain nonfat Greek yogurt": 198.8,
+                "Apple": 186.8,
+                "Smooth almond butter": 22.9
+              }
+            }
           ]
         }
       ]
@@ -2332,19 +7252,19 @@
       "pantry": true,
       "est": false
     },
-    "Fairlife Nutrition Plan vanilla": {
-      "cap": null,
-      "price": null,
-      "size": "11 fl oz per bottle",
-      "url": null,
-      "pantry": false,
-      "est": false
-    },
     "Ground coffee": {
       "cap": 340.1942775,
       "price": 8.98,
       "size": "12 oz",
       "url": "https://www.heb.com/product-detail/cafe-ol-by-h-e-b-taste-of-austin-medium-roast-ground-coffee/2141922",
+      "pantry": true,
+      "est": false
+    },
+    "H-E-B 30g Protein Nutritional Shake, Vanilla": {
+      "cap": 12,
+      "price": 19.98,
+      "size": "12 × 11 fl oz bottles",
+      "url": "https://www.heb.com/product-detail/h-e-b-30g-protein-nutritional-shakes-12-pk-bottles-vanilla/6444003",
       "pantry": true,
       "est": false
     }
