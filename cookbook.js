@@ -102,7 +102,7 @@ if (plan && market) {
         const need = row.need + (row.n === product ? extras : 0);
         const own = item.pantry ? Number(stock[row.n]) || 0 : 0;
         const buy = item.cap ? Math.max(0, Math.ceil((need - own - 1e-7) / item.cap)) : need;
-        const left = item.pantry ? qty(Math.max(0, own + buy * item.cap - need)) : 0;
+        const left = item.pantry ? Math.max(0, own + buy * item.cap - need) : 0;
         const cost = item.price === null ? 0 : buy * item.price;
         weekly += cost;
         if (item.pantry) stock[row.n] = left;

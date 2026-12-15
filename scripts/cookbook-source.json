@@ -6904,7 +6904,7 @@
   "catalog": {
     "Eggs": {
       "cap": 600,
-      "price": 2.66,
+      "price": 1.97,
       "size": "12 large eggs",
       "url": "https://www.heb.com/product-detail/h-e-b-grade-aa-cage-free-large-brown-eggs/1011641",
       "pantry": false,
@@ -6912,7 +6912,7 @@
     },
     "Liquid egg whites": {
       "cap": 907.18474,
-      "price": 4.87,
+      "price": 4.78,
       "size": "32 oz",
       "url": "https://www.heb.com/product-detail/hill-country-fare-liquid-egg-whites/1412036",
       "pantry": false,
@@ -6920,7 +6920,7 @@
     },
     "Spinach": {
       "cap": 141.747615625,
-      "price": 3.14,
+      "price": 2.79,
       "size": "5 oz",
       "url": "https://www.heb.com/product-detail/h-e-b-organics-fresh-baby-spinach/7497509",
       "pantry": false,
@@ -6932,7 +6932,8 @@
       "size": "10 oz",
       "url": "https://www.heb.com/product-detail/village-farms-sweet-cabernet-cherry-tomato/2235618",
       "pantry": false,
-      "est": false
+      "est": false,
+      "unavailable": true
     },
     "Feta": {
       "cap": 272.155422,
@@ -6940,11 +6941,12 @@
       "size": "avg. 0.6 lb",
       "url": "https://www.heb.com/product-detail/h-e-b-feta-cheese-crumbles/1504308",
       "pantry": false,
-      "est": true
+      "est": true,
+      "unavailable": true
     },
     "Whole grain bread": {
       "cap": 566.9904625,
-      "price": 2.68,
+      "price": 2.38,
       "size": "20 oz",
       "url": "https://www.heb.com/product-detail/h-e-b-100-whole-wheat-sliced-bread/672611",
       "pantry": false,
@@ -6952,7 +6954,7 @@
     },
     "Extra virgin olive oil": {
       "cap": 1365,
-      "price": 19.98,
+      "price": 16.98,
       "size": "1.5 L",
       "url": "https://www.heb.com/product-detail/h-e-b-extra-virgin-olive-oil/862775",
       "pantry": true,
@@ -6992,15 +6994,15 @@
     },
     "Chicken breast": {
       "cap": 2199.9229944999997,
-      "price": 10.82,
-      "size": "avg. 4.85 lb ($2.23/lb)",
+      "price": 9.65,
+      "size": "avg. 4.85 lb ($1.99/lb)",
       "url": "https://www.heb.com/product-detail/fresh-boneless-skinless-chicken-breasts-value-pack/372565",
       "pantry": false,
       "est": true
     },
     "Baby potatoes": {
       "cap": 680.388555,
-      "price": 3.88,
+      "price": 2.79,
       "size": "1.5 lb",
       "url": "https://www.heb.com/product-detail/fresh-baby-gold-potatoes/1530771",
       "pantry": false,
@@ -7008,7 +7010,7 @@
     },
     "Broccoli": {
       "cap": 340.1942775,
-      "price": 2.58,
+      "price": 1.97,
       "size": "12 oz",
       "url": "https://www.heb.com/product-detail/h-e-b-broccoli-florets-12-oz/1742409",
       "pantry": false,
@@ -7016,7 +7018,7 @@
     },
     "Lemon juice": {
       "cap": 270,
-      "price": 3.92,
+      "price": 3.49,
       "size": "2 lb fresh lemons",
       "url": "https://www.heb.com/product-detail/h-e-b-fresh-lemons/5695503",
       "pantry": false,
@@ -7040,7 +7042,7 @@
     },
     "Cucumber": {
       "cap": 180,
-      "price": 0.65,
+      "price": 0.55,
       "size": "1 cucumber",
       "url": "https://www.heb.com/product-detail/fresh-cucumber/319432",
       "pantry": false,
@@ -7056,7 +7058,7 @@
     },
     "Apple": {
       "cap": 1200,
-      "price": 2.98,
+      "price": 1.95,
       "size": "3 lb bag",
       "url": "https://www.heb.com/product-detail/h-e-b-fresh-gala-apples/10540517",
       "pantry": false,
@@ -7076,7 +7078,8 @@
       "size": "10 oz",
       "url": "https://www.heb.com/product-detail/esti-original-hummus/16913584",
       "pantry": false,
-      "est": false
+      "est": false,
+      "unavailable": true
     },
     "Tomato": {
       "cap": 125,
@@ -7092,11 +7095,12 @@
       "size": "1 lb order ($7.97/lb)",
       "url": "https://www.heb.com/product-detail/h-e-b-lean-ground-beef-93-lean/1275447",
       "pantry": false,
-      "est": true
+      "est": true,
+      "unavailable": true
     },
     "Bell pepper": {
       "cap": 115,
-      "price": 0.62,
+      "price": 0.78,
       "size": "1 green bell pepper",
       "url": "https://www.heb.com/product-detail/fresh-green-bell-pepper/374700",
       "pantry": false,
@@ -7104,7 +7108,7 @@
     },
     "Whole wheat pasta, dry": {
       "cap": 453.59237,
-      "price": 1.78,
+      "price": 1.65,
       "size": "16 oz",
       "url": "https://www.heb.com/product-detail/h-e-b-organics-whole-wheat-spaghetti/1739776",
       "pantry": true,
@@ -7132,11 +7136,12 @@
       "size": "avg. 1.75 lb ($12.49/lb)",
       "url": "https://www.heb.com/product-detail/h-e-b-prime-1-beef-boneless-top-sirloin-steak/372083",
       "pantry": false,
-      "est": true
+      "est": true,
+      "unavailable": true
     },
     "Butter": {
       "cap": 453.59237,
-      "price": 6.24,
+      "price": 5.85,
       "size": "16 oz",
       "url": "https://www.heb.com/product-detail/h-e-b-organics-unsalted-butter/887244",
       "pantry": false,
@@ -7156,11 +7161,12 @@
       "size": "8 oz",
       "url": "https://www.heb.com/product-detail/galbani-cheese-fresh-mozzarella-original/1708802",
       "pantry": false,
-      "est": false
+      "est": false,
+      "unavailable": true
     },
     "Basil pesto": {
       "cap": 189.94180493750002,
-      "price": 2.88,
+      "price": 2.45,
       "size": "6.7 oz",
       "url": "https://www.heb.com/product-detail/h-e-b-basil-pesto/2269353",
       "pantry": false,
@@ -7172,11 +7178,12 @@
       "size": "6.7 oz",
       "url": "https://www.heb.com/product-detail/delallo-whole-sun-dried-tomatoes/1773634",
       "pantry": false,
-      "est": false
+      "est": false,
+      "unavailable": true
     },
     "Dijon mustard": {
       "cap": 340.1942775,
-      "price": 1.77,
+      "price": 1.49,
       "size": "12 oz",
       "url": "https://www.heb.com/product-detail/h-e-b-dijon-mustard/909592",
       "pantry": true,
@@ -7188,7 +7195,8 @@
       "size": "8.5 oz",
       "url": "https://www.heb.com/product-detail/central-market-aged-balsamic-vinegar-of-modena/1779003",
       "pantry": true,
-      "est": false
+      "est": false,
+      "unavailable": true
     },
     "Dried oregano": {
       "cap": 14.1747615625,
@@ -7208,7 +7216,7 @@
     },
     "Black pepper": {
       "cap": 113.3980925,
-      "price": 3.78,
+      "price": 3.72,
       "size": "4 oz",
       "url": "https://www.heb.com/product-detail/h-e-b-pure-ground-black-pepper/125167",
       "pantry": true,
@@ -7236,11 +7244,12 @@
       "size": "¼ lb bulk order ($5.88/lb)",
       "url": "https://www.heb.com/product-detail/southern-style-spices-bulk-ground-coriander/7956",
       "pantry": true,
-      "est": false
+      "est": false,
+      "unavailable": true
     },
     "Ground cinnamon": {
       "cap": 51.029141625,
-      "price": 2.58,
+      "price": 2.28,
       "size": "1.8 oz",
       "url": "https://www.heb.com/product-detail/h-e-b-ground-cinnamon-seasoning/1627073",
       "pantry": true,
@@ -7260,7 +7269,8 @@
       "size": "1.75 oz",
       "url": "https://www.heb.com/product-detail/pereg-kosher-dried-basil/11547025",
       "pantry": true,
-      "est": false
+      "est": false,
+      "unavailable": true
     },
     "Herbes de Provence": {
       "cap": 18.427190031250003,

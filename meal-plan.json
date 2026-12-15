@@ -417,7 +417,7 @@
  "catalog": {
   "Eggs": {
    "cap": 600,
-   "price": 2.66,
+   "price": 1.97,
    "size": "12 large eggs",
    "url": "https://www.heb.com/product-detail/h-e-b-grade-aa-cage-free-large-brown-eggs/1011641",
    "pantry": false,
@@ -425,7 +425,7 @@
   },
   "Liquid egg whites": {
    "cap": 907.18474,
-   "price": 4.87,
+   "price": 4.78,
    "size": "32 oz",
    "url": "https://www.heb.com/product-detail/hill-country-fare-liquid-egg-whites/1412036",
    "pantry": false,
@@ -433,7 +433,7 @@
   },
   "Spinach": {
    "cap": 141.747615625,
-   "price": 3.14,
+   "price": 2.79,
    "size": "5 oz",
    "url": "https://www.heb.com/product-detail/h-e-b-organics-fresh-baby-spinach/7497509",
    "pantry": false,
@@ -445,7 +445,8 @@
    "size": "10 oz",
    "url": "https://www.heb.com/product-detail/village-farms-sweet-cabernet-cherry-tomato/2235618",
    "pantry": false,
-   "est": false
+   "est": false,
+   "unavailable": true
   },
   "Feta": {
    "cap": 272.155422,
@@ -453,11 +454,12 @@
    "size": "avg. 0.6 lb",
    "url": "https://www.heb.com/product-detail/h-e-b-feta-cheese-crumbles/1504308",
    "pantry": false,
-   "est": true
+   "est": true,
+   "unavailable": true
   },
   "Whole grain bread": {
    "cap": 566.9904625,
-   "price": 2.68,
+   "price": 2.38,
    "size": "20 oz",
    "url": "https://www.heb.com/product-detail/h-e-b-100-whole-wheat-sliced-bread/672611",
    "pantry": false,
@@ -465,7 +467,7 @@
   },
   "Extra virgin olive oil": {
    "cap": 1365,
-   "price": 19.98,
+   "price": 16.98,
    "size": "1.5 L",
    "url": "https://www.heb.com/product-detail/h-e-b-extra-virgin-olive-oil/862775",
    "pantry": true,
@@ -505,15 +507,15 @@
   },
   "Chicken breast": {
    "cap": 2199.9229944999997,
-   "price": 10.82,
-   "size": "avg. 4.85 lb ($2.23/lb)",
+   "price": 9.65,
+   "size": "avg. 4.85 lb ($1.99/lb)",
    "url": "https://www.heb.com/product-detail/fresh-boneless-skinless-chicken-breasts-value-pack/372565",
    "pantry": false,
    "est": true
   },
   "Baby potatoes": {
    "cap": 680.388555,
-   "price": 3.88,
+   "price": 2.79,
    "size": "1.5 lb",
    "url": "https://www.heb.com/product-detail/fresh-baby-gold-potatoes/1530771",
    "pantry": false,
@@ -521,7 +523,7 @@
   },
   "Broccoli": {
    "cap": 340.1942775,
-   "price": 2.58,
+   "price": 1.97,
    "size": "12 oz",
    "url": "https://www.heb.com/product-detail/h-e-b-broccoli-florets-12-oz/1742409",
    "pantry": false,
@@ -529,7 +531,7 @@
   },
   "Lemon juice": {
    "cap": 270,
-   "price": 3.92,
+   "price": 3.49,
    "size": "2 lb fresh lemons",
    "url": "https://www.heb.com/product-detail/h-e-b-fresh-lemons/5695503",
    "pantry": false,
@@ -553,7 +555,7 @@
   },
   "Cucumber": {
    "cap": 180,
-   "price": 0.65,
+   "price": 0.55,
    "size": "1 cucumber",
    "url": "https://www.heb.com/product-detail/fresh-cucumber/319432",
    "pantry": false,
@@ -569,7 +571,7 @@
   },
   "Apple": {
    "cap": 1200,
-   "price": 2.98,
+   "price": 1.95,
    "size": "3 lb bag",
    "url": "https://www.heb.com/product-detail/h-e-b-fresh-gala-apples/10540517",
    "pantry": false,
@@ -589,7 +591,8 @@
    "size": "10 oz",
    "url": "https://www.heb.com/product-detail/esti-original-hummus/16913584",
    "pantry": false,
-   "est": false
+   "est": false,
+   "unavailable": true
   },
   "Tomato": {
    "cap": 125,
@@ -605,11 +608,12 @@
    "size": "1 lb order ($7.97/lb)",
    "url": "https://www.heb.com/product-detail/h-e-b-lean-ground-beef-93-lean/1275447",
    "pantry": false,
-   "est": true
+   "est": true,
+   "unavailable": true
   },
   "Bell pepper": {
    "cap": 115,
-   "price": 0.62,
+   "price": 0.78,
    "size": "1 green bell pepper",
    "url": "https://www.heb.com/product-detail/fresh-green-bell-pepper/374700",
    "pantry": false,
@@ -617,7 +621,7 @@
   },
   "Whole wheat pasta, dry": {
    "cap": 453.59237,
-   "price": 1.78,
+   "price": 1.65,
    "size": "16 oz",
    "url": "https://www.heb.com/product-detail/h-e-b-organics-whole-wheat-spaghetti/1739776",
    "pantry": true,
@@ -645,11 +649,12 @@
    "size": "avg. 1.75 lb ($12.49/lb)",
    "url": "https://www.heb.com/product-detail/h-e-b-prime-1-beef-boneless-top-sirloin-steak/372083",
    "pantry": false,
-   "est": true
+   "est": true,
+   "unavailable": true
   },
   "Butter": {
    "cap": 453.59237,
-   "price": 6.24,
+   "price": 5.85,
    "size": "16 oz",
    "url": "https://www.heb.com/product-detail/h-e-b-organics-unsalted-butter/887244",
    "pantry": false,
@@ -669,11 +674,12 @@
    "size": "8 oz",
    "url": "https://www.heb.com/product-detail/galbani-cheese-fresh-mozzarella-original/1708802",
    "pantry": false,
-   "est": false
+   "est": false,
+   "unavailable": true
   },
   "Basil pesto": {
    "cap": 189.94180493750002,
-   "price": 2.88,
+   "price": 2.45,
    "size": "6.7 oz",
    "url": "https://www.heb.com/product-detail/h-e-b-basil-pesto/2269353",
    "pantry": false,
@@ -685,11 +691,12 @@
    "size": "6.7 oz",
    "url": "https://www.heb.com/product-detail/delallo-whole-sun-dried-tomatoes/1773634",
    "pantry": false,
-   "est": false
+   "est": false,
+   "unavailable": true
   },
   "Dijon mustard": {
    "cap": 340.1942775,
-   "price": 1.77,
+   "price": 1.49,
    "size": "12 oz",
    "url": "https://www.heb.com/product-detail/h-e-b-dijon-mustard/909592",
    "pantry": true,
@@ -701,7 +708,8 @@
    "size": "8.5 oz",
    "url": "https://www.heb.com/product-detail/central-market-aged-balsamic-vinegar-of-modena/1779003",
    "pantry": true,
-   "est": false
+   "est": false,
+   "unavailable": true
   },
   "Dried oregano": {
    "cap": 14.1747615625,
@@ -721,7 +729,7 @@
   },
   "Black pepper": {
    "cap": 113.3980925,
-   "price": 3.78,
+   "price": 3.72,
    "size": "4 oz",
    "url": "https://www.heb.com/product-detail/h-e-b-pure-ground-black-pepper/125167",
    "pantry": true,
@@ -749,11 +757,12 @@
    "size": "¼ lb bulk order ($5.88/lb)",
    "url": "https://www.heb.com/product-detail/southern-style-spices-bulk-ground-coriander/7956",
    "pantry": true,
-   "est": false
+   "est": false,
+   "unavailable": true
   },
   "Ground cinnamon": {
    "cap": 51.029141625,
-   "price": 2.58,
+   "price": 2.28,
    "size": "1.8 oz",
    "url": "https://www.heb.com/product-detail/h-e-b-ground-cinnamon-seasoning/1627073",
    "pantry": true,
@@ -773,7 +782,8 @@
    "size": "1.75 oz",
    "url": "https://www.heb.com/product-detail/pereg-kosher-dried-basil/11547025",
    "pantry": true,
-   "est": false
+   "est": false,
+   "unavailable": true
   },
   "Herbes de Provence": {
    "cap": 18.427190031250003,
@@ -7348,7 +7358,7 @@
     "own": 0,
     "buy": 1,
     "left": 172.9000000000001,
-    "subtotal": 2.98
+    "subtotal": 1.95
    },
    {
     "n": "Baby potatoes",
@@ -7356,7 +7366,7 @@
     "own": 0,
     "buy": 3,
     "left": 602.165665,
-    "subtotal": 11.64
+    "subtotal": 8.370000000000001
    },
    {
     "n": "Black pepper",
@@ -7364,7 +7374,7 @@
     "own": 0,
     "buy": 1,
     "left": 107.6980925,
-    "subtotal": 3.78
+    "subtotal": 3.72
    },
    {
     "n": "Broccoli",
@@ -7372,7 +7382,7 @@
     "own": 0,
     "buy": 2,
     "left": 80.388555,
-    "subtotal": 5.16
+    "subtotal": 3.94
    },
    {
     "n": "Brown rice, dry",
@@ -7396,7 +7406,7 @@
     "own": 0,
     "buy": 1,
     "left": 145.12299449999955,
-    "subtotal": 10.82
+    "subtotal": 9.65
    },
    {
     "n": "Cucumber",
@@ -7404,7 +7414,7 @@
     "own": 0,
     "buy": 8,
     "left": 40,
-    "subtotal": 5.2
+    "subtotal": 4.4
    },
    {
     "n": "Dried oregano",
@@ -7420,7 +7430,7 @@
     "own": 0,
     "buy": 1,
     "left": 100,
-    "subtotal": 2.66
+    "subtotal": 1.97
    },
    {
     "n": "Extra virgin olive oil",
@@ -7428,7 +7438,7 @@
     "own": 0,
     "buy": 1,
     "left": 1325.8,
-    "subtotal": 19.98
+    "subtotal": 16.98
    },
    {
     "n": "Feta",
@@ -7484,7 +7494,7 @@
     "own": 0,
     "buy": 1,
     "left": 85,
-    "subtotal": 3.92
+    "subtotal": 3.49
    },
    {
     "n": "Liquid egg whites",
@@ -7492,7 +7502,7 @@
     "own": 0,
     "buy": 1,
     "left": 117.28474000000006,
-    "subtotal": 4.87
+    "subtotal": 4.78
    },
    {
     "n": "Plain nonfat Greek yogurt",
@@ -7532,7 +7542,7 @@
     "own": 0,
     "buy": 2,
     "left": 83.49523125000002,
-    "subtotal": 6.28
+    "subtotal": 5.58
    },
    {
     "n": "Strawberries",
@@ -7548,7 +7558,7 @@
     "own": 0,
     "buy": 1,
     "left": 202.59046250000006,
-    "subtotal": 2.68
+    "subtotal": 2.38
    },
    {
     "n": "Whole wheat pita",
@@ -7566,7 +7576,7 @@
     "own": 0,
     "buy": 2,
     "left": 1073.6,
-    "subtotal": 5.96
+    "subtotal": 3.9
    },
    {
     "n": "Balsamic vinegar",
@@ -7606,7 +7616,7 @@
     "own": 0,
     "buy": 2,
     "left": 1959.2459889999996,
-    "subtotal": 21.64
+    "subtotal": 19.3
    },
    {
     "n": "Dried basil",
@@ -7622,7 +7632,7 @@
     "own": 0,
     "buy": 1,
     "left": 100,
-    "subtotal": 2.66
+    "subtotal": 1.97
    },
    {
     "n": "Extra virgin olive oil",
@@ -7678,7 +7688,7 @@
     "own": 0,
     "buy": 1,
     "left": 196.78474000000006,
-    "subtotal": 4.87
+    "subtotal": 4.78
    },
    {
     "n": "Mozzarella",
@@ -7718,7 +7728,7 @@
     "own": 0,
     "buy": 7,
     "left": 92.23330937500009,
-    "subtotal": 21.98
+    "subtotal": 19.53
    },
    {
     "n": "Strawberries",
@@ -7750,7 +7760,7 @@
     "own": 0,
     "buy": 2,
     "left": 96.38092500000016,
-    "subtotal": 5.36
+    "subtotal": 4.76
    },
    {
     "n": "Whole wheat pita",
@@ -7768,7 +7778,7 @@
     "own": 0,
     "buy": 2,
     "left": 1125.9,
-    "subtotal": 5.96
+    "subtotal": 3.9
    },
    {
     "n": "Black pepper",
@@ -7784,7 +7794,7 @@
     "own": 0,
     "buy": 4,
     "left": 310.77711,
-    "subtotal": 10.32
+    "subtotal": 7.88
    },
    {
     "n": "Brown rice, dry",
@@ -7800,7 +7810,7 @@
     "own": 0,
     "buy": 1,
     "left": 403.79237,
-    "subtotal": 6.24
+    "subtotal": 5.85
    },
    {
     "n": "Cherry tomatoes",
@@ -7816,7 +7826,7 @@
     "own": 0,
     "buy": 1,
     "left": 696.0229944999996,
-    "subtotal": 10.82
+    "subtotal": 9.65
    },
    {
     "n": "Cucumber",
@@ -7824,7 +7834,7 @@
     "own": 0,
     "buy": 6,
     "left": 30,
-    "subtotal": 3.9000000000000004
+    "subtotal": 3.3000000000000003
    },
    {
     "n": "Dried parsley",
@@ -7840,7 +7850,7 @@
     "own": 0,
     "buy": 1,
     "left": 100,
-    "subtotal": 2.66
+    "subtotal": 1.97
    },
    {
     "n": "Extra virgin olive oil",
@@ -7912,7 +7922,7 @@
     "own": 0,
     "buy": 1,
     "left": 114.48473999999999,
-    "subtotal": 4.87
+    "subtotal": 4.78
    },
    {
     "n": "Plain nonfat Greek yogurt",
@@ -7960,7 +7970,7 @@
     "own": 0,
     "buy": 2,
     "left": 83.49523125000002,
-    "subtotal": 6.28
+    "subtotal": 5.58
    },
    {
     "n": "Strawberries",
@@ -7976,7 +7986,7 @@
     "own": 0,
     "buy": 1,
     "left": 317.99046250000004,
-    "subtotal": 2.68
+    "subtotal": 2.38
    },
    {
     "n": "Whole wheat pita",
@@ -7994,7 +8004,7 @@
     "own": 0,
     "buy": 2,
     "left": 1108.1,
-    "subtotal": 5.96
+    "subtotal": 3.9
    },
    {
     "n": "Baby potatoes",
@@ -8002,7 +8012,7 @@
     "own": 0,
     "buy": 3,
     "left": 193.46566499999994,
-    "subtotal": 11.64
+    "subtotal": 8.370000000000001
    },
    {
     "n": "Bell pepper",
@@ -8010,7 +8020,7 @@
     "own": 0,
     "buy": 10,
     "left": 100,
-    "subtotal": 6.2
+    "subtotal": 7.800000000000001
    },
    {
     "n": "Black pepper",
@@ -8026,7 +8036,7 @@
     "own": 0,
     "buy": 4,
     "left": 310.77711,
-    "subtotal": 10.32
+    "subtotal": 7.88
    },
    {
     "n": "Brown rice, dry",
@@ -8050,7 +8060,7 @@
     "own": 0,
     "buy": 2,
     "left": 1792.1459889999996,
-    "subtotal": 21.64
+    "subtotal": 19.3
    },
    {
     "n": "Dried oregano",
@@ -8066,7 +8076,7 @@
     "own": 0,
     "buy": 1,
     "left": 100,
-    "subtotal": 2.66
+    "subtotal": 1.97
    },
    {
     "n": "Extra virgin olive oil",
@@ -8122,7 +8132,7 @@
     "own": 0,
     "buy": 1,
     "left": 168.78474000000006,
-    "subtotal": 4.87
+    "subtotal": 4.78
    },
    {
     "n": "Parmesan",
@@ -8170,7 +8180,7 @@
     "own": 0,
     "buy": 2,
     "left": 83.49523125000002,
-    "subtotal": 6.28
+    "subtotal": 5.58
    },
    {
     "n": "Strawberries",
@@ -8186,7 +8196,7 @@
     "own": 0,
     "buy": 1,
     "left": 308.99046250000004,
-    "subtotal": 2.68
+    "subtotal": 2.38
    },
    {
     "n": "Whole wheat pita",
@@ -8212,7 +8222,7 @@
     "own": 0,
     "buy": 2,
     "left": 1083.8,
-    "subtotal": 5.96
+    "subtotal": 3.9
    },
    {
     "n": "Bell pepper",
@@ -8220,7 +8230,7 @@
     "own": 0,
     "buy": 10,
     "left": 100,
-    "subtotal": 6.2
+    "subtotal": 7.800000000000001
    },
    {
     "n": "Black pepper",
@@ -8252,7 +8262,7 @@
     "own": 0,
     "buy": 1,
     "left": 839.2229944999997,
-    "subtotal": 10.82
+    "subtotal": 9.65
    },
    {
     "n": "Chickpeas, drained",
@@ -8268,7 +8278,7 @@
     "own": 0,
     "buy": 1,
     "left": 100,
-    "subtotal": 2.66
+    "subtotal": 1.97
    },
    {
     "n": "Extra virgin olive oil",
@@ -8308,7 +8318,7 @@
     "own": 0,
     "buy": 1,
     "left": 47.529141625,
-    "subtotal": 2.58
+    "subtotal": 2.28
    },
    {
     "n": "Ground coffee",
@@ -8340,7 +8350,7 @@
     "own": 0,
     "buy": 1,
     "left": 172.88474000000008,
-    "subtotal": 4.87
+    "subtotal": 4.78
    },
    {
     "n": "Plain nonfat Greek yogurt",
@@ -8380,7 +8390,7 @@
     "own": 0,
     "buy": 2,
     "left": 83.49523125000002,
-    "subtotal": 6.28
+    "subtotal": 5.58
    },
    {
     "n": "Strawberries",
@@ -8404,7 +8414,7 @@
     "own": 0,
     "buy": 1,
     "left": 301.79046250000005,
-    "subtotal": 2.68
+    "subtotal": 2.38
    },
    {
     "n": "Whole wheat pita",
@@ -8422,7 +8432,7 @@
     "own": 0,
     "buy": 2,
     "left": 1103.7,
-    "subtotal": 5.96
+    "subtotal": 3.9
    },
    {
     "n": "Baby potatoes",
@@ -8430,7 +8440,7 @@
     "own": 0,
     "buy": 3,
     "left": 148.665665,
-    "subtotal": 11.64
+    "subtotal": 8.370000000000001
    },
    {
     "n": "Bell pepper",
@@ -8438,7 +8448,7 @@
     "own": 0,
     "buy": 10,
     "left": 100,
-    "subtotal": 6.2
+    "subtotal": 7.800000000000001
    },
    {
     "n": "Black pepper",
@@ -8462,7 +8472,7 @@
     "own": 0,
     "buy": 2,
     "left": 1787.2459889999996,
-    "subtotal": 21.64
+    "subtotal": 19.3
    },
    {
     "n": "Cucumber",
@@ -8470,7 +8480,7 @@
     "own": 0,
     "buy": 6,
     "left": 30,
-    "subtotal": 3.9000000000000004
+    "subtotal": 3.3000000000000003
    },
    {
     "n": "Dried oregano",
@@ -8486,7 +8496,7 @@
     "own": 0,
     "buy": 1,
     "left": 100,
-    "subtotal": 2.66
+    "subtotal": 1.97
    },
    {
     "n": "Extra virgin olive oil",
@@ -8542,7 +8552,7 @@
     "own": 0,
     "buy": 1,
     "left": 208.28474000000006,
-    "subtotal": 4.87
+    "subtotal": 4.78
    },
    {
     "n": "Plain nonfat Greek yogurt",
@@ -8574,7 +8584,7 @@
     "own": 0,
     "buy": 2,
     "left": 83.49523125000002,
-    "subtotal": 6.28
+    "subtotal": 5.58
    },
    {
     "n": "Strawberries",
@@ -8590,7 +8600,7 @@
     "own": 0,
     "buy": 1,
     "left": 305.3904625,
-    "subtotal": 2.68
+    "subtotal": 2.38
    },
    {
     "n": "Whole wheat pita",
@@ -8616,7 +8626,7 @@
     "own": 0,
     "buy": 2,
     "left": 1184.4,
-    "subtotal": 5.96
+    "subtotal": 3.9
    },
    {
     "n": "Baby potatoes",
@@ -8624,7 +8634,7 @@
     "own": 0,
     "buy": 3,
     "left": 216.665665,
-    "subtotal": 11.64
+    "subtotal": 8.370000000000001
    },
    {
     "n": "Black pepper",
@@ -8648,7 +8658,7 @@
     "own": 0,
     "buy": 1,
     "left": 880.6229944999998,
-    "subtotal": 10.82
+    "subtotal": 9.65
    },
    {
     "n": "Cucumber",
@@ -8656,7 +8666,7 @@
     "own": 0,
     "buy": 4,
     "left": 20,
-    "subtotal": 2.6
+    "subtotal": 2.2
    },
    {
     "n": "Dried oregano",
@@ -8672,7 +8682,7 @@
     "own": 0,
     "buy": 1,
     "left": 100,
-    "subtotal": 2.66
+    "subtotal": 1.97
    },
    {
     "n": "Extra virgin olive oil",
@@ -8728,7 +8738,7 @@
     "own": 0,
     "buy": 1,
     "left": 165,
-    "subtotal": 3.92
+    "subtotal": 3.49
    },
    {
     "n": "Liquid egg whites",
@@ -8736,7 +8746,7 @@
     "own": 0,
     "buy": 1,
     "left": 215.18474000000003,
-    "subtotal": 4.87
+    "subtotal": 4.78
    },
    {
     "n": "Plain nonfat Greek yogurt",
@@ -8768,7 +8778,7 @@
     "own": 0,
     "buy": 2,
     "left": 83.49523125000002,
-    "subtotal": 6.28
+    "subtotal": 5.58
    },
    {
     "n": "Strawberries",
@@ -8784,7 +8794,7 @@
     "own": 0,
     "buy": 2,
     "left": 524.9809250000001,
-    "subtotal": 5.36
+    "subtotal": 4.76
    },
    {
     "n": "Whole wheat pita",
@@ -8802,7 +8812,7 @@
     "own": 0,
     "buy": 2,
     "left": 1103.5,
-    "subtotal": 5.96
+    "subtotal": 3.9
    },
    {
     "n": "Basil pesto",
@@ -8810,7 +8820,7 @@
     "own": 0,
     "buy": 1,
     "left": 22.84180493750003,
-    "subtotal": 2.88
+    "subtotal": 2.45
    },
    {
     "n": "Black pepper",
@@ -8834,7 +8844,7 @@
     "own": 0,
     "buy": 2,
     "left": 1829.9459889999994,
-    "subtotal": 21.64
+    "subtotal": 19.3
    },
    {
     "n": "Dried oregano",
@@ -8850,7 +8860,7 @@
     "own": 0,
     "buy": 1,
     "left": 100,
-    "subtotal": 2.66
+    "subtotal": 1.97
    },
    {
     "n": "Extra virgin olive oil",
@@ -8906,7 +8916,7 @@
     "own": 0,
     "buy": 1,
     "left": 177.18474000000003,
-    "subtotal": 4.87
+    "subtotal": 4.78
    },
    {
     "n": "Parmesan",
@@ -8946,7 +8956,7 @@
     "own": 0,
     "buy": 2,
     "left": 83.49523125000002,
-    "subtotal": 6.28
+    "subtotal": 5.58
    },
    {
     "n": "Strawberries",
@@ -8978,7 +8988,7 @@
     "own": 0,
     "buy": 2,
     "left": 152.18092500000012,
-    "subtotal": 5.36
+    "subtotal": 4.76
    },
    {
     "n": "Whole wheat pasta, dry",
@@ -8986,7 +8996,7 @@
     "own": 0,
     "buy": 2,
     "left": 295.28474000000006,
-    "subtotal": 3.56
+    "subtotal": 3.3
    },
    {
     "n": "Whole wheat pita",
@@ -9004,7 +9014,7 @@
     "own": 0,
     "buy": 2,
     "left": 1018.8,
-    "subtotal": 5.96
+    "subtotal": 3.9
    },
    {
     "n": "Baby potatoes",
@@ -9012,7 +9022,7 @@
     "own": 0,
     "buy": 4,
     "left": 513.4542200000001,
-    "subtotal": 15.52
+    "subtotal": 11.16
    },
    {
     "n": "Black pepper",
@@ -9036,7 +9046,7 @@
     "own": 0,
     "buy": 2,
     "left": 1891.8459889999995,
-    "subtotal": 21.64
+    "subtotal": 19.3
    },
    {
     "n": "Dijon mustard",
@@ -9044,7 +9054,7 @@
     "own": 0,
     "buy": 1,
     "left": 270.1942775,
-    "subtotal": 1.77
+    "subtotal": 1.49
    },
    {
     "n": "Eggs",
@@ -9052,7 +9062,7 @@
     "own": 0,
     "buy": 1,
     "left": 100,
-    "subtotal": 2.66
+    "subtotal": 1.97
    },
    {
     "n": "Extra virgin olive oil",
@@ -9116,7 +9126,7 @@
     "own": 0,
     "buy": 1,
     "left": 165,
-    "subtotal": 3.92
+    "subtotal": 3.49
    },
    {
     "n": "Liquid egg whites",
@@ -9124,7 +9134,7 @@
     "own": 0,
     "buy": 1,
     "left": 211.58474,
-    "subtotal": 4.87
+    "subtotal": 4.78
    },
    {
     "n": "Plain nonfat Greek yogurt",
@@ -9156,7 +9166,7 @@
     "own": 0,
     "buy": 7,
     "left": 92.23330937500009,
-    "subtotal": 21.98
+    "subtotal": 19.53
    },
    {
     "n": "Strawberries",
@@ -9180,7 +9190,7 @@
     "own": 0,
     "buy": 2,
     "left": 7.380925000000161,
-    "subtotal": 5.36
+    "subtotal": 4.76
    },
    {
     "n": "Whole wheat pita",
@@ -9198,7 +9208,7 @@
     "own": 0,
     "buy": 2,
     "left": 1108.4,
-    "subtotal": 5.96
+    "subtotal": 3.9
    },
    {
     "n": "Baby potatoes",
@@ -9206,7 +9216,7 @@
     "own": 0,
     "buy": 3,
     "left": 149.56566500000008,
-    "subtotal": 11.64
+    "subtotal": 8.370000000000001
    },
    {
     "n": "Bell pepper",
@@ -9214,7 +9224,7 @@
     "own": 0,
     "buy": 10,
     "left": 100,
-    "subtotal": 6.2
+    "subtotal": 7.800000000000001
    },
    {
     "n": "Black pepper",
@@ -9246,7 +9256,7 @@
     "own": 0,
     "buy": 1,
     "left": 696.8229944999998,
-    "subtotal": 10.82
+    "subtotal": 9.65
    },
    {
     "n": "Cucumber",
@@ -9254,7 +9264,7 @@
     "own": 0,
     "buy": 6,
     "left": 30,
-    "subtotal": 3.9000000000000004
+    "subtotal": 3.3000000000000003
    },
    {
     "n": "Dried oregano",
@@ -9270,7 +9280,7 @@
     "own": 0,
     "buy": 1,
     "left": 100,
-    "subtotal": 2.66
+    "subtotal": 1.97
    },
    {
     "n": "Extra virgin olive oil",
@@ -9342,7 +9352,7 @@
     "own": 0,
     "buy": 1,
     "left": 46.98473999999999,
-    "subtotal": 4.87
+    "subtotal": 4.78
    },
    {
     "n": "Plain nonfat Greek yogurt",
@@ -9382,7 +9392,7 @@
     "own": 0,
     "buy": 2,
     "left": 83.49523125000002,
-    "subtotal": 6.28
+    "subtotal": 5.58
    },
    {
     "n": "Strawberries",
@@ -9398,7 +9408,7 @@
     "own": 0,
     "buy": 1,
     "left": 308.99046250000004,
-    "subtotal": 2.68
+    "subtotal": 2.38
    },
    {
     "n": "Whole wheat pita",
@@ -9424,7 +9434,7 @@
     "own": 0,
     "buy": 2,
     "left": 1131.9,
-    "subtotal": 5.96
+    "subtotal": 3.9
    },
    {
     "n": "Black pepper",
@@ -9448,7 +9458,7 @@
     "own": 0,
     "buy": 1,
     "left": 879.8229944999998,
-    "subtotal": 10.82
+    "subtotal": 9.65
    },
    {
     "n": "Dried oregano",
@@ -9464,7 +9474,7 @@
     "own": 0,
     "buy": 1,
     "left": 100,
-    "subtotal": 2.66
+    "subtotal": 1.97
    },
    {
     "n": "Extra virgin olive oil",
@@ -9520,7 +9530,7 @@
     "own": 0,
     "buy": 1,
     "left": 165,
-    "subtotal": 3.92
+    "subtotal": 3.49
    },
    {
     "n": "Liquid egg whites",
@@ -9528,7 +9538,7 @@
     "own": 0,
     "buy": 1,
     "left": 163.48474,
-    "subtotal": 4.87
+    "subtotal": 4.78
    },
    {
     "n": "Parmesan",
@@ -9576,7 +9586,7 @@
     "own": 0,
     "buy": 2,
     "left": 83.49523125000002,
-    "subtotal": 6.28
+    "subtotal": 5.58
    },
    {
     "n": "Strawberries",
@@ -9608,7 +9618,7 @@
     "own": 0,
     "buy": 1,
     "left": 319.79046250000005,
-    "subtotal": 2.68
+    "subtotal": 2.38
    },
    {
     "n": "Whole wheat pasta, dry",
@@ -9616,7 +9626,7 @@
     "own": 295.28474000000006,
     "buy": 1,
     "left": 190.2771100000001,
-    "subtotal": 1.78
+    "subtotal": 1.65
    },
    {
     "n": "Whole wheat pita",
@@ -9634,7 +9644,7 @@
     "own": 0,
     "buy": 2,
     "left": 1114.1,
-    "subtotal": 5.96
+    "subtotal": 3.9
    },
    {
     "n": "Baby potatoes",
@@ -9642,7 +9652,7 @@
     "own": 0,
     "buy": 3,
     "left": 207.56566500000008,
-    "subtotal": 11.64
+    "subtotal": 8.370000000000001
    },
    {
     "n": "Black pepper",
@@ -9658,7 +9668,7 @@
     "own": 0,
     "buy": 4,
     "left": 310.77711,
-    "subtotal": 10.32
+    "subtotal": 7.88
    },
    {
     "n": "Brown rice, dry",
@@ -9682,7 +9692,7 @@
     "own": 0,
     "buy": 1,
     "left": 849.2229944999997,
-    "subtotal": 10.82
+    "subtotal": 9.65
    },
    {
     "n": "Cucumber",
@@ -9690,7 +9700,7 @@
     "own": 0,
     "buy": 6,
     "left": 30,
-    "subtotal": 3.9000000000000004
+    "subtotal": 3.3000000000000003
    },
    {
     "n": "Dried oregano",
@@ -9714,7 +9724,7 @@
     "own": 0,
     "buy": 1,
     "left": 100,
-    "subtotal": 2.66
+    "subtotal": 1.97
    },
    {
     "n": "Extra virgin olive oil",
@@ -9770,7 +9780,7 @@
     "own": 0,
     "buy": 1,
     "left": 165,
-    "subtotal": 3.92
+    "subtotal": 3.49
    },
    {
     "n": "Liquid egg whites",
@@ -9778,7 +9788,7 @@
     "own": 0,
     "buy": 1,
     "left": 165.58474,
-    "subtotal": 4.87
+    "subtotal": 4.78
    },
    {
     "n": "Plain nonfat Greek yogurt",
@@ -9818,7 +9828,7 @@
     "own": 0,
     "buy": 2,
     "left": 83.49523125000002,
-    "subtotal": 6.28
+    "subtotal": 5.58
    },
    {
     "n": "Strawberries",
@@ -9834,7 +9844,7 @@
     "own": 0,
     "buy": 1,
     "left": 311.3904625,
-    "subtotal": 2.68
+    "subtotal": 2.38
    },
    {
     "n": "Whole wheat pita",

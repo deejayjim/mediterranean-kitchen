@@ -147,7 +147,7 @@ if (plan && market) {
         const need = row.need + (row.n === product ? extras : 0);
         const own = item.pantry ? Number(stock[row.n]) || 0 : 0;
         const buy = item.cap ? Math.max(0, Math.ceil((need - own - 1e-7) / item.cap)) : need;
-        const left = item.pantry ? qty(Math.max(0, own + buy * item.cap - need)) : 0;
+        const left = item.pantry ? Math.max(0, own + buy * item.cap - need) : 0;
         const cost = item.price === null ? 0 : buy * item.price;
         weekly += cost;
         if (item.pantry) stock[row.n] = left;
@@ -257,10 +257,10 @@ function marketRows(ingredients,week){
    rows.push({n,need,own,buy,left,subtotal:c.price===null?null:buy*c.price});
  }
  marketByWeek.push(rows);
- return '<section class="card" id="market" data-market data-week="'+week+'"><h2>Weekly H-E-B grocery checklist</h2><p><strong data-cost>Estimated subtotal '+currency(subtotal)+'</strong> for priced items. Online H-E-B prices and package sizes checked December 15, 2026. The displayed store was generally Victoria H-E-B plus! Prices are reference estimates. Check Tech Ridge H-E-B in Austin for local price and stock.</p><p>Pantry quantities assume you start Week 1 with an empty pantry and keep unused dry goods and shelf-stable staples. “On hand” is the planned amount at the start of each week. Unopened shelf-stable shakes carry forward. Fresh items are budgeted weekly. Edited quantities represent stock on hand before the plan starts. Approximate yields and variable-weight packs can affect quantities.</p><div class="controls"><span data-status aria-live="polite"></span><button type="button" data-reset>Reset Week '+week+' checklist</button></div>'+rows.map(({n,need,own,buy,left,subtotal})=>{
+ return '<section class="card" id="market" data-market data-week="'+week+'"><h2>Weekly H-E-B grocery checklist</h2><p><strong data-cost>Estimated subtotal '+currency(subtotal)+'</strong> for priced items. Online H-E-B prices and package sizes checked December 15, 2026. Austin · Lamar and Rundberg H-E-B. Estimates include listed prices for items marked unavailable. Check nearby stores for those items. Sale prices and weights may change.</p><p>Pantry quantities assume you start Week 1 with an empty pantry and keep unused dry goods and shelf-stable staples. “On hand” is the planned amount at the start of each week. Unopened shelf-stable shakes carry forward. Fresh items are budgeted weekly. Edited quantities represent stock on hand before the plan starts. Approximate yields and variable-weight packs can affect quantities.</p><div class="controls"><span data-status aria-live="polite"></span><button type="button" data-reset>Reset Week '+week+' checklist</button></div>'+rows.map(({n,need,own,buy,left,subtotal})=>{
   const c=catalog[n];
   const buyText=c.url?(buy?buy+' × '+c.size+' · '+currency(c.price)+' each · '+currency(subtotal):'Use pantry stock'):'Buy '+grams(n,buy)+' separately · no matching H-E-B SKU verified';
-  return '<div class="market-row" data-product="'+esc(n)+'"><label><input type="checkbox" data-key="'+esc("med-kitchen:"+week+":"+n)+'"><span><strong>'+esc(n)+'</strong> · <span data-need>'+esc(grams(n,need))+' needed</span></span></label><p class="market-meta"><span data-purchase>'+esc(buyText)+(c.est?' · estimated yield/weight':'')+(c.pantry?' · '+esc(grams(n,own))+' on hand · '+esc(grams(n,left))+' carried forward':'')+'</span>'+(c.url?' · <a href="'+esc(c.url)+'">H-E-B product</a>':'')+'</p></div>';
+  return '<div class="market-row" data-product="'+esc(n)+'"><label><input type="checkbox" data-key="'+esc("med-kitchen:"+week+":"+n)+'"><span><strong>'+esc(n)+'</strong> · <span data-need>'+esc(grams(n,need))+' needed</span></span></label><p class="market-meta"><span data-purchase>'+esc(buyText)+(c.est?' · estimated yield/weight':'')+(c.pantry?' · '+esc(grams(n,own))+' on hand · '+esc(grams(n,left))+' carried forward':'')+'</span>'+(c.unavailable?' · <strong>Not sold at this store</strong>':'')+(c.url?' · <a href="'+esc(c.url)+'">H-E-B product</a>':'')+'</p></div>';
  }).join("")+'<p class="muted">Seven bottles cover the morning coffees. Optional shakes are extra. If you drink any from the same pack, subtract them from the planned carryover.</p></section>';
 }
 const options=weeks.map((_,i)=>'<option value="'+(i+1)+'">Week '+(i+1)+'</option>').join("");
