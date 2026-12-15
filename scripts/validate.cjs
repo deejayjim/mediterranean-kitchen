@@ -37,6 +37,8 @@ for (const [index,day] of plan.days.entries()) {
     values.forEach((v,i)=>sums[i]+=v);
     assert.equal(parseInt(schema.nutrition.calories),Math.round(values[3]));
   }
+  assert(sums[5]+plan.items["H-E-B 30g Protein Nutritional Shake, Vanilla"].values[5]<2300);
+  assert(sums[3]>=2350 && sums[3]<=2450);
   sums.forEach((v,i)=>close(v,[...day.macros,...day.extra][i]));
 }
 assert.equal(used.size,30);

@@ -11,16 +11,20 @@ function portions(paths){
  const adjustment={
  "Chicken breast":[.68,1.8,95],"93% lean ground beef":[.72,1.5,75],"93% lean ground turkey":[.72,1.65,85],"Sirloin steak":[.72,1.5,80],
  "Liquid egg whites":[.7,2.1,95],"Plain nonfat Greek yogurt":[.75,2.4,90],"Whole grain bread":[.65,1.5,35],"Rolled oats":[.55,1.5,30],"Brown rice, dry":[.65,1.8,35],"Whole wheat pasta, dry":[.65,1.6,35],"Baby potatoes":[.65,1.6,100],"Whole wheat pita":[.48,1.5,35],"Apple":[.7,1.6,70],"Chickpeas, drained":[.65,1.6,70],
- "Extra virgin olive oil":[.2,3.5,12],"Smooth almond butter":[.4,2,15],"Butter":[.5,1.4,5],"Feta":[.6,1.55,15],"Parmesan":[.6,1.55,15],"Mozzarella":[.6,1.55,20],"Basil pesto":[.6,1.55,12],"Hummus":[.45,1.6,25]
+ "Extra virgin olive oil":[.2,3.5,12],"Smooth almond butter":[.4,2,15],"Butter":[.5,1.4,5],"Feta":[.3,1.55,15],"Parmesan":[.6,1.55,15],"Mozzarella":[.6,1.55,20],"Basil pesto":[.6,1.55,12],"Hummus":[.45,1.6,25]
  };
  for(const meal of meals)for(const [n,q] of Object.entries(meal.a)){if(adjustment[n]){const [l,h,s]=adjustment[n];slots.push({meal,n,q,l:q*l,h:q*h,penalty:2/s**2});}}
  slots.sort((a,b)=>a.meal.p.localeCompare(b.meal.p)||a.n.localeCompare(b.n));
  const v=total(meals), target=[215,228,70];
+ let sodium=meals.reduce((sum,meal)=>sum+nutrients(meal.a)[2],0);
  for(let sweep=0;sweep<160;sweep++)for(const t of slots){
   const a=t.meal.a, prev=a[t.n], c=items[t.n].m;
-  const delta=c.reduce((s,k,i)=>s+k*(target[i]-v[i]),0)-t.penalty*(prev-t.q);
-  const next=Math.max(t.l,Math.min(t.h,prev+delta/(t.penalty+c.reduce((s,k)=>s+k*k,0))));
-  a[t.n]=next;for(let i=0;i<3;i++)v[i]+=(next-prev)*c[i];
+  const rate=items[t.n].extra[2];
+  const excess=Math.max(0,sodium-2010);
+  const sodiumPenalty=excess>0?0.02:0;
+  const delta=-0.02*excess*rate+c.reduce((s,k,i)=>s+k*(target[i]-v[i]),0)-t.penalty*(prev-t.q);
+  const next=Math.max(t.l,Math.min(t.h,prev+delta/(sodiumPenalty*rate**2+t.penalty+c.reduce((s,k)=>s+k*k,0))));
+  a[t.n]=next;sodium+=(next-prev)*rate;for(let i=0;i<3;i++)v[i]+=(next-prev)*c[i];
  }
  for(const t of slots)t.meal.a[t.n]=Math.round(t.meal.a[t.n]);
  return meals;
@@ -307,7 +311,7 @@ for(const [wi,w] of weeks.entries()){
   baseData.push({week,date:d.date,meals,macros:m,extra});
   return '<details id="day-'+(di+1)+'"><summary>'+esc(d.label)+'<br><small data-nutrition="'+esc(JSON.stringify([d.date,extra[0],...m,...extra.slice(1)]))+'">'+esc(nutritionLine(m,extra))+'</small></summary>'+meals.map(({type,p,path,a})=>'<article class="card"><h3>'+type+' · '+esc(r[p].n)+'</h3><p>'+esc(nutritionLine(macros(a),nutrients(a)))+'</p><ul>'+list(a).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul><a href="'+path+'">Open recipe and steps</a></article>').join("")+'<p><label><input type="checkbox" data-extra-shake="'+d.date+'"> Optional second H-E-B shake</label> · adds 160 kcal, 30 g protein, 3 g carbs and 3 g fat.</p></details>';
  }).join("\n");
- files["week"+week+".html"]=page(w.name,'<main>'+nav("","index.html#calendar",'<a href="#market">Market</a>'+(week>1?'<a href="week'+(week-1)+'.html">Previous week</a>':'')+(week<12?'<a href="week'+(week+1)+'.html">Next week</a>':''))+'<h1>'+esc(w.name)+'</h1><p>'+esc(dates(w))+'</p><p>Daily targets: 2,400 kcal · 215 g protein · 228 g carbs · 70 g fat. The morning H-E-B vanilla shake is included. The second bottle is optional and shown separately.</p><p class="muted">Nutrition estimates use the listed ingredient weights and verified labels where available. Calories come from food records and labels. <a href="nutrition.html">View nutrition sources and assumptions</a>. Individual product labels and cooking losses can vary.</p>'+menu+marketRows(ingredients,week)+'<script src="shopping-data.js"></script></main>');
+ files["week"+week+".html"]=page(w.name,'<main>'+nav("","index.html#calendar",'<a href="#market">Market</a>'+(week>1?'<a href="week'+(week-1)+'.html">Previous week</a>':'')+(week<12?'<a href="week'+(week+1)+'.html">Next week</a>':''))+'<h1>'+esc(w.name)+'</h1><p>'+esc(dates(w))+'</p><p>Planned sodium stays below 2,300 mg even with the optional shake. Daily targets: 2,400 kcal · 215 g protein · 228 g carbs · 70 g fat. The morning H-E-B vanilla shake is included. The second bottle is optional and shown separately.</p><p class="muted">Nutrition estimates use the listed ingredient weights and verified labels where available. Calories come from food records and labels. <a href="nutrition.html">View nutrition sources and assumptions</a>. Individual product labels and cooking losses can vary.</p>'+menu+marketRows(ingredients,week)+'<script src="shopping-data.js"></script></main>');
 }
 const recipeCards=Object.entries(r).map(([p,{n}])=>'<article class="card" data-recipe="'+esc(n)+'">'+photo(p)+'<h3>'+esc(n)+'</h3><a class="button" href="'+p+'">View recipe</a></article>').join("\n");
 const searchbox='<label>Search recipes <input id="search" type="search" placeholder="Chicken, steak, breakfast…"></label>';
