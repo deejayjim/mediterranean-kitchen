@@ -84,7 +84,7 @@ for (const form of document.querySelectorAll("[data-week-picker]")) {
   const select = form.querySelector("select");
   const link = form.querySelector("a");
   select.addEventListener("change", () => {
-    link.href = "week" + select.value + form.dataset.weekPicker;
+    link.href = "week" + select.value + ".html" + form.dataset.weekPicker;
     link.textContent = "Open Week " + select.value + (form.dataset.weekPicker ? " grocery list" : "");
   });
 }
@@ -222,7 +222,7 @@ const photo=(p,rel="",hero=false)=>{
 };
 function page(title,body,{schema=null,rel=""}={}){
  const json=schema?'<script type="application/ld+json">'+JSON.stringify(schema).replace(/</g,"\\u003c")+'</script>':"";
- return '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+' | Deonte’s Mediterranean Kitchen</title><link rel="stylesheet" href="'+rel+'cookbook.css">'+json+'</head>\n<body>'+body+'<footer>Deonte’s Mediterranean Kitchen</footer><script src="'+rel+'cookbook.js?v=4966229" defer></script></body></html>\n';
+ return '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+' | Deonte’s Mediterranean Kitchen</title><link rel="stylesheet" href="'+rel+'cookbook.css">'+json+'</head>\n<body>'+body+'<footer>Deonte’s Mediterranean Kitchen</footer><script src="'+rel+'cookbook.js?v=qa-final" defer></script></body></html>\n';
 }
 const nav=(rel="",back="recipe-library.html",rest="")=>'<nav aria-label="Navigation"><a data-back href="'+rel+back+'">← Back</a><a href="'+rel+'index.html">Home</a>'+rest+'</nav>';
 const times={

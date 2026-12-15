@@ -29,7 +29,7 @@ for (const form of document.querySelectorAll("[data-week-picker]")) {
   const select = form.querySelector("select");
   const link = form.querySelector("a");
   select.addEventListener("change", () => {
-    link.href = "week" + select.value + form.dataset.weekPicker;
+    link.href = "week" + select.value + ".html" + form.dataset.weekPicker;
     link.textContent = "Open Week " + select.value + (form.dataset.weekPicker ? " grocery list" : "");
   });
 }
