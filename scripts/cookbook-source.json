@@ -1,0 +1,2395 @@
+{
+  "items": {
+    "Eggs": {
+      "m": [
+        0.126,
+        0.006999999999999999,
+        0.095
+      ],
+      "u": "g"
+    },
+    "Liquid egg whites": {
+      "m": [
+        0.109,
+        0.006999999999999999,
+        0.002
+      ],
+      "u": "g"
+    },
+    "Spinach": {
+      "m": [
+        0.028999999999999998,
+        0.036000000000000004,
+        0.004
+      ],
+      "u": "g"
+    },
+    "Cherry tomatoes": {
+      "m": [
+        0.009000000000000001,
+        0.039,
+        0.002
+      ],
+      "u": "g"
+    },
+    "Feta": {
+      "m": [
+        0.142,
+        0.040999999999999995,
+        0.213
+      ],
+      "u": "g"
+    },
+    "Whole grain bread": {
+      "m": [
+        0.12,
+        0.43,
+        0.04
+      ],
+      "u": "g"
+    },
+    "Extra virgin olive oil": {
+      "m": [
+        0,
+        0,
+        1
+      ],
+      "u": "g"
+    },
+    "Rolled oats": {
+      "m": [
+        0.135,
+        0.68,
+        0.07
+      ],
+      "u": "g"
+    },
+    "Plain nonfat Greek yogurt": {
+      "m": [
+        0.1,
+        0.036000000000000004,
+        0.004
+      ],
+      "u": "g"
+    },
+    "Smooth almond butter": {
+      "m": [
+        0.21,
+        0.19,
+        0.56
+      ],
+      "u": "g"
+    },
+    "Strawberries": {
+      "m": [
+        0.006999999999999999,
+        0.077,
+        0.003
+      ],
+      "u": "g"
+    },
+    "Chicken breast": {
+      "m": [
+        0.225,
+        0,
+        0.026000000000000002
+      ],
+      "u": "g"
+    },
+    "Baby potatoes": {
+      "m": [
+        0.02,
+        0.175,
+        0.001
+      ],
+      "u": "g"
+    },
+    "Broccoli": {
+      "m": [
+        0.027999999999999997,
+        0.066,
+        0.004
+      ],
+      "u": "g"
+    },
+    "Lemon juice": {
+      "m": [
+        0.004,
+        0.069,
+        0.002
+      ],
+      "u": "g"
+    },
+    "Garlic": {
+      "m": [
+        0.064,
+        0.33,
+        0.005
+      ],
+      "u": "g"
+    },
+    "Brown rice, dry": {
+      "m": [
+        0.075,
+        0.76,
+        0.027000000000000003
+      ],
+      "u": "g"
+    },
+    "Cucumber": {
+      "m": [
+        0.006999999999999999,
+        0.036000000000000004,
+        0.001
+      ],
+      "u": "g"
+    },
+    "Whole wheat pita": {
+      "m": [
+        0.1,
+        0.55,
+        0.025
+      ],
+      "u": "g"
+    },
+    "Apple": {
+      "m": [
+        0.003,
+        0.138,
+        0.002
+      ],
+      "u": "g"
+    },
+    "93% lean ground turkey": {
+      "m": [
+        0.21,
+        0,
+        0.07
+      ],
+      "u": "g"
+    },
+    "Hummus": {
+      "m": [
+        0.06,
+        0.14,
+        0.13
+      ],
+      "u": "g"
+    },
+    "Tomato": {
+      "m": [
+        0.009000000000000001,
+        0.039,
+        0.002
+      ],
+      "u": "g"
+    },
+    "93% lean ground beef": {
+      "m": [
+        0.21,
+        0,
+        0.07
+      ],
+      "u": "g"
+    },
+    "Bell pepper": {
+      "m": [
+        0.01,
+        0.06,
+        0.003
+      ],
+      "u": "g"
+    },
+    "Whole wheat pasta, dry": {
+      "m": [
+        0.14,
+        0.74,
+        0.025
+      ],
+      "u": "g"
+    },
+    "Tomato sauce": {
+      "m": [
+        0.013999999999999999,
+        0.06,
+        0.003
+      ],
+      "u": "g"
+    },
+    "Parmesan": {
+      "m": [
+        0.358,
+        0.032,
+        0.258
+      ],
+      "u": "g"
+    },
+    "Sirloin steak": {
+      "m": [
+        0.22,
+        0,
+        0.07
+      ],
+      "u": "g"
+    },
+    "Butter": {
+      "m": [
+        0.009000000000000001,
+        0.001,
+        0.81
+      ],
+      "u": "g"
+    },
+    "Chickpeas, drained": {
+      "m": [
+        0.07,
+        0.22,
+        0.02
+      ],
+      "u": "g"
+    },
+    "Mozzarella": {
+      "m": [
+        0.22,
+        0.022000000000000002,
+        0.22
+      ],
+      "u": "g"
+    },
+    "Basil pesto": {
+      "m": [
+        0.05,
+        0.06,
+        0.46
+      ],
+      "u": "g"
+    },
+    "Sun-dried tomatoes": {
+      "m": [
+        0.14,
+        0.56,
+        0.03
+      ],
+      "u": "g"
+    },
+    "Dijon mustard": {
+      "m": [
+        0.04,
+        0.06,
+        0.04
+      ],
+      "u": "g"
+    },
+    "Balsamic vinegar": {
+      "m": [
+        0.005,
+        0.17,
+        0
+      ],
+      "u": "g"
+    },
+    "Dried oregano": {
+      "m": [
+        0.09,
+        0.69,
+        0.04
+      ],
+      "u": "g"
+    },
+    "Smoked paprika": {
+      "m": [
+        0.14,
+        0.54,
+        0.13
+      ],
+      "u": "g"
+    },
+    "Black pepper": {
+      "m": [
+        0.1,
+        0.64,
+        0.03
+      ],
+      "u": "g"
+    },
+    "Fine salt": {
+      "m": [
+        0,
+        0,
+        0
+      ],
+      "u": "g"
+    },
+    "Ground cumin": {
+      "m": [
+        0.18,
+        0.44,
+        0.22
+      ],
+      "u": "g"
+    },
+    "Ground coriander": {
+      "m": [
+        0.12,
+        0.55,
+        0.18
+      ],
+      "u": "g"
+    },
+    "Ground cinnamon": {
+      "m": [
+        0.04,
+        0.81,
+        0.01
+      ],
+      "u": "g"
+    },
+    "Dried parsley": {
+      "m": [
+        0.26,
+        0.51,
+        0.06
+      ],
+      "u": "g"
+    },
+    "Dried basil": {
+      "m": [
+        0.23,
+        0.48,
+        0.04
+      ],
+      "u": "g"
+    },
+    "Herbes de Provence": {
+      "m": [
+        0.09,
+        0.65,
+        0.05
+      ],
+      "u": "g"
+    },
+    "Fairlife Nutrition Plan vanilla": {
+      "m": [
+        30,
+        4,
+        2.5
+      ],
+      "u": "bottle"
+    },
+    "Ground coffee": {
+      "m": [
+        0,
+        0,
+        0
+      ],
+      "u": "g"
+    }
+  },
+  "recipes": {
+    "w1-eggs.html": {
+      "n": "Greek eggs & toast",
+      "a": {
+        "Eggs": 100,
+        "Liquid egg whites": 150,
+        "Spinach": 40,
+        "Cherry tomatoes": 80,
+        "Feta": 25,
+        "Whole grain bread": 80,
+        "Extra virgin olive oil": 5,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Toast the bread 2–4 minutes. Halve the tomatoes, rinse the spinach and whisk the eggs, whites and pepper.",
+        "Heat the oil in a skillet over medium heat. Cook spinach and tomatoes for 2 minutes.",
+        "Add the egg mixture and stir gently for 3–5 minutes, until set and 160°F (71°C). Fold in feta off heat and serve with toast."
+      ]
+    },
+    "w1-oats.html": {
+      "n": "Almond butter oatmeal",
+      "a": {
+        "Rolled oats": 80,
+        "Plain nonfat Greek yogurt": 170,
+        "Smooth almond butter": 20,
+        "Strawberries": 150
+      },
+      "s": [
+        "Bring 2.5 mL water per gram of oats to a simmer in a small saucepan.",
+        "Stir in oats, lower the heat and simmer 5–8 minutes, stirring every minute. If needed, add water a tablespoon at a time.",
+        "Hull and slice the strawberries. Let the oatmeal cool for 2 minutes, then top with yogurt, almond butter and strawberries."
+      ]
+    },
+    "w1-lemon.html": {
+      "n": "Lemon garlic chicken & crispy potatoes",
+      "a": {
+        "Chicken breast": 200,
+        "Baby potatoes": 250,
+        "Broccoli": 150,
+        "Extra virgin olive oil": 10,
+        "Plain nonfat Greek yogurt": 60,
+        "Lemon juice": 15,
+        "Garlic": 6,
+        "Dried oregano": 1,
+        "Smoked paprika": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Heat the oven to 425°F (220°C). Halve baby potatoes or cut into 1-inch pieces. Toss with half the oil, spread cut side down and roast for 25–35 minutes, flipping after 20 minutes.",
+        "While potatoes roast, halve the lemon juice and mince the garlic. Stir half of each into the yogurt and chill. Pat chicken dry and pound to ¾ inch (2 cm). Coat with the remaining lemon, garlic and oil, plus oregano, paprika, salt and pepper.",
+        "After the potatoes have roasted for 15 minutes, add chicken to the tray. After 8 more minutes, add broccoli. Roast another 12–15 minutes, checking chicken early and removing it once it reaches 165°F (74°C). Continue roasting the vegetables until tender.",
+        "Rest chicken 5 minutes and serve with the vegetables and chilled yogurt sauce."
+      ]
+    },
+    "w1-souvlaki.html": {
+      "n": "Chicken souvlaki rice bowl",
+      "a": {
+        "Chicken breast": 220,
+        "Brown rice, dry": 90,
+        "Cucumber": 100,
+        "Cherry tomatoes": 100,
+        "Plain nonfat Greek yogurt": 80,
+        "Feta": 25,
+        "Extra virgin olive oil": 12,
+        "Lemon juice": 20,
+        "Garlic": 6,
+        "Dried oregano": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Start the rice first. Rinse the measured dry rice, then add to a small covered saucepan with 2.25 mL water per gram of rice. Bring to a boil, reduce to low and simmer 35–45 minutes until tender. Rest covered 10 minutes and fluff. Use the package ratio if it differs.",
+        "Rinse and drain the vegetables. Use separate utensils and a clean board for ready-to-eat ingredients after handling raw meat.",
+        "Cube the chicken. Toss with oil, oregano, salt, pepper, half the lemon juice and half the minced garlic. Refrigerate for 15 minutes while the rice cooks.",
+        "Dice cucumber and tomatoes. Mix the yogurt with the remaining garlic and lemon juice and chill.",
+        "Sear chicken in a single layer over medium-high heat for 7–10 minutes, turning every 2 minutes. Check for 165°F (74°C). Serve over rice with vegetables, feta and yogurt sauce."
+      ]
+    },
+    "recipe-provencal.html": {
+      "n": "Provençal chicken potatoes",
+      "a": {
+        "Chicken breast": 200,
+        "Baby potatoes": 250,
+        "Tomato": 150,
+        "Feta": 25,
+        "Extra virgin olive oil": 8,
+        "Herbes de Provence": 1,
+        "Garlic": 6,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Heat the oven to 425°F (220°C). Halve baby potatoes or cut into 1-inch pieces. Toss with half the oil, spread cut side down and roast for 25–35 minutes, flipping after 20 minutes.",
+        "Pat chicken dry and pound to ¾ inch (2 cm). Coat in remaining oil, minced garlic, herbes de Provence, salt and pepper. Cut tomato into wedges.",
+        "After potatoes have roasted for 15 minutes, add the chicken. Add tomato for the last 12 minutes. Roast chicken 18–24 minutes total until it reaches 165°F (74°C). Rest 5 minutes and finish with feta."
+      ]
+    },
+    "recipe-beef-skillet.html": {
+      "n": "Spiced beef rice skillet",
+      "a": {
+        "93% lean ground beef": 200,
+        "Brown rice, dry": 65,
+        "Bell pepper": 150,
+        "Feta": 25,
+        "Extra virgin olive oil": 8,
+        "Ground cumin": 1,
+        "Smoked paprika": 1,
+        "Garlic": 6,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Start the rice first. Rinse the measured dry rice, then add to a small covered saucepan with 2.25 mL water per gram of rice. Bring to a boil, reduce to low and simmer 35–45 minutes until tender. Rest covered 10 minutes and fluff. Use the package ratio if it differs.",
+        "Dice bell pepper. Heat oil over medium-high heat and sauté pepper for 4–6 minutes.",
+        "Add beef, garlic, cumin, paprika, salt and pepper. Break up the beef and cook for 7–10 minutes until it reaches 160°F (71°C).",
+        "Fold in rice and heat 1–2 minutes. Top with feta."
+      ]
+    },
+    "w1-gyro.html": {
+      "n": "Greek chicken gyro",
+      "a": {
+        "Chicken breast": 220,
+        "Whole wheat pita": 100,
+        "Plain nonfat Greek yogurt": 100,
+        "Cucumber": 100,
+        "Cherry tomatoes": 100,
+        "Extra virgin olive oil": 10,
+        "Lemon juice": 15,
+        "Garlic": 6,
+        "Dried oregano": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Rinse and drain the vegetables. Use separate utensils and a clean board for ready-to-eat ingredients after handling raw meat.",
+        "Slice the chicken into strips. Toss with oil, oregano, salt, pepper, half the lemon and half the garlic. Stir the rest of the lemon and garlic into the yogurt.",
+        "Sear the strips on medium-high heat for 6–9 minutes, turning halfway, until they reach 165°F (74°C). Rest for 5 minutes.",
+        "Dice cucumber and tomatoes. Warm pita in a dry pan for 30 seconds per side, then fill with chicken, vegetables and yogurt sauce."
+      ]
+    },
+    "recipe-meatballs.html": {
+      "n": "Turkey meatballs in tomato sauce",
+      "a": {
+        "93% lean ground turkey": 200,
+        "Whole wheat pasta, dry": 80,
+        "Tomato sauce": 150,
+        "Parmesan": 25,
+        "Extra virgin olive oil": 8,
+        "Garlic": 6,
+        "Dried oregano": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Heat oven to 425°F (220°C). Mix turkey with garlic, oregano, salt, pepper and half the Parmesan. Form 1-inch balls, brush with the measured oil and arrange on a lined tray.",
+        "Roast 13–18 minutes until the centers reach 165°F (74°C). While they cook, bring water to a boil and cook the pasta 8–12 minutes according to the packet.",
+        "Simmer tomato sauce in a skillet over medium-low for 5 minutes. Fold in meatballs and drained pasta and top with remaining Parmesan."
+      ]
+    },
+    "recipe-tuscan.html": {
+      "n": "Creamy Tuscan chicken",
+      "a": {
+        "Chicken breast": 200,
+        "Brown rice, dry": 65,
+        "Spinach": 100,
+        "Plain nonfat Greek yogurt": 100,
+        "Extra virgin olive oil": 8,
+        "Garlic": 6,
+        "Sun-dried tomatoes": 12,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Start the rice first. Rinse the measured dry rice, then add to a small covered saucepan with 2.25 mL water per gram of rice. Bring to a boil, reduce to low and simmer 35–45 minutes until tender. Rest covered 10 minutes and fluff. Use the package ratio if it differs.",
+        "Pat the chicken dry and pound to an even ¾ inch (2 cm) thickness.",
+        "Season the chicken with salt and pepper.",
+        "Heat a skillet over medium-high heat for 2 minutes. Add the oil and chicken. Cook 5–7 minutes per side, lowering to medium if the seasoning darkens. Check that the thickest part reaches 165°F (74°C), then rest 5 minutes.",
+        "Lower heat to medium-low. Stir minced garlic and chopped sun-dried tomatoes into the skillet for 30 seconds, then wilt spinach for 1–2 minutes. Take off heat and stir in yogurt and 15 mL water. Serve with sliced chicken and rice."
+      ]
+    },
+    "recipe-shawarma.html": {
+      "n": "Chicken shawarma bowl",
+      "a": {
+        "Chicken breast": 200,
+        "Brown rice, dry": 65,
+        "Cucumber": 150,
+        "Plain nonfat Greek yogurt": 80,
+        "Extra virgin olive oil": 8,
+        "Ground cumin": 1,
+        "Ground coriander": 1,
+        "Smoked paprika": 1,
+        "Garlic": 6,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Start the rice first. Rinse the measured dry rice, then add to a small covered saucepan with 2.25 mL water per gram of rice. Bring to a boil, reduce to low and simmer 35–45 minutes until tender. Rest covered 10 minutes and fluff. Use the package ratio if it differs.",
+        "Rinse and drain the vegetables. Use separate utensils and a clean board for ready-to-eat ingredients after handling raw meat.",
+        "Pat the chicken dry and pound to an even ¾ inch (2 cm) thickness.",
+        "Rub chicken with cumin, coriander, paprika, minced garlic, salt and pepper.",
+        "Heat a skillet over medium-high heat for 2 minutes. Add the oil and chicken. Cook 5–7 minutes per side, lowering to medium if the seasoning darkens. Check that the thickest part reaches 165°F (74°C), then rest 5 minutes.",
+        "Dice cucumber. Slice chicken and serve with rice, cucumber and yogurt."
+      ]
+    },
+    "w1-snack.html": {
+      "n": "Yogurt, apple & almond butter",
+      "a": {
+        "Plain nonfat Greek yogurt": 200,
+        "Apple": 180,
+        "Smooth almond butter": 25
+      },
+      "s": [
+        "Rinse and core the apple. Weigh the edible slices.",
+        "Spoon yogurt into a bowl and serve the measured almond butter alongside the apple slices."
+      ]
+    },
+    "recipe-moroccan.html": {
+      "n": "Moroccan chicken and chickpeas",
+      "a": {
+        "Chicken breast": 200,
+        "Chickpeas, drained": 180,
+        "Tomato": 150,
+        "Plain nonfat Greek yogurt": 80,
+        "Extra virgin olive oil": 8,
+        "Ground cumin": 1,
+        "Ground cinnamon": 0.5,
+        "Smoked paprika": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Rinse and drain the vegetables. Use separate utensils and a clean board for ready-to-eat ingredients after handling raw meat.",
+        "Drain and rinse chickpeas. Dice tomato and cut chicken into 1-inch pieces.",
+        "Heat oil over medium-high heat and brown chicken for 5–7 minutes, turning the pieces. Add cumin, cinnamon, paprika, salt and pepper for 30 seconds.",
+        "Add tomato and chickpeas, reduce to medium, and simmer for 6–10 minutes until chicken reaches 165°F (74°C). Serve with yogurt."
+      ]
+    },
+    "w1-burger.html": {
+      "n": "Greek turkey burger & wedges",
+      "a": {
+        "93% lean ground turkey": 220,
+        "Baby potatoes": 300,
+        "Whole grain bread": 80,
+        "Feta": 25,
+        "Extra virgin olive oil": 10,
+        "Plain nonfat Greek yogurt": 60,
+        "Garlic": 6,
+        "Cherry tomatoes": 80,
+        "Dried oregano": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Heat the oven to 425°F (220°C). Halve baby potatoes or cut into 1-inch pieces. Toss with half the oil, spread cut side down and roast for 25–35 minutes, flipping after 20 minutes.",
+        "Mix turkey with feta, half the garlic, oregano, salt and pepper. Form two thin patties if needed to keep them about ¾ inch (2 cm) thick. Mix remaining garlic into yogurt and slice the tomatoes.",
+        "Heat remaining oil in a skillet over medium heat. Cook patties 5–7 minutes per side until the center reaches 165°F (74°C). Toast bread for 2–4 minutes.",
+        "Assemble with tomato and yogurt sauce. Serve with the roasted potatoes."
+      ]
+    },
+    "recipe-caprese.html": {
+      "n": "Caprese chicken sandwich",
+      "a": {
+        "Chicken breast": 200,
+        "Whole grain bread": 100,
+        "Tomato": 100,
+        "Mozzarella": 40,
+        "Extra virgin olive oil": 8,
+        "Dried basil": 1,
+        "Balsamic vinegar": 10,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Rinse and drain the vegetables. Use separate utensils and a clean board for ready-to-eat ingredients after handling raw meat.",
+        "Pat the chicken dry and pound to an even ¾ inch (2 cm) thickness.",
+        "Season chicken with salt and pepper.",
+        "Heat a skillet over medium-high heat for 2 minutes. Add the oil and chicken. Cook 5–7 minutes per side, lowering to medium if the seasoning darkens. Check that the thickest part reaches 165°F (74°C), then rest 5 minutes.",
+        "Toast bread for 2–4 minutes. Lay sliced mozzarella on the hot chicken, then add sliced tomato, basil and balsamic vinegar."
+      ]
+    },
+    "recipe-dijon.html": {
+      "n": "Dijon chicken salad",
+      "a": {
+        "Chicken breast": 200,
+        "Whole grain bread": 100,
+        "Spinach": 100,
+        "Plain nonfat Greek yogurt": 80,
+        "Extra virgin olive oil": 8,
+        "Dijon mustard": 10,
+        "Lemon juice": 15,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Pat the chicken dry and pound to an even ¾ inch (2 cm) thickness.",
+        "Stir Dijon and lemon juice into yogurt and chill. Season chicken with salt and pepper.",
+        "Heat a skillet over medium-high heat for 2 minutes. Add the oil and chicken. Cook 5–7 minutes per side, lowering to medium if the seasoning darkens. Check that the thickest part reaches 165°F (74°C), then rest 5 minutes.",
+        "Toast bread 2–4 minutes. Spread with Dijon yogurt, then layer with rinsed spinach and sliced chicken."
+      ]
+    },
+    "recipe-paprika.html": {
+      "n": "Paprika chicken rice bowl",
+      "a": {
+        "Chicken breast": 200,
+        "Brown rice, dry": 65,
+        "Bell pepper": 150,
+        "Plain nonfat Greek yogurt": 80,
+        "Extra virgin olive oil": 8,
+        "Smoked paprika": 1,
+        "Garlic": 6,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Start the rice first. Rinse the measured dry rice, then add to a small covered saucepan with 2.25 mL water per gram of rice. Bring to a boil, reduce to low and simmer 35–45 minutes until tender. Rest covered 10 minutes and fluff. Use the package ratio if it differs.",
+        "Rinse and drain the vegetables. Use separate utensils and a clean board for ready-to-eat ingredients after handling raw meat.",
+        "Slice the bell pepper and sauté in half the oil over medium-high heat for 5–7 minutes. Set aside.",
+        "Pound chicken to ¾ inch (2 cm) and season with smoked paprika, minced garlic, salt and pepper. Sear in the remaining oil for 5–7 minutes per side until 165°F (74°C). Rest 5 minutes.",
+        "Serve sliced chicken with rice, peppers and yogurt."
+      ]
+    },
+    "w1-wrap.html": {
+      "n": "Greek breakfast wrap",
+      "a": {
+        "Eggs": 100,
+        "Liquid egg whites": 150,
+        "Whole wheat pita": 80,
+        "Spinach": 40,
+        "Feta": 25,
+        "Cherry tomatoes": 80,
+        "Extra virgin olive oil": 5,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Halve the tomatoes, rinse the spinach and whisk eggs, egg whites and pepper. Warm pita in a dry skillet for about 30 seconds per side and set aside.",
+        "Heat the oil over medium heat. Cook tomatoes and spinach 2 minutes, then add the eggs and stir for 3–5 minutes until set and 160°F (71°C).",
+        "Fold the feta into the eggs off heat. Spoon into the warm pita and fold."
+      ]
+    },
+    "recipe-hummus-bowl.html": {
+      "n": "Chicken hummus bowl",
+      "a": {
+        "Chicken breast": 200,
+        "Brown rice, dry": 65,
+        "Cucumber": 150,
+        "Hummus": 70,
+        "Extra virgin olive oil": 8,
+        "Ground cumin": 1,
+        "Garlic": 6,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Start the rice first. Rinse the measured dry rice, then add to a small covered saucepan with 2.25 mL water per gram of rice. Bring to a boil, reduce to low and simmer 35–45 minutes until tender. Rest covered 10 minutes and fluff. Use the package ratio if it differs.",
+        "Rinse and drain the vegetables. Use separate utensils and a clean board for ready-to-eat ingredients after handling raw meat.",
+        "Pat the chicken dry and pound to an even ¾ inch (2 cm) thickness.",
+        "Season chicken with cumin, garlic, salt and pepper.",
+        "Heat a skillet over medium-high heat for 2 minutes. Add the oil and chicken. Cook 5–7 minutes per side, lowering to medium if the seasoning darkens. Check that the thickest part reaches 165°F (74°C), then rest 5 minutes.",
+        "Dice cucumber and layer it in a bowl with the rice, sliced chicken and hummus."
+      ]
+    },
+    "recipe-pesto.html": {
+      "n": "Chicken pesto sandwich",
+      "a": {
+        "Chicken breast": 200,
+        "Whole grain bread": 100,
+        "Tomato": 100,
+        "Basil pesto": 25,
+        "Extra virgin olive oil": 8,
+        "Garlic": 6,
+        "Black pepper": 0.3,
+        "Fine salt": 0.6
+      },
+      "s": [
+        "Rinse and drain the vegetables. Use separate utensils and a clean board for ready-to-eat ingredients after handling raw meat.",
+        "Pat the chicken dry and pound to an even ¾ inch (2 cm) thickness.",
+        "Season with garlic, salt and pepper.",
+        "Heat a skillet over medium-high heat for 2 minutes. Add the oil and chicken. Cook 5–7 minutes per side, lowering to medium if the seasoning darkens. Check that the thickest part reaches 165°F (74°C), then rest 5 minutes.",
+        "Toast the bread 2–4 minutes. Spread with pesto, then fill with sliced chicken and tomato."
+      ]
+    },
+    "recipe-steak-bites.html": {
+      "n": "Garlic herb steak bites",
+      "a": {
+        "Sirloin steak": 200,
+        "Brown rice, dry": 65,
+        "Broccoli": 150,
+        "Butter": 8,
+        "Extra virgin olive oil": 8,
+        "Garlic": 6,
+        "Dried parsley": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Start the rice first. Rinse the measured dry rice, then add to a small covered saucepan with 2.25 mL water per gram of rice. Bring to a boil, reduce to low and simmer 35–45 minutes until tender. Rest covered 10 minutes and fluff. Use the package ratio if it differs.",
+        "Heat oven to 425°F (220°C). Toss broccoli with half the oil and roast 18–22 minutes.",
+        "Cut steak into 1-inch cubes and season with salt and pepper.",
+        "Heat the remaining oil in a skillet over medium-high heat. Sear the steak, turning every 1–2 minutes, until it reaches 145°F (63°C). Allow roughly 5–9 minutes for cubes, depending on size. Rest 3 minutes.",
+        "Off heat, melt butter with minced garlic in the warm pan for 30 seconds. Coat the steak in garlic butter and serve with broccoli, rice and parsley."
+      ]
+    },
+    "recipe-roast-garlic.html": {
+      "n": "Roasted garlic chicken",
+      "a": {
+        "Chicken breast": 200,
+        "Baby potatoes": 250,
+        "Broccoli": 150,
+        "Plain nonfat Greek yogurt": 80,
+        "Extra virgin olive oil": 8,
+        "Garlic": 6,
+        "Dried oregano": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Heat the oven to 425°F (220°C). Halve baby potatoes or cut into 1-inch pieces. Toss with half the oil, spread cut side down and roast for 25–35 minutes, flipping after 20 minutes.",
+        "Pat chicken dry and pound to ¾ inch (2 cm). Coat in remaining oil, half the minced garlic, oregano, salt and pepper. Stir the remaining garlic into yogurt and refrigerate.",
+        "After potatoes have roasted for 15 minutes, add chicken. Add broccoli after 5 more minutes. Roast chicken 18–24 minutes total until it reaches 165°F (74°C). Rest 5 minutes and serve with vegetables and yogurt."
+      ]
+    },
+    "recipe-lemon-wrap.html": {
+      "n": "Lemon paprika chicken wrap",
+      "a": {
+        "Chicken breast": 200,
+        "Whole wheat pita": 90,
+        "Tomato": 150,
+        "Plain nonfat Greek yogurt": 80,
+        "Extra virgin olive oil": 8,
+        "Lemon juice": 15,
+        "Smoked paprika": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Rinse and drain the vegetables. Use separate utensils and a clean board for ready-to-eat ingredients after handling raw meat.",
+        "Pat the chicken dry and pound to an even ¾ inch (2 cm) thickness.",
+        "Season chicken with half the lemon juice, smoked paprika, salt and pepper. Stir the remaining juice into yogurt and chill.",
+        "Heat a skillet over medium-high heat for 2 minutes. Add the oil and chicken. Cook 5–7 minutes per side, lowering to medium if the seasoning darkens. Check that the thickest part reaches 165°F (74°C), then rest 5 minutes.",
+        "Warm pita for 30 seconds per side. Add sliced tomato, sliced chicken and yogurt sauce."
+      ]
+    },
+    "recipe-parmesan.html": {
+      "n": "Garlic Parmesan chicken",
+      "a": {
+        "Chicken breast": 200,
+        "Baby potatoes": 250,
+        "Broccoli": 150,
+        "Parmesan": 25,
+        "Extra virgin olive oil": 8,
+        "Garlic": 6,
+        "Dried oregano": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Heat the oven to 425°F (220°C). Halve baby potatoes or cut into 1-inch pieces. Toss with half the oil, spread cut side down and roast for 25–35 minutes, flipping after 20 minutes.",
+        "Pat chicken dry, pound to ¾ inch (2 cm), and coat with remaining oil, minced garlic, oregano, salt, pepper and Parmesan.",
+        "After the potatoes have roasted 15 minutes, add chicken and broccoli to the tray. Roast 18–24 minutes, removing chicken at 165°F (74°C). Rest 5 minutes before serving."
+      ]
+    },
+    "recipe-pasta.html": {
+      "n": "Chicken Parmesan pasta",
+      "a": {
+        "Chicken breast": 200,
+        "Whole wheat pasta, dry": 80,
+        "Tomato sauce": 150,
+        "Parmesan": 25,
+        "Extra virgin olive oil": 8,
+        "Garlic": 6,
+        "Dried oregano": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Bring 1 liter water to a boil. Add the measured dry pasta and cook 8–12 minutes, checking the package for al dente timing. Reserve 30 mL cooking water and drain.",
+        "Cut chicken into 1-inch pieces and season with garlic, oregano, salt and pepper. Sear in oil over medium-high heat, turning every 2 minutes for 7–10 minutes until 165°F (74°C).",
+        "Reduce heat to medium-low. Simmer tomato sauce with chicken for 4–5 minutes. Toss with pasta, loosen with a splash of reserved cooking water and finish with Parmesan."
+      ]
+    },
+    "recipe-steak-kebab.html": {
+      "n": "Steak kebabs",
+      "a": {
+        "Sirloin steak": 200,
+        "Baby potatoes": 250,
+        "Bell pepper": 150,
+        "Plain nonfat Greek yogurt": 80,
+        "Extra virgin olive oil": 8,
+        "Garlic": 6,
+        "Dried oregano": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Heat the oven to 425°F (220°C). Halve baby potatoes or cut into 1-inch pieces. Toss with half the oil, spread cut side down and roast for 25–35 minutes, flipping after 20 minutes.",
+        "Cube steak and bell peppers. Toss with remaining oil, garlic, oregano, salt and pepper. Thread onto metal skewers.",
+        "When potatoes are nearly tender, broil skewers about 6 inches from the element for 8–12 minutes, turning every 3 minutes until steak reaches 145°F (63°C). Rest 3 minutes. Serve with potatoes and yogurt."
+      ]
+    },
+    "w1-drinks.html": {
+      "n": "Morning Fairlife protein coffee",
+      "a": {
+        "Fairlife Nutrition Plan vanilla": 1,
+        "Ground coffee": 12
+      },
+      "s": [
+        "Brew 120 mL (½ cup) coffee from the measured grounds and water. Cool for 5 minutes, or pour over ice for an iced coffee.",
+        "Stir in one chilled 11 fl oz vanilla Fairlife Nutrition Plan bottle. Serve immediately."
+      ]
+    },
+    "recipe-herb-steak.html": {
+      "n": "Herb steak bowl",
+      "a": {
+        "Sirloin steak": 200,
+        "Brown rice, dry": 65,
+        "Cucumber": 150,
+        "Plain nonfat Greek yogurt": 80,
+        "Extra virgin olive oil": 8,
+        "Dried parsley": 1,
+        "Garlic": 6,
+        "Lemon juice": 15,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Start the rice first. Rinse the measured dry rice, then add to a small covered saucepan with 2.25 mL water per gram of rice. Bring to a boil, reduce to low and simmer 35–45 minutes until tender. Rest covered 10 minutes and fluff. Use the package ratio if it differs.",
+        "Rinse and drain the vegetables. Use separate utensils and a clean board for ready-to-eat ingredients after handling raw meat.",
+        "Dice cucumber and stir minced garlic and lemon juice into yogurt. Pat steak dry, cut into 1-inch cubes and season with salt and pepper.",
+        "Heat the oil over medium-high heat. Sear steak 5–9 minutes, turning every 1–2 minutes, until it reaches 145°F (63°C). Rest 3 minutes, then toss with parsley.",
+        "Serve over rice with cucumber and lemon yogurt."
+      ]
+    },
+    "recipe-kebab-wrap.html": {
+      "n": "Chicken kebab wrap",
+      "a": {
+        "Chicken breast": 200,
+        "Whole wheat pita": 90,
+        "Cucumber": 150,
+        "Plain nonfat Greek yogurt": 80,
+        "Extra virgin olive oil": 8,
+        "Garlic": 6,
+        "Dried oregano": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Rinse and drain the vegetables. Use separate utensils and a clean board for ready-to-eat ingredients after handling raw meat.",
+        "Dice cucumber and mix it with yogurt. Cut chicken into 1-inch pieces and coat with oil, minced garlic, oregano, salt and pepper.",
+        "Sear chicken over medium-high heat for 7–10 minutes, turning every 2 minutes until it reaches 165°F (74°C).",
+        "Warm pita for 30 seconds per side. Fill with chicken and cucumber yogurt."
+      ]
+    },
+    "recipe-skewers.html": {
+      "n": "Garlic herb chicken skewers",
+      "a": {
+        "Chicken breast": 200,
+        "Baby potatoes": 250,
+        "Bell pepper": 150,
+        "Plain nonfat Greek yogurt": 80,
+        "Extra virgin olive oil": 8,
+        "Garlic": 6,
+        "Dried oregano": 1,
+        "Fine salt": 0.6,
+        "Black pepper": 0.3
+      },
+      "s": [
+        "Heat the oven to 425°F (220°C). Halve baby potatoes or cut into 1-inch pieces. Toss with half the oil, spread cut side down and roast for 25–35 minutes, flipping after 20 minutes.",
+        "Cut chicken and bell pepper into 1-inch pieces. Toss with the remaining oil, garlic, oregano, salt and pepper and thread onto metal skewers.",
+        "After the potatoes have roasted for 15 minutes, add skewers on a separate tray. Roast for 15–20 minutes, turning after 8 minutes, until chicken reaches 165°F (74°C). Rest 5 minutes and serve with potatoes and yogurt."
+      ]
+    },
+    "w1-hummus.html": {
+      "n": "Hummus & pita",
+      "a": {
+        "Hummus": 70,
+        "Whole wheat pita": 70,
+        "Cucumber": 100
+      },
+      "s": [
+        "Rinse the cucumber and slice it into sticks.",
+        "Warm pita in a dry skillet for 30 seconds per side if desired. Cut into wedges and serve with the measured hummus and cucumber."
+      ]
+    }
+  },
+  "weeks": [
+    {
+      "name": "Week 1 · Greek kitchen",
+      "days": [
+        {
+          "label": "Monday · Dec 21",
+          "date": "2026-12-21",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "w1-souvlaki.html",
+            "w1-lemon.html",
+            "w1-snack.html",
+            "w1-hummus.html"
+          ]
+        },
+        {
+          "label": "Tuesday · Dec 22",
+          "date": "2026-12-22",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "w1-gyro.html",
+            "w1-burger.html",
+            "w1-snack.html",
+            "w1-hummus.html"
+          ]
+        },
+        {
+          "label": "Wednesday · Dec 23",
+          "date": "2026-12-23",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "w1-souvlaki.html",
+            "w1-lemon.html",
+            "w1-snack.html",
+            "w1-hummus.html"
+          ]
+        },
+        {
+          "label": "Thursday · Dec 24",
+          "date": "2026-12-24",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "w1-gyro.html",
+            "w1-burger.html",
+            "w1-snack.html",
+            "w1-hummus.html"
+          ]
+        },
+        {
+          "label": "Friday · Dec 25",
+          "date": "2026-12-25",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "w1-souvlaki.html",
+            "w1-lemon.html",
+            "w1-snack.html",
+            "w1-hummus.html"
+          ]
+        },
+        {
+          "label": "Saturday · Dec 26",
+          "date": "2026-12-26",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "w1-gyro.html",
+            "w1-burger.html",
+            "w1-snack.html",
+            "w1-hummus.html"
+          ]
+        },
+        {
+          "label": "Sunday · Dec 27",
+          "date": "2026-12-27",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "w1-souvlaki.html",
+            "w1-lemon.html",
+            "w1-snack.html",
+            "w1-hummus.html"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 2 · Italian kitchen",
+      "days": [
+        {
+          "label": "Monday, Dec 28",
+          "date": "2026-12-28",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-caprese.html",
+            "recipe-tuscan.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Tuesday, Dec 29",
+          "date": "2026-12-29",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-tuscan.html",
+            "recipe-caprese.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Wednesday, Dec 30",
+          "date": "2026-12-30",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-caprese.html",
+            "recipe-tuscan.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Thursday, Dec 31",
+          "date": "2026-12-31",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-tuscan.html",
+            "recipe-caprese.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Friday, Jan 1",
+          "date": "2027-01-01",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-caprese.html",
+            "recipe-tuscan.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Saturday, Jan 2",
+          "date": "2027-01-02",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-tuscan.html",
+            "recipe-caprese.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Sunday, Jan 3",
+          "date": "2027-01-03",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-caprese.html",
+            "recipe-tuscan.html",
+            "w1-snack.html"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 3 · Lebanese kitchen",
+      "days": [
+        {
+          "label": "Monday, Jan 4",
+          "date": "2027-01-04",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-shawarma.html",
+            "recipe-steak-bites.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Tuesday, Jan 5",
+          "date": "2027-01-05",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-steak-bites.html",
+            "recipe-shawarma.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Wednesday, Jan 6",
+          "date": "2027-01-06",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-shawarma.html",
+            "recipe-steak-bites.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Thursday, Jan 7",
+          "date": "2027-01-07",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-steak-bites.html",
+            "recipe-shawarma.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Friday, Jan 8",
+          "date": "2027-01-08",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-shawarma.html",
+            "recipe-steak-bites.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Saturday, Jan 9",
+          "date": "2027-01-09",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-steak-bites.html",
+            "recipe-shawarma.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Sunday, Jan 10",
+          "date": "2027-01-10",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-shawarma.html",
+            "recipe-steak-bites.html",
+            "w1-snack.html"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 4 · Spanish kitchen",
+      "days": [
+        {
+          "label": "Monday, Jan 11",
+          "date": "2027-01-11",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-paprika.html",
+            "recipe-parmesan.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Tuesday, Jan 12",
+          "date": "2027-01-12",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-parmesan.html",
+            "recipe-paprika.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Wednesday, Jan 13",
+          "date": "2027-01-13",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-paprika.html",
+            "recipe-parmesan.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Thursday, Jan 14",
+          "date": "2027-01-14",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-parmesan.html",
+            "recipe-paprika.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Friday, Jan 15",
+          "date": "2027-01-15",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-paprika.html",
+            "recipe-parmesan.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Saturday, Jan 16",
+          "date": "2027-01-16",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-parmesan.html",
+            "recipe-paprika.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Sunday, Jan 17",
+          "date": "2027-01-17",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-paprika.html",
+            "recipe-parmesan.html",
+            "w1-snack.html"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 5 · Moroccan kitchen",
+      "days": [
+        {
+          "label": "Monday, Jan 18",
+          "date": "2027-01-18",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-moroccan.html",
+            "recipe-beef-skillet.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Tuesday, Jan 19",
+          "date": "2027-01-19",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-beef-skillet.html",
+            "recipe-moroccan.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Wednesday, Jan 20",
+          "date": "2027-01-20",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-moroccan.html",
+            "recipe-beef-skillet.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Thursday, Jan 21",
+          "date": "2027-01-21",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-beef-skillet.html",
+            "recipe-moroccan.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Friday, Jan 22",
+          "date": "2027-01-22",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-moroccan.html",
+            "recipe-beef-skillet.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Saturday, Jan 23",
+          "date": "2027-01-23",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-beef-skillet.html",
+            "recipe-moroccan.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Sunday, Jan 24",
+          "date": "2027-01-24",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-moroccan.html",
+            "recipe-beef-skillet.html",
+            "w1-snack.html"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 6 · Turkish kitchen",
+      "days": [
+        {
+          "label": "Monday, Jan 25",
+          "date": "2027-01-25",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-kebab-wrap.html",
+            "recipe-skewers.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Tuesday, Jan 26",
+          "date": "2027-01-26",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-skewers.html",
+            "recipe-kebab-wrap.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Wednesday, Jan 27",
+          "date": "2027-01-27",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-kebab-wrap.html",
+            "recipe-skewers.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Thursday, Jan 28",
+          "date": "2027-01-28",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-skewers.html",
+            "recipe-kebab-wrap.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Friday, Jan 29",
+          "date": "2027-01-29",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-kebab-wrap.html",
+            "recipe-skewers.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Saturday, Jan 30",
+          "date": "2027-01-30",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-skewers.html",
+            "recipe-kebab-wrap.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Sunday, Jan 31",
+          "date": "2027-01-31",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-kebab-wrap.html",
+            "recipe-skewers.html",
+            "w1-snack.html"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 7 · Greek kitchen",
+      "days": [
+        {
+          "label": "Monday, Feb 1",
+          "date": "2027-02-01",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "w1-gyro.html",
+            "w1-burger.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Tuesday, Feb 2",
+          "date": "2027-02-02",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "w1-burger.html",
+            "w1-gyro.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Wednesday, Feb 3",
+          "date": "2027-02-03",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "w1-gyro.html",
+            "w1-burger.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Thursday, Feb 4",
+          "date": "2027-02-04",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "w1-burger.html",
+            "w1-gyro.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Friday, Feb 5",
+          "date": "2027-02-05",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "w1-gyro.html",
+            "w1-burger.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Saturday, Feb 6",
+          "date": "2027-02-06",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "w1-burger.html",
+            "w1-gyro.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Sunday, Feb 7",
+          "date": "2027-02-07",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "w1-gyro.html",
+            "w1-burger.html",
+            "w1-snack.html"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 8 · Italian kitchen",
+      "days": [
+        {
+          "label": "Monday, Feb 8",
+          "date": "2027-02-08",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-pesto.html",
+            "recipe-pasta.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Tuesday, Feb 9",
+          "date": "2027-02-09",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-pasta.html",
+            "recipe-pesto.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Wednesday, Feb 10",
+          "date": "2027-02-10",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-pesto.html",
+            "recipe-pasta.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Thursday, Feb 11",
+          "date": "2027-02-11",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-pasta.html",
+            "recipe-pesto.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Friday, Feb 12",
+          "date": "2027-02-12",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-pesto.html",
+            "recipe-pasta.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Saturday, Feb 13",
+          "date": "2027-02-13",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-pasta.html",
+            "recipe-pesto.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Sunday, Feb 14",
+          "date": "2027-02-14",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-pesto.html",
+            "recipe-pasta.html",
+            "w1-snack.html"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 9 · French kitchen",
+      "days": [
+        {
+          "label": "Monday, Feb 15",
+          "date": "2027-02-15",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-dijon.html",
+            "recipe-provencal.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Tuesday, Feb 16",
+          "date": "2027-02-16",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-provencal.html",
+            "recipe-dijon.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Wednesday, Feb 17",
+          "date": "2027-02-17",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-dijon.html",
+            "recipe-provencal.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Thursday, Feb 18",
+          "date": "2027-02-18",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-provencal.html",
+            "recipe-dijon.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Friday, Feb 19",
+          "date": "2027-02-19",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-dijon.html",
+            "recipe-provencal.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Saturday, Feb 20",
+          "date": "2027-02-20",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-provencal.html",
+            "recipe-dijon.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Sunday, Feb 21",
+          "date": "2027-02-21",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-dijon.html",
+            "recipe-provencal.html",
+            "w1-snack.html"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 10 · Middle Eastern kitchen",
+      "days": [
+        {
+          "label": "Monday, Feb 22",
+          "date": "2027-02-22",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-hummus-bowl.html",
+            "recipe-steak-kebab.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Tuesday, Feb 23",
+          "date": "2027-02-23",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-steak-kebab.html",
+            "recipe-hummus-bowl.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Wednesday, Feb 24",
+          "date": "2027-02-24",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-hummus-bowl.html",
+            "recipe-steak-kebab.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Thursday, Feb 25",
+          "date": "2027-02-25",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-steak-kebab.html",
+            "recipe-hummus-bowl.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Friday, Feb 26",
+          "date": "2027-02-26",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-hummus-bowl.html",
+            "recipe-steak-kebab.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Saturday, Feb 27",
+          "date": "2027-02-27",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-steak-kebab.html",
+            "recipe-hummus-bowl.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Sunday, Feb 28",
+          "date": "2027-02-28",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-hummus-bowl.html",
+            "recipe-steak-kebab.html",
+            "w1-snack.html"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 11 · Spanish kitchen",
+      "days": [
+        {
+          "label": "Monday, Mar 1",
+          "date": "2027-03-01",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-lemon-wrap.html",
+            "recipe-meatballs.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Tuesday, Mar 2",
+          "date": "2027-03-02",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-meatballs.html",
+            "recipe-lemon-wrap.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Wednesday, Mar 3",
+          "date": "2027-03-03",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-lemon-wrap.html",
+            "recipe-meatballs.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Thursday, Mar 4",
+          "date": "2027-03-04",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-meatballs.html",
+            "recipe-lemon-wrap.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Friday, Mar 5",
+          "date": "2027-03-05",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-lemon-wrap.html",
+            "recipe-meatballs.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Saturday, Mar 6",
+          "date": "2027-03-06",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-meatballs.html",
+            "recipe-lemon-wrap.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Sunday, Mar 7",
+          "date": "2027-03-07",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-lemon-wrap.html",
+            "recipe-meatballs.html",
+            "w1-snack.html"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 12 · Mediterranean kitchen",
+      "days": [
+        {
+          "label": "Monday, Mar 8",
+          "date": "2027-03-08",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-herb-steak.html",
+            "recipe-roast-garlic.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Tuesday, Mar 9",
+          "date": "2027-03-09",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-roast-garlic.html",
+            "recipe-herb-steak.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Wednesday, Mar 10",
+          "date": "2027-03-10",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-herb-steak.html",
+            "recipe-roast-garlic.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Thursday, Mar 11",
+          "date": "2027-03-11",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-roast-garlic.html",
+            "recipe-herb-steak.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Friday, Mar 12",
+          "date": "2027-03-12",
+          "paths": [
+            "w1-drinks.html",
+            "w1-oats.html",
+            "recipe-herb-steak.html",
+            "recipe-roast-garlic.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Saturday, Mar 13",
+          "date": "2027-03-13",
+          "paths": [
+            "w1-drinks.html",
+            "w1-wrap.html",
+            "recipe-roast-garlic.html",
+            "recipe-herb-steak.html",
+            "w1-snack.html"
+          ]
+        },
+        {
+          "label": "Sunday, Mar 14",
+          "date": "2027-03-14",
+          "paths": [
+            "w1-drinks.html",
+            "w1-eggs.html",
+            "recipe-herb-steak.html",
+            "recipe-roast-garlic.html",
+            "w1-snack.html"
+          ]
+        }
+      ]
+    }
+  ],
+  "catalog": {
+    "Eggs": {
+      "cap": 600,
+      "price": 2.66,
+      "size": "12 large eggs",
+      "url": "https://www.heb.com/product-detail/h-e-b-grade-aa-cage-free-large-brown-eggs/1011641",
+      "pantry": false,
+      "est": true
+    },
+    "Liquid egg whites": {
+      "cap": 907.18474,
+      "price": 4.87,
+      "size": "32 oz",
+      "url": "https://www.heb.com/product-detail/hill-country-fare-liquid-egg-whites/1412036",
+      "pantry": false,
+      "est": false
+    },
+    "Spinach": {
+      "cap": 141.747615625,
+      "price": 3.14,
+      "size": "5 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-organics-fresh-baby-spinach/7497509",
+      "pantry": false,
+      "est": false
+    },
+    "Cherry tomatoes": {
+      "cap": 283.49523125,
+      "price": 2.98,
+      "size": "10 oz",
+      "url": "https://www.heb.com/product-detail/village-farms-sweet-cabernet-cherry-tomato/2235618",
+      "pantry": false,
+      "est": false
+    },
+    "Feta": {
+      "cap": 272.155422,
+      "price": 4.49,
+      "size": "avg. 0.6 lb",
+      "url": "https://www.heb.com/product-detail/h-e-b-feta-cheese-crumbles/1504308",
+      "pantry": false,
+      "est": true
+    },
+    "Whole grain bread": {
+      "cap": 566.9904625,
+      "price": 2.68,
+      "size": "20 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-100-whole-wheat-sliced-bread/672611",
+      "pantry": false,
+      "est": false
+    },
+    "Extra virgin olive oil": {
+      "cap": 1365,
+      "price": 19.98,
+      "size": "1.5 L",
+      "url": "https://www.heb.com/product-detail/h-e-b-extra-virgin-olive-oil/862775",
+      "pantry": true,
+      "est": true
+    },
+    "Rolled oats": {
+      "cap": 510.29141625,
+      "price": 2.72,
+      "size": "18 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-old-fashioned-oats/1527035",
+      "pantry": true,
+      "est": false
+    },
+    "Plain nonfat Greek yogurt": {
+      "cap": 907.18474,
+      "price": 4.88,
+      "size": "32 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-select-ingredients-non-fat-plain-greek-yogurt/1715428",
+      "pantry": false,
+      "est": false
+    },
+    "Smooth almond butter": {
+      "cap": 453.59237,
+      "price": 8.49,
+      "size": "16 oz",
+      "url": "https://www.heb.com/product-detail/central-market-all-natural-smooth-almond-butter-unsalted/9573020",
+      "pantry": true,
+      "est": false
+    },
+    "Strawberries": {
+      "cap": 453.59237,
+      "price": 5.63,
+      "size": "1 lb",
+      "url": "https://www.heb.com/product-detail/fresh-strawberries/321286",
+      "pantry": false,
+      "est": false
+    },
+    "Chicken breast": {
+      "cap": 2199.9229944999997,
+      "price": 10.82,
+      "size": "avg. 4.85 lb ($2.23/lb)",
+      "url": "https://www.heb.com/product-detail/fresh-boneless-skinless-chicken-breasts-value-pack/372565",
+      "pantry": false,
+      "est": true
+    },
+    "Baby potatoes": {
+      "cap": 680.388555,
+      "price": 3.88,
+      "size": "1.5 lb",
+      "url": "https://www.heb.com/product-detail/fresh-baby-gold-potatoes/1530771",
+      "pantry": false,
+      "est": false
+    },
+    "Broccoli": {
+      "cap": 340.1942775,
+      "price": 2.58,
+      "size": "12 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-broccoli-florets-12-oz/1742409",
+      "pantry": false,
+      "est": false
+    },
+    "Lemon juice": {
+      "cap": 270,
+      "price": 3.92,
+      "size": "2 lb fresh lemons",
+      "url": "https://www.heb.com/product-detail/h-e-b-fresh-lemons/5695503",
+      "pantry": false,
+      "est": true
+    },
+    "Garlic": {
+      "cap": 35,
+      "price": 0.5,
+      "size": "1 bulb",
+      "url": "https://www.heb.com/product-detail/fresh-garlic/325168",
+      "pantry": false,
+      "est": true
+    },
+    "Brown rice, dry": {
+      "cap": 907.18474,
+      "price": 1.72,
+      "size": "2 lb",
+      "url": "https://www.heb.com/product-detail/h-e-b-long-grain-brown-rice/1339264",
+      "pantry": true,
+      "est": false
+    },
+    "Cucumber": {
+      "cap": 180,
+      "price": 0.65,
+      "size": "1 cucumber",
+      "url": "https://www.heb.com/product-detail/fresh-cucumber/319432",
+      "pantry": false,
+      "est": true
+    },
+    "Whole wheat pita": {
+      "cap": 240,
+      "price": 1.88,
+      "size": "4 pitas",
+      "url": "https://www.heb.com/product-detail/damascus-bakeries-naturally-fermented-pita-flatbread-whole-wheat/2658564",
+      "pantry": false,
+      "est": true
+    },
+    "Apple": {
+      "cap": 1200,
+      "price": 2.98,
+      "size": "3 lb bag",
+      "url": "https://www.heb.com/product-detail/h-e-b-fresh-gala-apples/10540517",
+      "pantry": false,
+      "est": true
+    },
+    "93% lean ground turkey": {
+      "cap": 453.59237,
+      "price": 4.89,
+      "size": "16 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-ground-turkey-93-lean/529848",
+      "pantry": false,
+      "est": false
+    },
+    "Hummus": {
+      "cap": 283.49523125,
+      "price": 4.98,
+      "size": "10 oz",
+      "url": "https://www.heb.com/product-detail/esti-original-hummus/16913584",
+      "pantry": false,
+      "est": false
+    },
+    "Tomato": {
+      "cap": 125,
+      "price": 0.37,
+      "size": "1 Roma tomato, avg. 0.29 lb",
+      "url": "https://www.heb.com/product-detail/fresh-roma-tomato-avg-0-29-lb/318578",
+      "pantry": false,
+      "est": true
+    },
+    "93% lean ground beef": {
+      "cap": 453.59237,
+      "price": 7.97,
+      "size": "1 lb order ($7.97/lb)",
+      "url": "https://www.heb.com/product-detail/h-e-b-lean-ground-beef-93-lean/1275447",
+      "pantry": false,
+      "est": true
+    },
+    "Bell pepper": {
+      "cap": 115,
+      "price": 0.62,
+      "size": "1 green bell pepper",
+      "url": "https://www.heb.com/product-detail/fresh-green-bell-pepper/374700",
+      "pantry": false,
+      "est": true
+    },
+    "Whole wheat pasta, dry": {
+      "cap": 453.59237,
+      "price": 1.78,
+      "size": "16 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-organics-whole-wheat-spaghetti/1739776",
+      "pantry": true,
+      "est": false
+    },
+    "Tomato sauce": {
+      "cap": 226.796185,
+      "price": 0.55,
+      "size": "8 oz can",
+      "url": "https://www.heb.com/product-detail/h-e-b-no-salt-added-tomato-sauce/127415",
+      "pantry": false,
+      "est": false
+    },
+    "Parmesan": {
+      "cap": 170.09713875,
+      "price": 2.98,
+      "size": "6 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-grated-parmesan-cheese/1541758",
+      "pantry": false,
+      "est": false
+    },
+    "Sirloin steak": {
+      "cap": 793.7866475000001,
+      "price": 21.86,
+      "size": "avg. 1.75 lb ($12.49/lb)",
+      "url": "https://www.heb.com/product-detail/h-e-b-prime-1-beef-boneless-top-sirloin-steak/372083",
+      "pantry": false,
+      "est": true
+    },
+    "Butter": {
+      "cap": 453.59237,
+      "price": 6.24,
+      "size": "16 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-organics-unsalted-butter/887244",
+      "pantry": false,
+      "est": false
+    },
+    "Chickpeas, drained": {
+      "cap": 240,
+      "price": 1.96,
+      "size": "15.5 oz can",
+      "url": "https://www.heb.com/product-detail/goya-organics-chick-peas/2090645",
+      "pantry": false,
+      "est": true
+    },
+    "Mozzarella": {
+      "cap": 226.796185,
+      "price": 4.98,
+      "size": "8 oz",
+      "url": "https://www.heb.com/product-detail/galbani-cheese-fresh-mozzarella-original/1708802",
+      "pantry": false,
+      "est": false
+    },
+    "Basil pesto": {
+      "cap": 189.94180493750002,
+      "price": 2.88,
+      "size": "6.7 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-basil-pesto/2269353",
+      "pantry": false,
+      "est": false
+    },
+    "Sun-dried tomatoes": {
+      "cap": 189.94180493750002,
+      "price": 5.98,
+      "size": "6.7 oz",
+      "url": "https://www.heb.com/product-detail/delallo-whole-sun-dried-tomatoes/1773634",
+      "pantry": false,
+      "est": false
+    },
+    "Dijon mustard": {
+      "cap": 340.1942775,
+      "price": 1.77,
+      "size": "12 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-dijon-mustard/909592",
+      "pantry": true,
+      "est": false
+    },
+    "Balsamic vinegar": {
+      "cap": 240.97094656250002,
+      "price": 18,
+      "size": "8.5 oz",
+      "url": "https://www.heb.com/product-detail/central-market-aged-balsamic-vinegar-of-modena/1779003",
+      "pantry": true,
+      "est": false
+    },
+    "Dried oregano": {
+      "cap": 14.1747615625,
+      "price": 2.18,
+      "size": "0.5 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-oregano-leaves-seasoning/1627072",
+      "pantry": true,
+      "est": false
+    },
+    "Smoked paprika": {
+      "cap": 19.8446661875,
+      "price": 2.18,
+      "size": "0.7 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-smoked-paprika/8709004",
+      "pantry": true,
+      "est": false
+    },
+    "Black pepper": {
+      "cap": 113.3980925,
+      "price": 3.78,
+      "size": "4 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-pure-ground-black-pepper/125167",
+      "pantry": true,
+      "est": false
+    },
+    "Fine salt": {
+      "cap": 498.9516070000001,
+      "price": 2.98,
+      "size": "17.6 oz",
+      "url": "https://www.heb.com/product-detail/morton-fine-sea-salt/1165092",
+      "pantry": true,
+      "est": false
+    },
+    "Ground cumin": {
+      "cap": 51.029141625,
+      "price": 2.48,
+      "size": "1.8 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-ground-cumin-spice/1627063",
+      "pantry": true,
+      "est": false
+    },
+    "Ground coriander": {
+      "cap": 113.3980925,
+      "price": 1.47,
+      "size": "¼ lb bulk order ($5.88/lb)",
+      "url": "https://www.heb.com/product-detail/southern-style-spices-bulk-ground-coriander/7956",
+      "pantry": true,
+      "est": false
+    },
+    "Ground cinnamon": {
+      "cap": 51.029141625,
+      "price": 2.58,
+      "size": "1.8 oz",
+      "url": "https://www.heb.com/product-detail/h-e-b-ground-cinnamon-seasoning/1627073",
+      "pantry": true,
+      "est": false
+    },
+    "Dried parsley": {
+      "cap": 15.025247256250001,
+      "price": 3.58,
+      "size": "0.53 oz",
+      "url": "https://www.heb.com/product-detail/central-market-organic-dried-parsley/5722015",
+      "pantry": true,
+      "est": false
+    },
+    "Dried basil": {
+      "cap": 49.611665468750004,
+      "price": 4.74,
+      "size": "1.75 oz",
+      "url": "https://www.heb.com/product-detail/pereg-kosher-dried-basil/11547025",
+      "pantry": true,
+      "est": false
+    },
+    "Herbes de Provence": {
+      "cap": 18.427190031250003,
+      "price": 5.78,
+      "size": "0.65 oz",
+      "url": "https://www.heb.com/product-detail/mccormick-gourmet-organic-herbes-de-provence/1020474",
+      "pantry": true,
+      "est": false
+    },
+    "Fairlife Nutrition Plan vanilla": {
+      "cap": null,
+      "price": null,
+      "size": "11 fl oz per bottle",
+      "url": null,
+      "pantry": false,
+      "est": false
+    },
+    "Ground coffee": {
+      "cap": 340.1942775,
+      "price": 8.98,
+      "size": "12 oz",
+      "url": "https://www.heb.com/product-detail/cafe-ol-by-h-e-b-taste-of-austin-medium-roast-ground-coffee/2141922",
+      "pantry": true,
+      "est": false
+    }
+  },
+  "images": {
+    "w1-lemon.html": {
+      "u": "https://www.themediterraneandish.com/wp-content/uploads/2020/04/greek-chicken-recipe-8-768x1152.jpg",
+      "s": "https://www.themediterraneandish.com/greek-chicken-recipe/",
+      "credit": "The Mediterranean Dish"
+    },
+    "w1-souvlaki.html": {
+      "s": "https://www.snapcalorie.com/nutrition/greek_rice_bowl_nutrition.html",
+      "u": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/greek_rice_bowl.jpg",
+      "credit": "snapcalorie.com"
+    },
+    "w1-oats.html": {
+      "s": "https://www.keepitsimpelle.com/3-race-day-breakfasts-that-i-swear-by/",
+      "u": "https://2.bp.blogspot.com/-oC_ggs_O_YQ/VypefAEjkAI/AAAAAAAAKFU/voXf1P_FFZwwdiKg92kZk73SKTMkoyXMACLcB/s1600/IMG_0316.jpg",
+      "credit": "keepitsimpelle.com"
+    },
+    "recipe-caprese.html": {
+      "s": "https://www.snapcalorie.com/nutrition/chicken_caprese_sandwich_nutrition.html",
+      "u": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/chicken_caprese_sandwich.jpg",
+      "credit": "snapcalorie.com"
+    },
+    "recipe-moroccan.html": {
+      "s": "https://www.snapcalorie.com/recipes/magical_moroccan_chicken_and_chickpeas.html",
+      "u": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/magical_moroccan_chicken_and_chickpeas.jpg",
+      "credit": "snapcalorie.com"
+    },
+    "recipe-steak-bites.html": {
+      "s": "https://chefmelt.com/",
+      "u": "https://chefmelt.com/assets/images/1783645855711-hero-7l7bdc.png",
+      "credit": "chefmelt.com"
+    },
+    "w1-gyro.html": {
+      "s": "https://www.snapcalorie.com/learn/foods/chicken_gyro.html",
+      "u": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/chicken_gyro.jpg",
+      "credit": "snapcalorie.com"
+    },
+    "recipe-meatballs.html": {
+      "s": "https://www.snapcalorie.com/recipes/greek_pasta_with_meatballs_and_feta_cheese.html",
+      "u": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/greek_pasta_with_meatballs_and_feta_cheese.jpg",
+      "credit": "snapcalorie.com"
+    }
+  },
+  "css": "*{box-sizing:border-box}body{margin:0;background:#f7f4eb;color:#304b37;font:17px/1.6 system-ui}main,header{max-width:1100px;margin:auto;padding:24px}h1,h2,h3{font-family:Georgia;font-weight:400;line-height:1.1}h1{font-size:clamp(40px,7vw,76px);margin:16px 0}h2{font-size:34px}header{display:flex;flex-wrap:wrap;gap:18px;align-items:center}header a{color:inherit;text-decoration:none}header strong{margin-right:auto;letter-spacing:2px;font-size:12px}.hero{background:#304b37;color:#fff9e9;border-radius:24px;padding:clamp(24px,5vw,64px)}small{letter-spacing:2px;text-transform:uppercase}section{margin:32px 0}details,.card{background:#fffdf8;border:1px solid #dedace;border-radius:16px;padding:20px;margin:12px 0}summary{cursor:pointer;font-weight:600}a.button{display:inline-block;background:#304b37;color:white;padding:12px 20px;border-radius:30px;text-decoration:none}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.card img{width:100%;height:220px;object-fit:cover;border-radius:12px}select,input{font:inherit;padding:10px;border:1px solid #aaa;border-radius:8px;background:white;color:#304b37;max-width:100%}.muted{color:#64705f}footer{padding:24px;text-align:center}"
+}
