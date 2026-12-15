@@ -2,19 +2,21 @@
   "items": {
     "Eggs": {
       "m": [
-        0.126,
-        0.006999999999999999,
-        0.095
+        0.12,
+        0,
+        0.1
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/h-e-b-grade-aa-cage-free-large-brown-eggs/1011641"
     },
     "Liquid egg whites": {
       "m": [
-        0.109,
-        0.006999999999999999,
-        0.002
+        0.10869565217391304,
+        0,
+        0
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/hill-country-fare-liquid-egg-whites/1412036"
     },
     "Spinach": {
       "m": [
@@ -34,19 +36,21 @@
     },
     "Feta": {
       "m": [
-        0.142,
-        0.040999999999999995,
-        0.213
+        0.21428571428571427,
+        0.03571428571428571,
+        0.25
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/h-e-b-feta-cheese-crumbles/1504308"
     },
     "Whole grain bread": {
       "m": [
-        0.12,
-        0.43,
-        0.04
+        0.10714285714285714,
+        0.42857142857142855,
+        0.03571428571428571
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/h-e-b-100-whole-wheat-sliced-bread/672611"
     },
     "Extra virgin olive oil": {
       "m": [
@@ -58,27 +62,30 @@
     },
     "Rolled oats": {
       "m": [
-        0.135,
-        0.68,
-        0.07
+        0.15,
+        0.675,
+        0.075
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/h-e-b-old-fashioned-oats/1527035"
     },
     "Plain nonfat Greek yogurt": {
       "m": [
         0.1,
-        0.036000000000000004,
-        0.004
+        0.047058823529411764,
+        0
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/h-e-b-select-ingredients-non-fat-plain-greek-yogurt/1715428"
     },
     "Smooth almond butter": {
       "m": [
-        0.21,
-        0.19,
-        0.56
+        0.21875,
+        0.21875,
+        0.53125
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/central-market-all-natural-smooth-almond-butter-unsalted/9573020"
     },
     "Strawberries": {
       "m": [
@@ -92,9 +99,10 @@
       "m": [
         0.225,
         0,
-        0.026000000000000002
+        0.0262
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://fdc.nal.usda.gov/food-details/171077/nutrients"
     },
     "Baby potatoes": {
       "m": [
@@ -130,11 +138,12 @@
     },
     "Brown rice, dry": {
       "m": [
-        0.075,
-        0.76,
-        0.027000000000000003
+        0.06666666666666667,
+        0.7555555555555555,
+        0.044444444444444446
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/h-e-b-long-grain-brown-rice/1339264"
     },
     "Cucumber": {
       "m": [
@@ -162,19 +171,21 @@
     },
     "93% lean ground turkey": {
       "m": [
-        0.21,
+        0.19642857142857142,
         0,
-        0.07
+        0.07142857142857142
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/h-e-b-ground-turkey-93-lean/529848"
     },
     "Hummus": {
       "m": [
-        0.06,
-        0.14,
-        0.13
+        0.07054673721340388,
+        0.10582010582010581,
+        0.2821869488536155
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/esti-original-hummus/16913584"
     },
     "Tomato": {
       "m": [
@@ -202,27 +213,30 @@
     },
     "Whole wheat pasta, dry": {
       "m": [
-        0.14,
-        0.74,
-        0.025
+        0.125,
+        0.75,
+        0.017857142857142856
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/h-e-b-organics-whole-wheat-spaghetti/1739776"
     },
     "Tomato sauce": {
       "m": [
-        0.013999999999999999,
-        0.06,
-        0.003
+        0.015873015873015872,
+        0.06349206349206349,
+        0
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/h-e-b-no-salt-added-tomato-sauce/127415"
     },
     "Parmesan": {
       "m": [
-        0.358,
-        0.032,
-        0.258
+        0.4,
+        0,
+        0.3
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/h-e-b-grated-parmesan-cheese/1541758"
     },
     "Sirloin steak": {
       "m": [
@@ -234,11 +248,12 @@
     },
     "Butter": {
       "m": [
-        0.009000000000000001,
-        0.001,
-        0.81
+        0,
+        0,
+        0.8571428571428571
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/h-e-b-organics-unsalted-butter/887244"
     },
     "Chickpeas, drained": {
       "m": [
@@ -258,19 +273,21 @@
     },
     "Basil pesto": {
       "m": [
-        0.05,
-        0.06,
-        0.46
+        0.04,
+        0.1,
+        0.3
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/h-e-b-basil-pesto/2269353"
     },
     "Sun-dried tomatoes": {
       "m": [
-        0.14,
-        0.56,
-        0.03
+        0.03333333333333333,
+        0.26666666666666666,
+        0.13333333333333333
       ],
-      "u": "g"
+      "u": "g",
+      "source": "https://www.heb.com/product-detail/delallo-whole-sun-dried-tomatoes/1773634"
     },
     "Dijon mustard": {
       "m": [
@@ -382,7 +399,8 @@
         3,
         3
       ],
-      "u": "bottle"
+      "u": "bottle",
+      "source": "https://www.heb.com/product-detail/h-e-b-30g-protein-nutritional-shakes-12-pk-bottles-vanilla/6444003"
     }
   },
   "recipes": {
@@ -997,25 +1015,25 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 152.6,
+                "Liquid egg whites": 156.9,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 23.1,
-                "Whole grain bread": 69.4,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 21.2,
+                "Whole grain bread": 71.5,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "w1-souvlaki.html",
               "a": {
-                "Chicken breast": 210,
-                "Brown rice, dry": 80.8,
+                "Chicken breast": 206,
+                "Brown rice, dry": 82.2,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
-                "Plain nonfat Greek yogurt": 80.5,
-                "Feta": 22.9,
-                "Extra virgin olive oil": 5.9,
+                "Plain nonfat Greek yogurt": 85.6,
+                "Feta": 20.9,
+                "Extra virgin olive oil": 2.4,
                 "Lemon juice": 20,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -1026,10 +1044,10 @@
             {
               "p": "w1-lemon.html",
               "a": {
-                "Chicken breast": 146.8,
-                "Baby potatoes": 167.3,
+                "Chicken breast": 145.5,
+                "Baby potatoes": 168.5,
                 "Broccoli": 150,
-                "Extra virgin olive oil": 3.5,
+                "Extra virgin olive oil": 2,
                 "Plain nonfat Greek yogurt": 45,
                 "Lemon juice": 15,
                 "Garlic": 6,
@@ -1042,16 +1060,16 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 169.6,
-                "Apple": 148.7,
-                "Smooth almond butter": 16.5
+                "Plain nonfat Greek yogurt": 170.8,
+                "Apple": 149.1,
+                "Smooth almond butter": 12.8
               }
             },
             {
               "p": "w1-hummus.html",
               "a": {
-                "Hummus": 65,
-                "Whole wheat pita": 41.9,
+                "Hummus": 55.9,
+                "Whole wheat pita": 42.5,
                 "Cucumber": 100
               }
             }
@@ -1080,20 +1098,20 @@
               "p": "w1-oats.html",
               "a": {
                 "Rolled oats": 44,
-                "Plain nonfat Greek yogurt": 141.5,
-                "Smooth almond butter": 10,
+                "Plain nonfat Greek yogurt": 137.7,
+                "Smooth almond butter": 8,
                 "Strawberries": 150
               }
             },
             {
               "p": "w1-gyro.html",
               "a": {
-                "Chicken breast": 202.9,
-                "Whole wheat pita": 55.1,
-                "Plain nonfat Greek yogurt": 78.7,
+                "Chicken breast": 209.7,
+                "Whole wheat pita": 53.6,
+                "Plain nonfat Greek yogurt": 78.5,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
-                "Extra virgin olive oil": 3.5,
+                "Extra virgin olive oil": 2,
                 "Lemon juice": 15,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -1104,12 +1122,12 @@
             {
               "p": "w1-burger.html",
               "a": {
-                "93% lean ground turkey": 230.2,
-                "Baby potatoes": 229.3,
-                "Whole grain bread": 54.5,
-                "Feta": 23.2,
-                "Extra virgin olive oil": 3.5,
-                "Plain nonfat Greek yogurt": 64.7,
+                "93% lean ground turkey": 235.1,
+                "Baby potatoes": 229,
+                "Whole grain bread": 54.2,
+                "Feta": 22.7,
+                "Extra virgin olive oil": 2,
+                "Plain nonfat Greek yogurt": 72.6,
                 "Garlic": 6,
                 "Cherry tomatoes": 80,
                 "Dried oregano": 1,
@@ -1120,15 +1138,15 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 185.2,
-                "Apple": 137.5,
-                "Smooth almond butter": 16.6
+                "Plain nonfat Greek yogurt": 182.4,
+                "Apple": 133.6,
+                "Smooth almond butter": 13.7
               }
             },
             {
               "p": "w1-hummus.html",
               "a": {
-                "Hummus": 59.9,
+                "Hummus": 51.6,
                 "Whole wheat pita": 33.6,
                 "Cucumber": 100
               }
@@ -1158,25 +1176,25 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 153.6,
-                "Whole wheat pita": 72.4,
+                "Liquid egg whites": 158.3,
+                "Whole wheat pita": 74.7,
                 "Spinach": 40,
-                "Feta": 22.9,
+                "Feta": 21.3,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "w1-souvlaki.html",
               "a": {
-                "Chicken breast": 201.1,
-                "Brown rice, dry": 60.3,
+                "Chicken breast": 196.1,
+                "Brown rice, dry": 62.1,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
-                "Plain nonfat Greek yogurt": 71.1,
-                "Feta": 22.7,
-                "Extra virgin olive oil": 6.1,
+                "Plain nonfat Greek yogurt": 73.3,
+                "Feta": 20.9,
+                "Extra virgin olive oil": 2.4,
                 "Lemon juice": 20,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -1187,10 +1205,10 @@
             {
               "p": "w1-lemon.html",
               "a": {
-                "Chicken breast": 166.4,
-                "Baby potatoes": 175.5,
+                "Chicken breast": 163.1,
+                "Baby potatoes": 175.7,
                 "Broccoli": 150,
-                "Extra virgin olive oil": 4.3,
+                "Extra virgin olive oil": 2,
                 "Plain nonfat Greek yogurt": 45,
                 "Lemon juice": 15,
                 "Garlic": 6,
@@ -1203,16 +1221,16 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 170,
-                "Apple": 147.3,
-                "Smooth almond butter": 16.6
+                "Plain nonfat Greek yogurt": 167.7,
+                "Apple": 147.2,
+                "Smooth almond butter": 13.3
               }
             },
             {
               "p": "w1-hummus.html",
               "a": {
-                "Hummus": 66.3,
-                "Whole wheat pita": 50,
+                "Hummus": 59,
+                "Whole wheat pita": 49.9,
                 "Cucumber": 100
               }
             }
@@ -1241,24 +1259,24 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 154.6,
+                "Liquid egg whites": 158.9,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 18.5,
-                "Whole grain bread": 52.9,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 18.2,
+                "Whole grain bread": 53.4,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "w1-gyro.html",
               "a": {
-                "Chicken breast": 173.4,
-                "Whole wheat pita": 58.5,
-                "Plain nonfat Greek yogurt": 76.5,
+                "Chicken breast": 172.4,
+                "Whole wheat pita": 57.2,
+                "Plain nonfat Greek yogurt": 75.7,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
-                "Extra virgin olive oil": 3.5,
+                "Extra virgin olive oil": 2,
                 "Lemon juice": 15,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -1269,12 +1287,12 @@
             {
               "p": "w1-burger.html",
               "a": {
-                "93% lean ground turkey": 175.9,
-                "Baby potatoes": 264.9,
-                "Whole grain bread": 57.2,
-                "Feta": 18.8,
-                "Extra virgin olive oil": 3.5,
-                "Plain nonfat Greek yogurt": 62.7,
+                "93% lean ground turkey": 182,
+                "Baby potatoes": 272.1,
+                "Whole grain bread": 58.7,
+                "Feta": 18.7,
+                "Extra virgin olive oil": 2,
+                "Plain nonfat Greek yogurt": 68.1,
                 "Garlic": 6,
                 "Cherry tomatoes": 80,
                 "Dried oregano": 1,
@@ -1285,16 +1303,16 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 190.6,
+                "Plain nonfat Greek yogurt": 194.3,
                 "Apple": 165.7,
-                "Smooth almond butter": 12.5
+                "Smooth almond butter": 10
               }
             },
             {
               "p": "w1-hummus.html",
               "a": {
-                "Hummus": 53.3,
-                "Whole wheat pita": 46.5,
+                "Hummus": 42.2,
+                "Whole wheat pita": 46.2,
                 "Cucumber": 100
               }
             }
@@ -1322,22 +1340,22 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 44.2,
-                "Plain nonfat Greek yogurt": 146.8,
-                "Smooth almond butter": 13.1,
+                "Rolled oats": 44,
+                "Plain nonfat Greek yogurt": 141.7,
+                "Smooth almond butter": 10.5,
                 "Strawberries": 150
               }
             },
             {
               "p": "w1-souvlaki.html",
               "a": {
-                "Chicken breast": 248.4,
-                "Brown rice, dry": 62.9,
+                "Chicken breast": 251.3,
+                "Brown rice, dry": 62.3,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
-                "Plain nonfat Greek yogurt": 89.8,
-                "Feta": 24.2,
-                "Extra virgin olive oil": 8.5,
+                "Plain nonfat Greek yogurt": 93,
+                "Feta": 23.5,
+                "Extra virgin olive oil": 5.8,
                 "Lemon juice": 20,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -1348,10 +1366,10 @@
             {
               "p": "w1-lemon.html",
               "a": {
-                "Chicken breast": 186.8,
-                "Baby potatoes": 168.2,
+                "Chicken breast": 181.2,
+                "Baby potatoes": 167.3,
                 "Broccoli": 150,
-                "Extra virgin olive oil": 6,
+                "Extra virgin olive oil": 3.2,
                 "Plain nonfat Greek yogurt": 45,
                 "Lemon juice": 15,
                 "Garlic": 6,
@@ -1364,16 +1382,16 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 171.6,
-                "Apple": 141,
-                "Smooth almond butter": 17.9
+                "Plain nonfat Greek yogurt": 167.8,
+                "Apple": 140.6,
+                "Smooth almond butter": 15.4
               }
             },
             {
               "p": "w1-hummus.html",
               "a": {
-                "Hummus": 66.9,
-                "Whole wheat pita": 44.6,
+                "Hummus": 62.7,
+                "Whole wheat pita": 43.9,
                 "Cucumber": 100
               }
             }
@@ -1402,24 +1420,24 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 150.8,
-                "Whole wheat pita": 67.8,
+                "Liquid egg whites": 158.9,
+                "Whole wheat pita": 69.9,
                 "Spinach": 40,
-                "Feta": 17.8,
+                "Feta": 17,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "w1-gyro.html",
               "a": {
-                "Chicken breast": 177,
-                "Whole wheat pita": 57.1,
+                "Chicken breast": 178,
+                "Whole wheat pita": 56.7,
                 "Plain nonfat Greek yogurt": 76.7,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
-                "Extra virgin olive oil": 3.5,
+                "Extra virgin olive oil": 2,
                 "Lemon juice": 15,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -1430,12 +1448,12 @@
             {
               "p": "w1-burger.html",
               "a": {
-                "93% lean ground turkey": 189.6,
-                "Baby potatoes": 255.4,
-                "Whole grain bread": 54.7,
-                "Feta": 19.2,
-                "Extra virgin olive oil": 3.5,
-                "Plain nonfat Greek yogurt": 61.9,
+                "93% lean ground turkey": 191.4,
+                "Baby potatoes": 257.9,
+                "Whole grain bread": 55.1,
+                "Feta": 18.9,
+                "Extra virgin olive oil": 2,
+                "Plain nonfat Greek yogurt": 64.1,
                 "Garlic": 6,
                 "Cherry tomatoes": 80,
                 "Dried oregano": 1,
@@ -1446,15 +1464,15 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 174,
-                "Apple": 141.5,
-                "Smooth almond butter": 12.5
+                "Plain nonfat Greek yogurt": 175.7,
+                "Apple": 141.8,
+                "Smooth almond butter": 10
               }
             },
             {
               "p": "w1-hummus.html",
               "a": {
-                "Hummus": 53.6,
+                "Hummus": 42.7,
                 "Whole wheat pita": 33.6,
                 "Cucumber": 100
               }
@@ -1484,25 +1502,25 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 152.6,
+                "Liquid egg whites": 156.9,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 23.1,
-                "Whole grain bread": 69.4,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 21.2,
+                "Whole grain bread": 71.5,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "w1-souvlaki.html",
               "a": {
-                "Chicken breast": 210,
-                "Brown rice, dry": 80.8,
+                "Chicken breast": 206,
+                "Brown rice, dry": 82.2,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
-                "Plain nonfat Greek yogurt": 80.5,
-                "Feta": 22.9,
-                "Extra virgin olive oil": 5.9,
+                "Plain nonfat Greek yogurt": 85.6,
+                "Feta": 20.9,
+                "Extra virgin olive oil": 2.4,
                 "Lemon juice": 20,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -1513,10 +1531,10 @@
             {
               "p": "w1-lemon.html",
               "a": {
-                "Chicken breast": 146.8,
-                "Baby potatoes": 167.3,
+                "Chicken breast": 145.5,
+                "Baby potatoes": 168.5,
                 "Broccoli": 150,
-                "Extra virgin olive oil": 3.5,
+                "Extra virgin olive oil": 2,
                 "Plain nonfat Greek yogurt": 45,
                 "Lemon juice": 15,
                 "Garlic": 6,
@@ -1529,16 +1547,16 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 169.6,
-                "Apple": 148.7,
-                "Smooth almond butter": 16.5
+                "Plain nonfat Greek yogurt": 170.8,
+                "Apple": 149.1,
+                "Smooth almond butter": 12.8
               }
             },
             {
               "p": "w1-hummus.html",
               "a": {
-                "Hummus": 65,
-                "Whole wheat pita": 41.9,
+                "Hummus": 55.9,
+                "Whole wheat pita": 42.5,
                 "Cucumber": 100
               }
             }
@@ -1571,23 +1589,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 138.5,
+                "Liquid egg whites": 141,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 23.5,
-                "Whole grain bread": 89.3,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 23,
+                "Whole grain bread": 90.3,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-caprese.html",
               "a": {
-                "Chicken breast": 158.3,
-                "Whole grain bread": 115.7,
+                "Chicken breast": 159.5,
+                "Whole grain bread": 115.9,
                 "Tomato": 100,
-                "Mozzarella": 36.3,
-                "Extra virgin olive oil": 4.2,
+                "Mozzarella": 36.2,
+                "Extra virgin olive oil": 3.9,
                 "Dried basil": 1,
                 "Balsamic vinegar": 10,
                 "Fine salt": 0.6,
@@ -1597,11 +1615,11 @@
             {
               "p": "recipe-tuscan.html",
               "a": {
-                "Chicken breast": 163.6,
-                "Brown rice, dry": 90.4,
+                "Chicken breast": 170.5,
+                "Brown rice, dry": 91.7,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 95.3,
-                "Extra virgin olive oil": 4.2,
+                "Plain nonfat Greek yogurt": 102.9,
+                "Extra virgin olive oil": 3.8,
                 "Garlic": 6,
                 "Sun-dried tomatoes": 12,
                 "Fine salt": 0.6,
@@ -1611,8 +1629,8 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 194,
-                "Apple": 193.2,
+                "Plain nonfat Greek yogurt": 198.6,
+                "Apple": 193.4,
                 "Smooth almond butter": 21.8
               }
             }
@@ -1639,20 +1657,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 79.6,
-                "Plain nonfat Greek yogurt": 170.5,
-                "Smooth almond butter": 17.9,
+                "Rolled oats": 79.1,
+                "Plain nonfat Greek yogurt": 171.4,
+                "Smooth almond butter": 18.2,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-tuscan.html",
               "a": {
-                "Chicken breast": 192.7,
-                "Brown rice, dry": 63.2,
+                "Chicken breast": 195.2,
+                "Brown rice, dry": 61.2,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 99.2,
-                "Extra virgin olive oil": 5.3,
+                "Plain nonfat Greek yogurt": 100.1,
+                "Extra virgin olive oil": 5.5,
                 "Garlic": 6,
                 "Sun-dried tomatoes": 12,
                 "Fine salt": 0.6,
@@ -1662,11 +1680,11 @@
             {
               "p": "recipe-caprese.html",
               "a": {
-                "Chicken breast": 188.6,
-                "Whole grain bread": 97.7,
+                "Chicken breast": 192.2,
+                "Whole grain bread": 96.5,
                 "Tomato": 100,
-                "Mozzarella": 38.1,
-                "Extra virgin olive oil": 5.5,
+                "Mozzarella": 38.3,
+                "Extra virgin olive oil": 5.7,
                 "Dried basil": 1,
                 "Balsamic vinegar": 10,
                 "Fine salt": 0.6,
@@ -1676,9 +1694,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 202.3,
-                "Apple": 180.8,
-                "Smooth almond butter": 23.1
+                "Plain nonfat Greek yogurt": 203.5,
+                "Apple": 180.5,
+                "Smooth almond butter": 23.5
               }
             }
           ]
@@ -1705,23 +1723,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 143.1,
+                "Liquid egg whites": 143.7,
                 "Whole wheat pita": 85.5,
                 "Spinach": 40,
-                "Feta": 23.6,
+                "Feta": 23.2,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1.2,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-caprese.html",
               "a": {
-                "Chicken breast": 162.5,
-                "Whole grain bread": 111.6,
+                "Chicken breast": 163.2,
+                "Whole grain bread": 113,
                 "Tomato": 100,
-                "Mozzarella": 36.8,
-                "Extra virgin olive oil": 4.9,
+                "Mozzarella": 36.6,
+                "Extra virgin olive oil": 4.5,
                 "Dried basil": 1,
                 "Balsamic vinegar": 10,
                 "Fine salt": 0.6,
@@ -1731,11 +1749,11 @@
             {
               "p": "recipe-tuscan.html",
               "a": {
-                "Chicken breast": 170.6,
-                "Brown rice, dry": 81.4,
+                "Chicken breast": 174.7,
+                "Brown rice, dry": 82.6,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 95.1,
-                "Extra virgin olive oil": 4.7,
+                "Plain nonfat Greek yogurt": 100.3,
+                "Extra virgin olive oil": 4.2,
                 "Garlic": 6,
                 "Sun-dried tomatoes": 12,
                 "Fine salt": 0.6,
@@ -1745,9 +1763,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 195.2,
-                "Apple": 191.6,
-                "Smooth almond butter": 22.1
+                "Plain nonfat Greek yogurt": 199.5,
+                "Apple": 192.6,
+                "Smooth almond butter": 22
               }
             }
           ]
@@ -1774,23 +1792,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 138.5,
+                "Liquid egg whites": 141,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 23.5,
-                "Whole grain bread": 89.3,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 23,
+                "Whole grain bread": 90.3,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-tuscan.html",
               "a": {
-                "Chicken breast": 163.6,
-                "Brown rice, dry": 90.4,
+                "Chicken breast": 170.5,
+                "Brown rice, dry": 91.7,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 95.3,
-                "Extra virgin olive oil": 4.2,
+                "Plain nonfat Greek yogurt": 102.9,
+                "Extra virgin olive oil": 3.8,
                 "Garlic": 6,
                 "Sun-dried tomatoes": 12,
                 "Fine salt": 0.6,
@@ -1800,11 +1818,11 @@
             {
               "p": "recipe-caprese.html",
               "a": {
-                "Chicken breast": 158.3,
-                "Whole grain bread": 115.7,
+                "Chicken breast": 159.5,
+                "Whole grain bread": 115.9,
                 "Tomato": 100,
-                "Mozzarella": 36.3,
-                "Extra virgin olive oil": 4.2,
+                "Mozzarella": 36.2,
+                "Extra virgin olive oil": 3.9,
                 "Dried basil": 1,
                 "Balsamic vinegar": 10,
                 "Fine salt": 0.6,
@@ -1814,8 +1832,8 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 194,
-                "Apple": 193.2,
+                "Plain nonfat Greek yogurt": 198.6,
+                "Apple": 193.4,
                 "Smooth almond butter": 21.8
               }
             }
@@ -1842,20 +1860,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 79.6,
-                "Plain nonfat Greek yogurt": 170.5,
-                "Smooth almond butter": 17.9,
+                "Rolled oats": 79.1,
+                "Plain nonfat Greek yogurt": 171.4,
+                "Smooth almond butter": 18.2,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-caprese.html",
               "a": {
-                "Chicken breast": 188.6,
-                "Whole grain bread": 97.7,
+                "Chicken breast": 192.2,
+                "Whole grain bread": 96.5,
                 "Tomato": 100,
-                "Mozzarella": 38.1,
-                "Extra virgin olive oil": 5.5,
+                "Mozzarella": 38.3,
+                "Extra virgin olive oil": 5.7,
                 "Dried basil": 1,
                 "Balsamic vinegar": 10,
                 "Fine salt": 0.6,
@@ -1865,11 +1883,11 @@
             {
               "p": "recipe-tuscan.html",
               "a": {
-                "Chicken breast": 192.7,
-                "Brown rice, dry": 63.2,
+                "Chicken breast": 195.2,
+                "Brown rice, dry": 61.2,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 99.2,
-                "Extra virgin olive oil": 5.3,
+                "Plain nonfat Greek yogurt": 100.1,
+                "Extra virgin olive oil": 5.5,
                 "Garlic": 6,
                 "Sun-dried tomatoes": 12,
                 "Fine salt": 0.6,
@@ -1879,9 +1897,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 202.3,
-                "Apple": 180.8,
-                "Smooth almond butter": 23.1
+                "Plain nonfat Greek yogurt": 203.5,
+                "Apple": 180.5,
+                "Smooth almond butter": 23.5
               }
             }
           ]
@@ -1908,23 +1926,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 143.1,
+                "Liquid egg whites": 143.7,
                 "Whole wheat pita": 85.5,
                 "Spinach": 40,
-                "Feta": 23.6,
+                "Feta": 23.2,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1.2,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-tuscan.html",
               "a": {
-                "Chicken breast": 170.6,
-                "Brown rice, dry": 81.4,
+                "Chicken breast": 174.7,
+                "Brown rice, dry": 82.6,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 95.1,
-                "Extra virgin olive oil": 4.7,
+                "Plain nonfat Greek yogurt": 100.3,
+                "Extra virgin olive oil": 4.2,
                 "Garlic": 6,
                 "Sun-dried tomatoes": 12,
                 "Fine salt": 0.6,
@@ -1934,11 +1952,11 @@
             {
               "p": "recipe-caprese.html",
               "a": {
-                "Chicken breast": 162.5,
-                "Whole grain bread": 111.6,
+                "Chicken breast": 163.2,
+                "Whole grain bread": 113,
                 "Tomato": 100,
-                "Mozzarella": 36.8,
-                "Extra virgin olive oil": 4.9,
+                "Mozzarella": 36.6,
+                "Extra virgin olive oil": 4.5,
                 "Dried basil": 1,
                 "Balsamic vinegar": 10,
                 "Fine salt": 0.6,
@@ -1948,9 +1966,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 195.2,
-                "Apple": 191.6,
-                "Smooth almond butter": 22.1
+                "Plain nonfat Greek yogurt": 199.5,
+                "Apple": 192.6,
+                "Smooth almond butter": 22
               }
             }
           ]
@@ -1977,23 +1995,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 138.5,
+                "Liquid egg whites": 141,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 23.5,
-                "Whole grain bread": 89.3,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 23,
+                "Whole grain bread": 90.3,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-caprese.html",
               "a": {
-                "Chicken breast": 158.3,
-                "Whole grain bread": 115.7,
+                "Chicken breast": 159.5,
+                "Whole grain bread": 115.9,
                 "Tomato": 100,
-                "Mozzarella": 36.3,
-                "Extra virgin olive oil": 4.2,
+                "Mozzarella": 36.2,
+                "Extra virgin olive oil": 3.9,
                 "Dried basil": 1,
                 "Balsamic vinegar": 10,
                 "Fine salt": 0.6,
@@ -2003,11 +2021,11 @@
             {
               "p": "recipe-tuscan.html",
               "a": {
-                "Chicken breast": 163.6,
-                "Brown rice, dry": 90.4,
+                "Chicken breast": 170.5,
+                "Brown rice, dry": 91.7,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 95.3,
-                "Extra virgin olive oil": 4.2,
+                "Plain nonfat Greek yogurt": 102.9,
+                "Extra virgin olive oil": 3.8,
                 "Garlic": 6,
                 "Sun-dried tomatoes": 12,
                 "Fine salt": 0.6,
@@ -2017,8 +2035,8 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 194,
-                "Apple": 193.2,
+                "Plain nonfat Greek yogurt": 198.6,
+                "Apple": 193.4,
                 "Smooth almond butter": 21.8
               }
             }
@@ -2051,23 +2069,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 159.2,
+                "Liquid egg whites": 158.3,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 22.6,
-                "Whole grain bread": 82.4,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 22.7,
+                "Whole grain bread": 83,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-shawarma.html",
               "a": {
-                "Chicken breast": 204.1,
-                "Brown rice, dry": 85.5,
+                "Chicken breast": 204.3,
+                "Brown rice, dry": 83.6,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 91.8,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 95,
+                "Extra virgin olive oil": 1.6,
                 "Ground cumin": 1,
                 "Ground coriander": 1,
                 "Smoked paprika": 1,
@@ -2079,11 +2097,11 @@
             {
               "p": "recipe-steak-bites.html",
               "a": {
-                "Sirloin steak": 186,
-                "Brown rice, dry": 73.4,
+                "Sirloin steak": 188.9,
+                "Brown rice, dry": 72.7,
                 "Broccoli": 150,
-                "Butter": 6.8,
-                "Extra virgin olive oil": 2.8,
+                "Butter": 7,
+                "Extra virgin olive oil": 1.6,
                 "Garlic": 6,
                 "Dried parsley": 1,
                 "Fine salt": 0.6,
@@ -2093,9 +2111,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 207.9,
-                "Apple": 183.4,
-                "Smooth almond butter": 18.5
+                "Plain nonfat Greek yogurt": 209.4,
+                "Apple": 183.9,
+                "Smooth almond butter": 20
               }
             }
           ]
@@ -2121,17 +2139,17 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 77.7,
-                "Plain nonfat Greek yogurt": 181.6,
-                "Smooth almond butter": 16.2,
+                "Rolled oats": 77.6,
+                "Plain nonfat Greek yogurt": 182.3,
+                "Smooth almond butter": 16.5,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-steak-bites.html",
               "a": {
-                "Sirloin steak": 211.6,
-                "Brown rice, dry": 60.4,
+                "Sirloin steak": 212.2,
+                "Brown rice, dry": 58.2,
                 "Broccoli": 150,
                 "Butter": 7.3,
                 "Extra virgin olive oil": 3.2,
@@ -2144,11 +2162,11 @@
             {
               "p": "recipe-shawarma.html",
               "a": {
-                "Chicken breast": 239.1,
-                "Brown rice, dry": 57.5,
+                "Chicken breast": 237.9,
+                "Brown rice, dry": 52.2,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 95.9,
-                "Extra virgin olive oil": 3.1,
+                "Plain nonfat Greek yogurt": 93.4,
+                "Extra virgin olive oil": 3.2,
                 "Ground cumin": 1,
                 "Ground coriander": 1,
                 "Smoked paprika": 1,
@@ -2160,9 +2178,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 212.4,
+                "Plain nonfat Greek yogurt": 214.4,
                 "Apple": 178.1,
-                "Smooth almond butter": 21.2
+                "Smooth almond butter": 21.7
               }
             }
           ]
@@ -2189,23 +2207,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 159.6,
-                "Whole wheat pita": 82,
+                "Liquid egg whites": 158.9,
+                "Whole wheat pita": 82.3,
                 "Spinach": 40,
-                "Feta": 23.1,
+                "Feta": 23,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-shawarma.html",
               "a": {
-                "Chicken breast": 208.9,
-                "Brown rice, dry": 76.5,
+                "Chicken breast": 207.6,
+                "Brown rice, dry": 74.7,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 90.2,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 92.1,
+                "Extra virgin olive oil": 1.9,
                 "Ground cumin": 1,
                 "Ground coriander": 1,
                 "Smoked paprika": 1,
@@ -2217,11 +2235,11 @@
             {
               "p": "recipe-steak-bites.html",
               "a": {
-                "Sirloin steak": 192.4,
-                "Brown rice, dry": 69.5,
+                "Sirloin steak": 192.9,
+                "Brown rice, dry": 68.9,
                 "Broccoli": 150,
                 "Butter": 7.1,
-                "Extra virgin olive oil": 2.8,
+                "Extra virgin olive oil": 2,
                 "Garlic": 6,
                 "Dried parsley": 1,
                 "Fine salt": 0.6,
@@ -2231,9 +2249,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 207.4,
-                "Apple": 182.8,
-                "Smooth almond butter": 19.8
+                "Plain nonfat Greek yogurt": 208.7,
+                "Apple": 183.1,
+                "Smooth almond butter": 20.6
               }
             }
           ]
@@ -2260,23 +2278,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 159.2,
+                "Liquid egg whites": 158.3,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 22.6,
-                "Whole grain bread": 82.4,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 22.7,
+                "Whole grain bread": 83,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-steak-bites.html",
               "a": {
-                "Sirloin steak": 186,
-                "Brown rice, dry": 73.4,
+                "Sirloin steak": 188.9,
+                "Brown rice, dry": 72.7,
                 "Broccoli": 150,
-                "Butter": 6.8,
-                "Extra virgin olive oil": 2.8,
+                "Butter": 7,
+                "Extra virgin olive oil": 1.6,
                 "Garlic": 6,
                 "Dried parsley": 1,
                 "Fine salt": 0.6,
@@ -2286,11 +2304,11 @@
             {
               "p": "recipe-shawarma.html",
               "a": {
-                "Chicken breast": 204.1,
-                "Brown rice, dry": 85.5,
+                "Chicken breast": 204.3,
+                "Brown rice, dry": 83.6,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 91.8,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 95,
+                "Extra virgin olive oil": 1.6,
                 "Ground cumin": 1,
                 "Ground coriander": 1,
                 "Smoked paprika": 1,
@@ -2302,9 +2320,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 207.9,
-                "Apple": 183.4,
-                "Smooth almond butter": 18.5
+                "Plain nonfat Greek yogurt": 209.4,
+                "Apple": 183.9,
+                "Smooth almond butter": 20
               }
             }
           ]
@@ -2330,20 +2348,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 77.7,
-                "Plain nonfat Greek yogurt": 181.6,
-                "Smooth almond butter": 16.2,
+                "Rolled oats": 77.6,
+                "Plain nonfat Greek yogurt": 182.3,
+                "Smooth almond butter": 16.5,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-shawarma.html",
               "a": {
-                "Chicken breast": 239.1,
-                "Brown rice, dry": 57.5,
+                "Chicken breast": 237.9,
+                "Brown rice, dry": 52.2,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 95.9,
-                "Extra virgin olive oil": 3.1,
+                "Plain nonfat Greek yogurt": 93.4,
+                "Extra virgin olive oil": 3.2,
                 "Ground cumin": 1,
                 "Ground coriander": 1,
                 "Smoked paprika": 1,
@@ -2355,8 +2373,8 @@
             {
               "p": "recipe-steak-bites.html",
               "a": {
-                "Sirloin steak": 211.6,
-                "Brown rice, dry": 60.4,
+                "Sirloin steak": 212.2,
+                "Brown rice, dry": 58.2,
                 "Broccoli": 150,
                 "Butter": 7.3,
                 "Extra virgin olive oil": 3.2,
@@ -2369,9 +2387,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 212.4,
+                "Plain nonfat Greek yogurt": 214.4,
                 "Apple": 178.1,
-                "Smooth almond butter": 21.2
+                "Smooth almond butter": 21.7
               }
             }
           ]
@@ -2398,23 +2416,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 159.6,
-                "Whole wheat pita": 82,
+                "Liquid egg whites": 158.9,
+                "Whole wheat pita": 82.3,
                 "Spinach": 40,
-                "Feta": 23.1,
+                "Feta": 23,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-steak-bites.html",
               "a": {
-                "Sirloin steak": 192.4,
-                "Brown rice, dry": 69.5,
+                "Sirloin steak": 192.9,
+                "Brown rice, dry": 68.9,
                 "Broccoli": 150,
                 "Butter": 7.1,
-                "Extra virgin olive oil": 2.8,
+                "Extra virgin olive oil": 2,
                 "Garlic": 6,
                 "Dried parsley": 1,
                 "Fine salt": 0.6,
@@ -2424,11 +2442,11 @@
             {
               "p": "recipe-shawarma.html",
               "a": {
-                "Chicken breast": 208.9,
-                "Brown rice, dry": 76.5,
+                "Chicken breast": 207.6,
+                "Brown rice, dry": 74.7,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 90.2,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 92.1,
+                "Extra virgin olive oil": 1.9,
                 "Ground cumin": 1,
                 "Ground coriander": 1,
                 "Smoked paprika": 1,
@@ -2440,9 +2458,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 207.4,
-                "Apple": 182.8,
-                "Smooth almond butter": 19.8
+                "Plain nonfat Greek yogurt": 208.7,
+                "Apple": 183.1,
+                "Smooth almond butter": 20.6
               }
             }
           ]
@@ -2469,23 +2487,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 159.2,
+                "Liquid egg whites": 158.3,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 22.6,
-                "Whole grain bread": 82.4,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 22.7,
+                "Whole grain bread": 83,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-shawarma.html",
               "a": {
-                "Chicken breast": 204.1,
-                "Brown rice, dry": 85.5,
+                "Chicken breast": 204.3,
+                "Brown rice, dry": 83.6,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 91.8,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 95,
+                "Extra virgin olive oil": 1.6,
                 "Ground cumin": 1,
                 "Ground coriander": 1,
                 "Smoked paprika": 1,
@@ -2497,11 +2515,11 @@
             {
               "p": "recipe-steak-bites.html",
               "a": {
-                "Sirloin steak": 186,
-                "Brown rice, dry": 73.4,
+                "Sirloin steak": 188.9,
+                "Brown rice, dry": 72.7,
                 "Broccoli": 150,
-                "Butter": 6.8,
-                "Extra virgin olive oil": 2.8,
+                "Butter": 7,
+                "Extra virgin olive oil": 1.6,
                 "Garlic": 6,
                 "Dried parsley": 1,
                 "Fine salt": 0.6,
@@ -2511,9 +2529,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 207.9,
-                "Apple": 183.4,
-                "Smooth almond butter": 18.5
+                "Plain nonfat Greek yogurt": 209.4,
+                "Apple": 183.9,
+                "Smooth almond butter": 20
               }
             }
           ]
@@ -2545,23 +2563,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 146.9,
+                "Liquid egg whites": 146.6,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 24.2,
-                "Whole grain bread": 85.9,
-                "Extra virgin olive oil": 2.8,
+                "Feta": 23.8,
+                "Whole grain bread": 86,
+                "Extra virgin olive oil": 2.4,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-paprika.html",
               "a": {
-                "Chicken breast": 174.6,
-                "Brown rice, dry": 86.7,
+                "Chicken breast": 173.6,
+                "Brown rice, dry": 85.7,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 76.7,
-                "Extra virgin olive oil": 5.9,
+                "Plain nonfat Greek yogurt": 78.9,
+                "Extra virgin olive oil": 5.6,
                 "Smoked paprika": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -2571,11 +2589,11 @@
             {
               "p": "recipe-parmesan.html",
               "a": {
-                "Chicken breast": 182.5,
-                "Baby potatoes": 281.5,
+                "Chicken breast": 181.3,
+                "Baby potatoes": 281.1,
                 "Broccoli": 150,
-                "Parmesan": 23.7,
-                "Extra virgin olive oil": 5.7,
+                "Parmesan": 23.1,
+                "Extra virgin olive oil": 5.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -2585,8 +2603,8 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 198.8,
-                "Apple": 187,
+                "Plain nonfat Greek yogurt": 201,
+                "Apple": 186.9,
                 "Smooth almond butter": 23.4
               }
             }
@@ -2613,20 +2631,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 78.3,
-                "Plain nonfat Greek yogurt": 170.6,
-                "Smooth almond butter": 19.3,
+                "Rolled oats": 77.9,
+                "Plain nonfat Greek yogurt": 169,
+                "Smooth almond butter": 19.6,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-parmesan.html",
               "a": {
-                "Chicken breast": 205.7,
-                "Baby potatoes": 239.1,
+                "Chicken breast": 204.4,
+                "Baby potatoes": 233.4,
                 "Broccoli": 150,
-                "Parmesan": 24.8,
-                "Extra virgin olive oil": 7,
+                "Parmesan": 24.9,
+                "Extra virgin olive oil": 7.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -2636,11 +2654,11 @@
             {
               "p": "recipe-paprika.html",
               "a": {
-                "Chicken breast": 209.4,
-                "Brown rice, dry": 57.6,
+                "Chicken breast": 205.3,
+                "Brown rice, dry": 53.1,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 81.6,
-                "Extra virgin olive oil": 7.1,
+                "Plain nonfat Greek yogurt": 77.1,
+                "Extra virgin olive oil": 7.4,
                 "Smoked paprika": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -2650,9 +2668,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 203,
-                "Apple": 178.8,
-                "Smooth almond butter": 24.4
+                "Plain nonfat Greek yogurt": 202.9,
+                "Apple": 178.3,
+                "Smooth almond butter": 24.7
               }
             }
           ]
@@ -2679,23 +2697,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 149.4,
-                "Whole wheat pita": 83.2,
+                "Liquid egg whites": 149.3,
+                "Whole wheat pita": 83.4,
                 "Spinach": 40,
-                "Feta": 24.4,
+                "Feta": 24.1,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 3.3,
+                "Extra virgin olive oil": 2.9,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-paprika.html",
               "a": {
-                "Chicken breast": 180.8,
-                "Brown rice, dry": 77.8,
+                "Chicken breast": 177.1,
+                "Brown rice, dry": 76.8,
                 "Bell pepper": 150,
                 "Plain nonfat Greek yogurt": 76.3,
-                "Extra virgin olive oil": 6.2,
+                "Extra virgin olive oil": 5.9,
                 "Smoked paprika": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -2705,11 +2723,11 @@
             {
               "p": "recipe-parmesan.html",
               "a": {
-                "Chicken breast": 187.1,
-                "Baby potatoes": 269.3,
+                "Chicken breast": 184.7,
+                "Baby potatoes": 268.8,
                 "Broccoli": 150,
-                "Parmesan": 23.9,
-                "Extra virgin olive oil": 6,
+                "Parmesan": 23.3,
+                "Extra virgin olive oil": 5.6,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -2719,9 +2737,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 199.7,
+                "Plain nonfat Greek yogurt": 200.9,
                 "Apple": 187.3,
-                "Smooth almond butter": 23.5
+                "Smooth almond butter": 23.3
               }
             }
           ]
@@ -2748,23 +2766,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 146.9,
+                "Liquid egg whites": 146.6,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 24.2,
-                "Whole grain bread": 85.9,
-                "Extra virgin olive oil": 2.8,
+                "Feta": 23.8,
+                "Whole grain bread": 86,
+                "Extra virgin olive oil": 2.4,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-parmesan.html",
               "a": {
-                "Chicken breast": 182.5,
-                "Baby potatoes": 281.5,
+                "Chicken breast": 181.3,
+                "Baby potatoes": 281.1,
                 "Broccoli": 150,
-                "Parmesan": 23.7,
-                "Extra virgin olive oil": 5.7,
+                "Parmesan": 23.1,
+                "Extra virgin olive oil": 5.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -2774,11 +2792,11 @@
             {
               "p": "recipe-paprika.html",
               "a": {
-                "Chicken breast": 174.6,
-                "Brown rice, dry": 86.7,
+                "Chicken breast": 173.6,
+                "Brown rice, dry": 85.7,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 76.7,
-                "Extra virgin olive oil": 5.9,
+                "Plain nonfat Greek yogurt": 78.9,
+                "Extra virgin olive oil": 5.6,
                 "Smoked paprika": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -2788,8 +2806,8 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 198.8,
-                "Apple": 187,
+                "Plain nonfat Greek yogurt": 201,
+                "Apple": 186.9,
                 "Smooth almond butter": 23.4
               }
             }
@@ -2816,20 +2834,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 78.3,
-                "Plain nonfat Greek yogurt": 170.6,
-                "Smooth almond butter": 19.3,
+                "Rolled oats": 77.9,
+                "Plain nonfat Greek yogurt": 169,
+                "Smooth almond butter": 19.6,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-paprika.html",
               "a": {
-                "Chicken breast": 209.4,
-                "Brown rice, dry": 57.6,
+                "Chicken breast": 205.3,
+                "Brown rice, dry": 53.1,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 81.6,
-                "Extra virgin olive oil": 7.1,
+                "Plain nonfat Greek yogurt": 77.1,
+                "Extra virgin olive oil": 7.4,
                 "Smoked paprika": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -2839,11 +2857,11 @@
             {
               "p": "recipe-parmesan.html",
               "a": {
-                "Chicken breast": 205.7,
-                "Baby potatoes": 239.1,
+                "Chicken breast": 204.4,
+                "Baby potatoes": 233.4,
                 "Broccoli": 150,
-                "Parmesan": 24.8,
-                "Extra virgin olive oil": 7,
+                "Parmesan": 24.9,
+                "Extra virgin olive oil": 7.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -2853,9 +2871,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 203,
-                "Apple": 178.8,
-                "Smooth almond butter": 24.4
+                "Plain nonfat Greek yogurt": 202.9,
+                "Apple": 178.3,
+                "Smooth almond butter": 24.7
               }
             }
           ]
@@ -2882,23 +2900,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 149.4,
-                "Whole wheat pita": 83.2,
+                "Liquid egg whites": 149.3,
+                "Whole wheat pita": 83.4,
                 "Spinach": 40,
-                "Feta": 24.4,
+                "Feta": 24.1,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 3.3,
+                "Extra virgin olive oil": 2.9,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-parmesan.html",
               "a": {
-                "Chicken breast": 187.1,
-                "Baby potatoes": 269.3,
+                "Chicken breast": 184.7,
+                "Baby potatoes": 268.8,
                 "Broccoli": 150,
-                "Parmesan": 23.9,
-                "Extra virgin olive oil": 6,
+                "Parmesan": 23.3,
+                "Extra virgin olive oil": 5.6,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -2908,11 +2926,11 @@
             {
               "p": "recipe-paprika.html",
               "a": {
-                "Chicken breast": 180.8,
-                "Brown rice, dry": 77.8,
+                "Chicken breast": 177.1,
+                "Brown rice, dry": 76.8,
                 "Bell pepper": 150,
                 "Plain nonfat Greek yogurt": 76.3,
-                "Extra virgin olive oil": 6.2,
+                "Extra virgin olive oil": 5.9,
                 "Smoked paprika": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -2922,9 +2940,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 199.7,
+                "Plain nonfat Greek yogurt": 200.9,
                 "Apple": 187.3,
-                "Smooth almond butter": 23.5
+                "Smooth almond butter": 23.3
               }
             }
           ]
@@ -2951,23 +2969,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 146.9,
+                "Liquid egg whites": 146.6,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 24.2,
-                "Whole grain bread": 85.9,
-                "Extra virgin olive oil": 2.8,
+                "Feta": 23.8,
+                "Whole grain bread": 86,
+                "Extra virgin olive oil": 2.4,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-paprika.html",
               "a": {
-                "Chicken breast": 174.6,
-                "Brown rice, dry": 86.7,
+                "Chicken breast": 173.6,
+                "Brown rice, dry": 85.7,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 76.7,
-                "Extra virgin olive oil": 5.9,
+                "Plain nonfat Greek yogurt": 78.9,
+                "Extra virgin olive oil": 5.6,
                 "Smoked paprika": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -2977,11 +2995,11 @@
             {
               "p": "recipe-parmesan.html",
               "a": {
-                "Chicken breast": 182.5,
-                "Baby potatoes": 281.5,
+                "Chicken breast": 181.3,
+                "Baby potatoes": 281.1,
                 "Broccoli": 150,
-                "Parmesan": 23.7,
-                "Extra virgin olive oil": 5.7,
+                "Parmesan": 23.1,
+                "Extra virgin olive oil": 5.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -2991,8 +3009,8 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 198.8,
-                "Apple": 187,
+                "Plain nonfat Greek yogurt": 201,
+                "Apple": 186.9,
                 "Smooth almond butter": 23.4
               }
             }
@@ -3025,23 +3043,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 149.7,
+                "Liquid egg whites": 146.1,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 22.3,
-                "Whole grain bread": 87.8,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 22.6,
+                "Whole grain bread": 88.4,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-moroccan.html",
               "a": {
-                "Chicken breast": 190.6,
-                "Chickpeas, drained": 208.1,
+                "Chicken breast": 185.3,
+                "Chickpeas, drained": 207.7,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 86.3,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 87.6,
+                "Extra virgin olive oil": 1.8,
                 "Ground cumin": 1,
                 "Ground cinnamon": 0.5,
                 "Smoked paprika": 1,
@@ -3052,11 +3070,11 @@
             {
               "p": "recipe-beef-skillet.html",
               "a": {
-                "93% lean ground beef": 170.3,
-                "Brown rice, dry": 96.7,
+                "93% lean ground beef": 170.5,
+                "Brown rice, dry": 94.1,
                 "Bell pepper": 150,
-                "Feta": 22.3,
-                "Extra virgin olive oil": 2.8,
+                "Feta": 22.5,
+                "Extra virgin olive oil": 1.8,
                 "Ground cumin": 1,
                 "Smoked paprika": 1,
                 "Garlic": 6,
@@ -3067,9 +3085,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 199.4,
-                "Apple": 191,
-                "Smooth almond butter": 17.8
+                "Plain nonfat Greek yogurt": 200.8,
+                "Apple": 190.8,
+                "Smooth almond butter": 20.2
               }
             }
           ]
@@ -3095,20 +3113,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 78.8,
-                "Plain nonfat Greek yogurt": 178.9,
-                "Smooth almond butter": 16.1,
+                "Rolled oats": 78.2,
+                "Plain nonfat Greek yogurt": 177.7,
+                "Smooth almond butter": 16.5,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-beef-skillet.html",
               "a": {
-                "93% lean ground beef": 203.3,
-                "Brown rice, dry": 66.4,
+                "93% lean ground beef": 201.1,
+                "Brown rice, dry": 60.8,
                 "Bell pepper": 150,
-                "Feta": 23.8,
-                "Extra virgin olive oil": 3.1,
+                "Feta": 23.7,
+                "Extra virgin olive oil": 3.4,
                 "Ground cumin": 1,
                 "Smoked paprika": 1,
                 "Garlic": 6,
@@ -3119,11 +3137,11 @@
             {
               "p": "recipe-moroccan.html",
               "a": {
-                "Chicken breast": 220.4,
-                "Chickpeas, drained": 181.2,
+                "Chicken breast": 213.9,
+                "Chickpeas, drained": 176.7,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 89.4,
-                "Extra virgin olive oil": 3,
+                "Plain nonfat Greek yogurt": 87.6,
+                "Extra virgin olive oil": 3.3,
                 "Ground cumin": 1,
                 "Ground cinnamon": 0.5,
                 "Smoked paprika": 1,
@@ -3134,9 +3152,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 208.4,
+                "Plain nonfat Greek yogurt": 209.5,
                 "Apple": 179.4,
-                "Smooth almond butter": 21.1
+                "Smooth almond butter": 21.7
               }
             }
           ]
@@ -3163,23 +3181,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 150.9,
-                "Whole wheat pita": 85.2,
+                "Liquid egg whites": 148,
+                "Whole wheat pita": 85.1,
                 "Spinach": 40,
-                "Feta": 22.8,
+                "Feta": 22.6,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-moroccan.html",
               "a": {
-                "Chicken breast": 194.5,
-                "Chickpeas, drained": 199.2,
+                "Chicken breast": 188.5,
+                "Chickpeas, drained": 198.9,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 85.3,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 86.2,
+                "Extra virgin olive oil": 2.3,
                 "Ground cumin": 1,
                 "Ground cinnamon": 0.5,
                 "Smoked paprika": 1,
@@ -3190,11 +3208,11 @@
             {
               "p": "recipe-beef-skillet.html",
               "a": {
-                "93% lean ground beef": 177.9,
-                "Brown rice, dry": 86.4,
+                "93% lean ground beef": 174.8,
+                "Brown rice, dry": 84.3,
                 "Bell pepper": 150,
-                "Feta": 22.8,
-                "Extra virgin olive oil": 2.8,
+                "Feta": 22.6,
+                "Extra virgin olive oil": 2.1,
                 "Ground cumin": 1,
                 "Smoked paprika": 1,
                 "Garlic": 6,
@@ -3205,9 +3223,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 203.4,
-                "Apple": 192.2,
-                "Smooth almond butter": 19.5
+                "Plain nonfat Greek yogurt": 204.3,
+                "Apple": 192.5,
+                "Smooth almond butter": 20.8
               }
             }
           ]
@@ -3234,23 +3252,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 149.7,
+                "Liquid egg whites": 146.1,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 22.3,
-                "Whole grain bread": 87.8,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 22.6,
+                "Whole grain bread": 88.4,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-beef-skillet.html",
               "a": {
-                "93% lean ground beef": 170.3,
-                "Brown rice, dry": 96.7,
+                "93% lean ground beef": 170.5,
+                "Brown rice, dry": 94.1,
                 "Bell pepper": 150,
-                "Feta": 22.3,
-                "Extra virgin olive oil": 2.8,
+                "Feta": 22.5,
+                "Extra virgin olive oil": 1.8,
                 "Ground cumin": 1,
                 "Smoked paprika": 1,
                 "Garlic": 6,
@@ -3261,11 +3279,11 @@
             {
               "p": "recipe-moroccan.html",
               "a": {
-                "Chicken breast": 190.6,
-                "Chickpeas, drained": 208.1,
+                "Chicken breast": 185.3,
+                "Chickpeas, drained": 207.7,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 86.3,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 87.6,
+                "Extra virgin olive oil": 1.8,
                 "Ground cumin": 1,
                 "Ground cinnamon": 0.5,
                 "Smoked paprika": 1,
@@ -3276,9 +3294,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 199.4,
-                "Apple": 191,
-                "Smooth almond butter": 17.8
+                "Plain nonfat Greek yogurt": 200.8,
+                "Apple": 190.8,
+                "Smooth almond butter": 20.2
               }
             }
           ]
@@ -3304,20 +3322,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 78.8,
-                "Plain nonfat Greek yogurt": 178.9,
-                "Smooth almond butter": 16.1,
+                "Rolled oats": 78.2,
+                "Plain nonfat Greek yogurt": 177.7,
+                "Smooth almond butter": 16.5,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-moroccan.html",
               "a": {
-                "Chicken breast": 220.4,
-                "Chickpeas, drained": 181.2,
+                "Chicken breast": 213.9,
+                "Chickpeas, drained": 176.7,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 89.4,
-                "Extra virgin olive oil": 3,
+                "Plain nonfat Greek yogurt": 87.6,
+                "Extra virgin olive oil": 3.3,
                 "Ground cumin": 1,
                 "Ground cinnamon": 0.5,
                 "Smoked paprika": 1,
@@ -3328,11 +3346,11 @@
             {
               "p": "recipe-beef-skillet.html",
               "a": {
-                "93% lean ground beef": 203.3,
-                "Brown rice, dry": 66.4,
+                "93% lean ground beef": 201.1,
+                "Brown rice, dry": 60.8,
                 "Bell pepper": 150,
-                "Feta": 23.8,
-                "Extra virgin olive oil": 3.1,
+                "Feta": 23.7,
+                "Extra virgin olive oil": 3.4,
                 "Ground cumin": 1,
                 "Smoked paprika": 1,
                 "Garlic": 6,
@@ -3343,9 +3361,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 208.4,
+                "Plain nonfat Greek yogurt": 209.5,
                 "Apple": 179.4,
-                "Smooth almond butter": 21.1
+                "Smooth almond butter": 21.7
               }
             }
           ]
@@ -3372,23 +3390,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 150.9,
-                "Whole wheat pita": 85.2,
+                "Liquid egg whites": 148,
+                "Whole wheat pita": 85.1,
                 "Spinach": 40,
-                "Feta": 22.8,
+                "Feta": 22.6,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-beef-skillet.html",
               "a": {
-                "93% lean ground beef": 177.9,
-                "Brown rice, dry": 86.4,
+                "93% lean ground beef": 174.8,
+                "Brown rice, dry": 84.3,
                 "Bell pepper": 150,
-                "Feta": 22.8,
-                "Extra virgin olive oil": 2.8,
+                "Feta": 22.6,
+                "Extra virgin olive oil": 2.1,
                 "Ground cumin": 1,
                 "Smoked paprika": 1,
                 "Garlic": 6,
@@ -3399,11 +3417,11 @@
             {
               "p": "recipe-moroccan.html",
               "a": {
-                "Chicken breast": 194.5,
-                "Chickpeas, drained": 199.2,
+                "Chicken breast": 188.5,
+                "Chickpeas, drained": 198.9,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 85.3,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 86.2,
+                "Extra virgin olive oil": 2.3,
                 "Ground cumin": 1,
                 "Ground cinnamon": 0.5,
                 "Smoked paprika": 1,
@@ -3414,9 +3432,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 203.4,
-                "Apple": 192.2,
-                "Smooth almond butter": 19.5
+                "Plain nonfat Greek yogurt": 204.3,
+                "Apple": 192.5,
+                "Smooth almond butter": 20.8
               }
             }
           ]
@@ -3443,23 +3461,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 149.7,
+                "Liquid egg whites": 146.1,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 22.3,
-                "Whole grain bread": 87.8,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 22.6,
+                "Whole grain bread": 88.4,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-moroccan.html",
               "a": {
-                "Chicken breast": 190.6,
-                "Chickpeas, drained": 208.1,
+                "Chicken breast": 185.3,
+                "Chickpeas, drained": 207.7,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 86.3,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 87.6,
+                "Extra virgin olive oil": 1.8,
                 "Ground cumin": 1,
                 "Ground cinnamon": 0.5,
                 "Smoked paprika": 1,
@@ -3470,11 +3488,11 @@
             {
               "p": "recipe-beef-skillet.html",
               "a": {
-                "93% lean ground beef": 170.3,
-                "Brown rice, dry": 96.7,
+                "93% lean ground beef": 170.5,
+                "Brown rice, dry": 94.1,
                 "Bell pepper": 150,
-                "Feta": 22.3,
-                "Extra virgin olive oil": 2.8,
+                "Feta": 22.5,
+                "Extra virgin olive oil": 1.8,
                 "Ground cumin": 1,
                 "Smoked paprika": 1,
                 "Garlic": 6,
@@ -3485,9 +3503,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 199.4,
-                "Apple": 191,
-                "Smooth almond butter": 17.8
+                "Plain nonfat Greek yogurt": 200.8,
+                "Apple": 190.8,
+                "Smooth almond butter": 20.2
               }
             }
           ]
@@ -3519,23 +3537,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 140.5,
+                "Liquid egg whites": 138.5,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 24.8,
-                "Whole grain bread": 88.2,
-                "Extra virgin olive oil": 4.5,
+                "Feta": 24.6,
+                "Whole grain bread": 87.2,
+                "Extra virgin olive oil": 4.9,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-kebab-wrap.html",
               "a": {
-                "Chicken breast": 170.9,
-                "Whole wheat pita": 114.6,
+                "Chicken breast": 170.8,
+                "Whole wheat pita": 112.4,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 75,
-                "Extra virgin olive oil": 7.5,
+                "Plain nonfat Greek yogurt": 76.3,
+                "Extra virgin olive oil": 7.9,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3545,11 +3563,11 @@
             {
               "p": "recipe-skewers.html",
               "a": {
-                "Chicken breast": 182.6,
-                "Baby potatoes": 302.9,
+                "Chicken breast": 183,
+                "Baby potatoes": 297.1,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 80.3,
-                "Extra virgin olive oil": 7.5,
+                "Plain nonfat Greek yogurt": 81.2,
+                "Extra virgin olive oil": 7.9,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3559,9 +3577,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 192.4,
-                "Apple": 190.3,
-                "Smooth almond butter": 24.4
+                "Plain nonfat Greek yogurt": 193.6,
+                "Apple": 188.9,
+                "Smooth almond butter": 24.8
               }
             }
           ]
@@ -3587,20 +3605,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 78.4,
-                "Plain nonfat Greek yogurt": 169.9,
-                "Smooth almond butter": 21.1,
+                "Rolled oats": 77.3,
+                "Plain nonfat Greek yogurt": 167.5,
+                "Smooth almond butter": 22,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-skewers.html",
               "a": {
-                "Chicken breast": 205.3,
-                "Baby potatoes": 236.1,
+                "Chicken breast": 206.2,
+                "Baby potatoes": 222.5,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 79.6,
-                "Extra virgin olive oil": 9.2,
+                "Plain nonfat Greek yogurt": 76.2,
+                "Extra virgin olive oil": 10.4,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3610,11 +3628,11 @@
             {
               "p": "recipe-kebab-wrap.html",
               "a": {
-                "Chicken breast": 208.2,
-                "Whole wheat pita": 83.7,
+                "Chicken breast": 207.3,
+                "Whole wheat pita": 77.5,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 81.4,
-                "Extra virgin olive oil": 9.2,
+                "Plain nonfat Greek yogurt": 78,
+                "Extra virgin olive oil": 10.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3624,9 +3642,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 201.5,
-                "Apple": 177.7,
-                "Smooth almond butter": 25.9
+                "Plain nonfat Greek yogurt": 201.6,
+                "Apple": 175.7,
+                "Smooth almond butter": 26.8
               }
             }
           ]
@@ -3653,23 +3671,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 142.8,
-                "Whole wheat pita": 84,
+                "Liquid egg whites": 141.7,
+                "Whole wheat pita": 83.3,
                 "Spinach": 40,
-                "Feta": 24.8,
+                "Feta": 24.7,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 4.8,
+                "Extra virgin olive oil": 5.2,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-kebab-wrap.html",
               "a": {
-                "Chicken breast": 178.2,
-                "Whole wheat pita": 105.1,
+                "Chicken breast": 175.6,
+                "Whole wheat pita": 102.9,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 74.7,
-                "Extra virgin olive oil": 7.8,
+                "Plain nonfat Greek yogurt": 74.1,
+                "Extra virgin olive oil": 8.1,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3679,11 +3697,11 @@
             {
               "p": "recipe-skewers.html",
               "a": {
-                "Chicken breast": 187.6,
-                "Baby potatoes": 283.6,
+                "Chicken breast": 186.5,
+                "Baby potatoes": 278.1,
                 "Bell pepper": 150,
                 "Plain nonfat Greek yogurt": 79.7,
-                "Extra virgin olive oil": 7.9,
+                "Extra virgin olive oil": 8.2,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3694,8 +3712,8 @@
               "p": "w1-snack.html",
               "a": {
                 "Plain nonfat Greek yogurt": 197.3,
-                "Apple": 190.9,
-                "Smooth almond butter": 25
+                "Apple": 189.1,
+                "Smooth almond butter": 25.3
               }
             }
           ]
@@ -3722,23 +3740,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 140.5,
+                "Liquid egg whites": 138.5,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 24.8,
-                "Whole grain bread": 88.2,
-                "Extra virgin olive oil": 4.5,
+                "Feta": 24.6,
+                "Whole grain bread": 87.2,
+                "Extra virgin olive oil": 4.9,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-skewers.html",
               "a": {
-                "Chicken breast": 182.6,
-                "Baby potatoes": 302.9,
+                "Chicken breast": 183,
+                "Baby potatoes": 297.1,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 80.3,
-                "Extra virgin olive oil": 7.5,
+                "Plain nonfat Greek yogurt": 81.2,
+                "Extra virgin olive oil": 7.9,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3748,11 +3766,11 @@
             {
               "p": "recipe-kebab-wrap.html",
               "a": {
-                "Chicken breast": 170.9,
-                "Whole wheat pita": 114.6,
+                "Chicken breast": 170.8,
+                "Whole wheat pita": 112.4,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 75,
-                "Extra virgin olive oil": 7.5,
+                "Plain nonfat Greek yogurt": 76.3,
+                "Extra virgin olive oil": 7.9,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3762,9 +3780,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 192.4,
-                "Apple": 190.3,
-                "Smooth almond butter": 24.4
+                "Plain nonfat Greek yogurt": 193.6,
+                "Apple": 188.9,
+                "Smooth almond butter": 24.8
               }
             }
           ]
@@ -3790,20 +3808,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 78.4,
-                "Plain nonfat Greek yogurt": 169.9,
-                "Smooth almond butter": 21.1,
+                "Rolled oats": 77.3,
+                "Plain nonfat Greek yogurt": 167.5,
+                "Smooth almond butter": 22,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-kebab-wrap.html",
               "a": {
-                "Chicken breast": 208.2,
-                "Whole wheat pita": 83.7,
+                "Chicken breast": 207.3,
+                "Whole wheat pita": 77.5,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 81.4,
-                "Extra virgin olive oil": 9.2,
+                "Plain nonfat Greek yogurt": 78,
+                "Extra virgin olive oil": 10.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3813,11 +3831,11 @@
             {
               "p": "recipe-skewers.html",
               "a": {
-                "Chicken breast": 205.3,
-                "Baby potatoes": 236.1,
+                "Chicken breast": 206.2,
+                "Baby potatoes": 222.5,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 79.6,
-                "Extra virgin olive oil": 9.2,
+                "Plain nonfat Greek yogurt": 76.2,
+                "Extra virgin olive oil": 10.4,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3827,9 +3845,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 201.5,
-                "Apple": 177.7,
-                "Smooth almond butter": 25.9
+                "Plain nonfat Greek yogurt": 201.6,
+                "Apple": 175.7,
+                "Smooth almond butter": 26.8
               }
             }
           ]
@@ -3856,23 +3874,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 142.8,
-                "Whole wheat pita": 84,
+                "Liquid egg whites": 141.7,
+                "Whole wheat pita": 83.3,
                 "Spinach": 40,
-                "Feta": 24.8,
+                "Feta": 24.7,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 4.8,
+                "Extra virgin olive oil": 5.2,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-skewers.html",
               "a": {
-                "Chicken breast": 187.6,
-                "Baby potatoes": 283.6,
+                "Chicken breast": 186.5,
+                "Baby potatoes": 278.1,
                 "Bell pepper": 150,
                 "Plain nonfat Greek yogurt": 79.7,
-                "Extra virgin olive oil": 7.9,
+                "Extra virgin olive oil": 8.2,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3882,11 +3900,11 @@
             {
               "p": "recipe-kebab-wrap.html",
               "a": {
-                "Chicken breast": 178.2,
-                "Whole wheat pita": 105.1,
+                "Chicken breast": 175.6,
+                "Whole wheat pita": 102.9,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 74.7,
-                "Extra virgin olive oil": 7.8,
+                "Plain nonfat Greek yogurt": 74.1,
+                "Extra virgin olive oil": 8.1,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3897,8 +3915,8 @@
               "p": "w1-snack.html",
               "a": {
                 "Plain nonfat Greek yogurt": 197.3,
-                "Apple": 190.9,
-                "Smooth almond butter": 25
+                "Apple": 189.1,
+                "Smooth almond butter": 25.3
               }
             }
           ]
@@ -3925,23 +3943,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 140.5,
+                "Liquid egg whites": 138.5,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 24.8,
-                "Whole grain bread": 88.2,
-                "Extra virgin olive oil": 4.5,
+                "Feta": 24.6,
+                "Whole grain bread": 87.2,
+                "Extra virgin olive oil": 4.9,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-kebab-wrap.html",
               "a": {
-                "Chicken breast": 170.9,
-                "Whole wheat pita": 114.6,
+                "Chicken breast": 170.8,
+                "Whole wheat pita": 112.4,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 75,
-                "Extra virgin olive oil": 7.5,
+                "Plain nonfat Greek yogurt": 76.3,
+                "Extra virgin olive oil": 7.9,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3951,11 +3969,11 @@
             {
               "p": "recipe-skewers.html",
               "a": {
-                "Chicken breast": 182.6,
-                "Baby potatoes": 302.9,
+                "Chicken breast": 183,
+                "Baby potatoes": 297.1,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 80.3,
-                "Extra virgin olive oil": 7.5,
+                "Plain nonfat Greek yogurt": 81.2,
+                "Extra virgin olive oil": 7.9,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -3965,9 +3983,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 192.4,
-                "Apple": 190.3,
-                "Smooth almond butter": 24.4
+                "Plain nonfat Greek yogurt": 193.6,
+                "Apple": 188.9,
+                "Smooth almond butter": 24.8
               }
             }
           ]
@@ -3999,24 +4017,24 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 128.3,
+                "Liquid egg whites": 129.8,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 22,
-                "Whole grain bread": 67.5,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 21.6,
+                "Whole grain bread": 66,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "w1-gyro.html",
               "a": {
-                "Chicken breast": 179.5,
-                "Whole wheat pita": 100.4,
-                "Plain nonfat Greek yogurt": 85.7,
+                "Chicken breast": 181.1,
+                "Whole wheat pita": 99.1,
+                "Plain nonfat Greek yogurt": 86.8,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
-                "Extra virgin olive oil": 3.6,
+                "Extra virgin olive oil": 3.9,
                 "Lemon juice": 15,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -4027,11 +4045,11 @@
             {
               "p": "w1-burger.html",
               "a": {
-                "93% lean ground turkey": 181,
-                "Baby potatoes": 270.7,
-                "Whole grain bread": 62.7,
-                "Feta": 22.2,
-                "Extra virgin olive oil": 3.5,
+                "93% lean ground turkey": 185.8,
+                "Baby potatoes": 268.1,
+                "Whole grain bread": 61.8,
+                "Feta": 21.9,
+                "Extra virgin olive oil": 3.9,
                 "Plain nonfat Greek yogurt": 45,
                 "Garlic": 6,
                 "Cherry tomatoes": 80,
@@ -4043,9 +4061,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 196.1,
-                "Apple": 183.9,
-                "Smooth almond butter": 19.7
+                "Plain nonfat Greek yogurt": 199.1,
+                "Apple": 182.2,
+                "Smooth almond butter": 20.3
               }
             }
           ]
@@ -4071,21 +4089,21 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 63.2,
-                "Plain nonfat Greek yogurt": 154.1,
-                "Smooth almond butter": 14.9,
+                "Rolled oats": 60.6,
+                "Plain nonfat Greek yogurt": 147.9,
+                "Smooth almond butter": 15.3,
                 "Strawberries": 150
               }
             },
             {
               "p": "w1-burger.html",
               "a": {
-                "93% lean ground turkey": 217,
-                "Baby potatoes": 252.8,
-                "Whole grain bread": 56,
-                "Feta": 23.2,
-                "Extra virgin olive oil": 4.9,
-                "Plain nonfat Greek yogurt": 50.7,
+                "93% lean ground turkey": 225.1,
+                "Baby potatoes": 249.6,
+                "Whole grain bread": 55.4,
+                "Feta": 23.3,
+                "Extra virgin olive oil": 5.3,
+                "Plain nonfat Greek yogurt": 50.5,
                 "Garlic": 6,
                 "Cherry tomatoes": 80,
                 "Dried oregano": 1,
@@ -4096,12 +4114,12 @@
             {
               "p": "w1-gyro.html",
               "a": {
-                "Chicken breast": 208.4,
-                "Whole wheat pita": 65,
-                "Plain nonfat Greek yogurt": 85.2,
+                "Chicken breast": 211.1,
+                "Whole wheat pita": 59.4,
+                "Plain nonfat Greek yogurt": 82.5,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
-                "Extra virgin olive oil": 4.1,
+                "Extra virgin olive oil": 4.4,
                 "Lemon juice": 15,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -4112,9 +4130,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 207.5,
-                "Apple": 168.1,
-                "Smooth almond butter": 21.8
+                "Plain nonfat Greek yogurt": 209.5,
+                "Apple": 165.9,
+                "Smooth almond butter": 22.6
               }
             }
           ]
@@ -4141,21 +4159,21 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 149.8,
-                "Whole wheat pita": 79.3,
+                "Liquid egg whites": 151.3,
+                "Whole wheat pita": 79,
                 "Spinach": 40,
-                "Feta": 22.9,
+                "Feta": 22.4,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "w1-gyro.html",
               "a": {
-                "Chicken breast": 177.1,
-                "Whole wheat pita": 85,
-                "Plain nonfat Greek yogurt": 75.1,
+                "Chicken breast": 176.9,
+                "Whole wheat pita": 82.9,
+                "Plain nonfat Greek yogurt": 75,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
                 "Extra virgin olive oil": 3.8,
@@ -4169,12 +4187,12 @@
             {
               "p": "w1-burger.html",
               "a": {
-                "93% lean ground turkey": 192,
-                "Baby potatoes": 261.8,
+                "93% lean ground turkey": 196.7,
+                "Baby potatoes": 260.5,
                 "Whole grain bread": 57.4,
-                "Feta": 22.5,
-                "Extra virgin olive oil": 4,
-                "Plain nonfat Greek yogurt": 45.2,
+                "Feta": 22.4,
+                "Extra virgin olive oil": 4.4,
+                "Plain nonfat Greek yogurt": 45.8,
                 "Garlic": 6,
                 "Cherry tomatoes": 80,
                 "Dried oregano": 1,
@@ -4185,9 +4203,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 189.9,
-                "Apple": 170.6,
-                "Smooth almond butter": 19.4
+                "Plain nonfat Greek yogurt": 188.4,
+                "Apple": 168.6,
+                "Smooth almond butter": 19.3
               }
             }
           ]
@@ -4214,23 +4232,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 128.3,
+                "Liquid egg whites": 129.8,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 22,
-                "Whole grain bread": 67.5,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 21.6,
+                "Whole grain bread": 66,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "w1-burger.html",
               "a": {
-                "93% lean ground turkey": 181,
-                "Baby potatoes": 270.7,
-                "Whole grain bread": 62.7,
-                "Feta": 22.2,
-                "Extra virgin olive oil": 3.5,
+                "93% lean ground turkey": 185.8,
+                "Baby potatoes": 268.1,
+                "Whole grain bread": 61.8,
+                "Feta": 21.9,
+                "Extra virgin olive oil": 3.9,
                 "Plain nonfat Greek yogurt": 45,
                 "Garlic": 6,
                 "Cherry tomatoes": 80,
@@ -4242,12 +4260,12 @@
             {
               "p": "w1-gyro.html",
               "a": {
-                "Chicken breast": 179.5,
-                "Whole wheat pita": 100.4,
-                "Plain nonfat Greek yogurt": 85.7,
+                "Chicken breast": 181.1,
+                "Whole wheat pita": 99.1,
+                "Plain nonfat Greek yogurt": 86.8,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
-                "Extra virgin olive oil": 3.6,
+                "Extra virgin olive oil": 3.9,
                 "Lemon juice": 15,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -4258,9 +4276,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 196.1,
-                "Apple": 183.9,
-                "Smooth almond butter": 19.7
+                "Plain nonfat Greek yogurt": 199.1,
+                "Apple": 182.2,
+                "Smooth almond butter": 20.3
               }
             }
           ]
@@ -4286,21 +4304,21 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 63.2,
-                "Plain nonfat Greek yogurt": 154.1,
-                "Smooth almond butter": 14.9,
+                "Rolled oats": 60.6,
+                "Plain nonfat Greek yogurt": 147.9,
+                "Smooth almond butter": 15.3,
                 "Strawberries": 150
               }
             },
             {
               "p": "w1-gyro.html",
               "a": {
-                "Chicken breast": 208.4,
-                "Whole wheat pita": 65,
-                "Plain nonfat Greek yogurt": 85.2,
+                "Chicken breast": 211.1,
+                "Whole wheat pita": 59.4,
+                "Plain nonfat Greek yogurt": 82.5,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
-                "Extra virgin olive oil": 4.1,
+                "Extra virgin olive oil": 4.4,
                 "Lemon juice": 15,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -4311,12 +4329,12 @@
             {
               "p": "w1-burger.html",
               "a": {
-                "93% lean ground turkey": 217,
-                "Baby potatoes": 252.8,
-                "Whole grain bread": 56,
-                "Feta": 23.2,
-                "Extra virgin olive oil": 4.9,
-                "Plain nonfat Greek yogurt": 50.7,
+                "93% lean ground turkey": 225.1,
+                "Baby potatoes": 249.6,
+                "Whole grain bread": 55.4,
+                "Feta": 23.3,
+                "Extra virgin olive oil": 5.3,
+                "Plain nonfat Greek yogurt": 50.5,
                 "Garlic": 6,
                 "Cherry tomatoes": 80,
                 "Dried oregano": 1,
@@ -4327,9 +4345,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 207.5,
-                "Apple": 168.1,
-                "Smooth almond butter": 21.8
+                "Plain nonfat Greek yogurt": 209.5,
+                "Apple": 165.9,
+                "Smooth almond butter": 22.6
               }
             }
           ]
@@ -4356,24 +4374,24 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 149.8,
-                "Whole wheat pita": 79.3,
+                "Liquid egg whites": 151.3,
+                "Whole wheat pita": 79,
                 "Spinach": 40,
-                "Feta": 22.9,
+                "Feta": 22.4,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "w1-burger.html",
               "a": {
-                "93% lean ground turkey": 192,
-                "Baby potatoes": 261.8,
+                "93% lean ground turkey": 196.7,
+                "Baby potatoes": 260.5,
                 "Whole grain bread": 57.4,
-                "Feta": 22.5,
-                "Extra virgin olive oil": 4,
-                "Plain nonfat Greek yogurt": 45.2,
+                "Feta": 22.4,
+                "Extra virgin olive oil": 4.4,
+                "Plain nonfat Greek yogurt": 45.8,
                 "Garlic": 6,
                 "Cherry tomatoes": 80,
                 "Dried oregano": 1,
@@ -4384,9 +4402,9 @@
             {
               "p": "w1-gyro.html",
               "a": {
-                "Chicken breast": 177.1,
-                "Whole wheat pita": 85,
-                "Plain nonfat Greek yogurt": 75.1,
+                "Chicken breast": 176.9,
+                "Whole wheat pita": 82.9,
+                "Plain nonfat Greek yogurt": 75,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
                 "Extra virgin olive oil": 3.8,
@@ -4400,9 +4418,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 189.9,
-                "Apple": 170.6,
-                "Smooth almond butter": 19.4
+                "Plain nonfat Greek yogurt": 188.4,
+                "Apple": 168.6,
+                "Smooth almond butter": 19.3
               }
             }
           ]
@@ -4429,24 +4447,24 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 128.3,
+                "Liquid egg whites": 129.8,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 22,
-                "Whole grain bread": 67.5,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 21.6,
+                "Whole grain bread": 66,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "w1-gyro.html",
               "a": {
-                "Chicken breast": 179.5,
-                "Whole wheat pita": 100.4,
-                "Plain nonfat Greek yogurt": 85.7,
+                "Chicken breast": 181.1,
+                "Whole wheat pita": 99.1,
+                "Plain nonfat Greek yogurt": 86.8,
                 "Cucumber": 100,
                 "Cherry tomatoes": 100,
-                "Extra virgin olive oil": 3.6,
+                "Extra virgin olive oil": 3.9,
                 "Lemon juice": 15,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -4457,11 +4475,11 @@
             {
               "p": "w1-burger.html",
               "a": {
-                "93% lean ground turkey": 181,
-                "Baby potatoes": 270.7,
-                "Whole grain bread": 62.7,
-                "Feta": 22.2,
-                "Extra virgin olive oil": 3.5,
+                "93% lean ground turkey": 185.8,
+                "Baby potatoes": 268.1,
+                "Whole grain bread": 61.8,
+                "Feta": 21.9,
+                "Extra virgin olive oil": 3.9,
                 "Plain nonfat Greek yogurt": 45,
                 "Garlic": 6,
                 "Cherry tomatoes": 80,
@@ -4473,9 +4491,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 196.1,
-                "Apple": 183.9,
-                "Smooth almond butter": 19.7
+                "Plain nonfat Greek yogurt": 199.1,
+                "Apple": 182.2,
+                "Smooth almond butter": 20.3
               }
             }
           ]
@@ -4507,23 +4525,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 148.3,
+                "Liquid egg whites": 144.4,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 21.7,
-                "Whole grain bread": 86.7,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 22.9,
+                "Whole grain bread": 86.2,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-pesto.html",
               "a": {
-                "Chicken breast": 178.2,
-                "Whole grain bread": 110.5,
+                "Chicken breast": 179,
+                "Whole grain bread": 109.2,
                 "Tomato": 100,
-                "Basil pesto": 20.4,
-                "Extra virgin olive oil": 2.8,
+                "Basil pesto": 23.9,
+                "Extra virgin olive oil": 3.2,
                 "Garlic": 6,
                 "Black pepper": 0.3,
                 "Fine salt": 0.6
@@ -4532,11 +4550,11 @@
             {
               "p": "recipe-pasta.html",
               "a": {
-                "Chicken breast": 164.4,
-                "Whole wheat pasta, dry": 103.2,
+                "Chicken breast": 168.1,
+                "Whole wheat pasta, dry": 99.7,
                 "Tomato sauce": 150,
-                "Parmesan": 20.1,
-                "Extra virgin olive oil": 2.8,
+                "Parmesan": 21.7,
+                "Extra virgin olive oil": 3.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -4546,9 +4564,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 199.2,
-                "Apple": 190.7,
-                "Smooth almond butter": 16.4
+                "Plain nonfat Greek yogurt": 199.6,
+                "Apple": 188.3,
+                "Smooth almond butter": 21.2
               }
             }
           ]
@@ -4574,20 +4592,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 77.7,
-                "Plain nonfat Greek yogurt": 173.7,
-                "Smooth almond butter": 15.5,
+                "Rolled oats": 76.7,
+                "Plain nonfat Greek yogurt": 171.6,
+                "Smooth almond butter": 17.5,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-pasta.html",
               "a": {
-                "Chicken breast": 205.3,
-                "Whole wheat pasta, dry": 73,
+                "Chicken breast": 205.5,
+                "Whole wheat pasta, dry": 66.3,
                 "Tomato sauce": 150,
-                "Parmesan": 23.3,
-                "Extra virgin olive oil": 2.8,
+                "Parmesan": 23.8,
+                "Extra virgin olive oil": 4.8,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -4597,11 +4615,11 @@
             {
               "p": "recipe-pesto.html",
               "a": {
-                "Chicken breast": 203.7,
-                "Whole grain bread": 95.9,
+                "Chicken breast": 203.8,
+                "Whole grain bread": 93,
                 "Tomato": 100,
-                "Basil pesto": 22.4,
-                "Extra virgin olive oil": 2.8,
+                "Basil pesto": 23.8,
+                "Extra virgin olive oil": 4.4,
                 "Garlic": 6,
                 "Black pepper": 0.3,
                 "Fine salt": 0.6
@@ -4610,9 +4628,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 207.6,
-                "Apple": 179.2,
-                "Smooth almond butter": 20.8
+                "Plain nonfat Greek yogurt": 208.7,
+                "Apple": 178,
+                "Smooth almond butter": 23
               }
             }
           ]
@@ -4639,23 +4657,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 151.2,
-                "Whole wheat pita": 85,
+                "Liquid egg whites": 148.4,
+                "Whole wheat pita": 83.7,
                 "Spinach": 40,
-                "Feta": 22.2,
+                "Feta": 23,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-pesto.html",
               "a": {
-                "Chicken breast": 183.2,
-                "Whole grain bread": 105.8,
+                "Chicken breast": 182.3,
+                "Whole grain bread": 104.8,
                 "Tomato": 100,
-                "Basil pesto": 21,
-                "Extra virgin olive oil": 2.8,
+                "Basil pesto": 23.9,
+                "Extra virgin olive oil": 3.6,
                 "Garlic": 6,
                 "Black pepper": 0.3,
                 "Fine salt": 0.6
@@ -4664,11 +4682,11 @@
             {
               "p": "recipe-pasta.html",
               "a": {
-                "Chicken breast": 171.4,
-                "Whole wheat pasta, dry": 92.7,
+                "Chicken breast": 172.7,
+                "Whole wheat pasta, dry": 90.1,
                 "Tomato sauce": 150,
-                "Parmesan": 20.8,
-                "Extra virgin olive oil": 2.8,
+                "Parmesan": 22.1,
+                "Extra virgin olive oil": 3.8,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -4678,9 +4696,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 201.5,
-                "Apple": 189.9,
-                "Smooth almond butter": 17.9
+                "Plain nonfat Greek yogurt": 200.4,
+                "Apple": 187.8,
+                "Smooth almond butter": 21.4
               }
             }
           ]
@@ -4707,23 +4725,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 148.3,
+                "Liquid egg whites": 144.4,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 21.7,
-                "Whole grain bread": 86.7,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 22.9,
+                "Whole grain bread": 86.2,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-pasta.html",
               "a": {
-                "Chicken breast": 164.4,
-                "Whole wheat pasta, dry": 103.2,
+                "Chicken breast": 168.1,
+                "Whole wheat pasta, dry": 99.7,
                 "Tomato sauce": 150,
-                "Parmesan": 20.1,
-                "Extra virgin olive oil": 2.8,
+                "Parmesan": 21.7,
+                "Extra virgin olive oil": 3.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -4733,11 +4751,11 @@
             {
               "p": "recipe-pesto.html",
               "a": {
-                "Chicken breast": 178.2,
-                "Whole grain bread": 110.5,
+                "Chicken breast": 179,
+                "Whole grain bread": 109.2,
                 "Tomato": 100,
-                "Basil pesto": 20.4,
-                "Extra virgin olive oil": 2.8,
+                "Basil pesto": 23.9,
+                "Extra virgin olive oil": 3.2,
                 "Garlic": 6,
                 "Black pepper": 0.3,
                 "Fine salt": 0.6
@@ -4746,9 +4764,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 199.2,
-                "Apple": 190.7,
-                "Smooth almond butter": 16.4
+                "Plain nonfat Greek yogurt": 199.6,
+                "Apple": 188.3,
+                "Smooth almond butter": 21.2
               }
             }
           ]
@@ -4774,20 +4792,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 77.7,
-                "Plain nonfat Greek yogurt": 173.7,
-                "Smooth almond butter": 15.5,
+                "Rolled oats": 76.7,
+                "Plain nonfat Greek yogurt": 171.6,
+                "Smooth almond butter": 17.5,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-pesto.html",
               "a": {
-                "Chicken breast": 203.7,
-                "Whole grain bread": 95.9,
+                "Chicken breast": 203.8,
+                "Whole grain bread": 93,
                 "Tomato": 100,
-                "Basil pesto": 22.4,
-                "Extra virgin olive oil": 2.8,
+                "Basil pesto": 23.8,
+                "Extra virgin olive oil": 4.4,
                 "Garlic": 6,
                 "Black pepper": 0.3,
                 "Fine salt": 0.6
@@ -4796,11 +4814,11 @@
             {
               "p": "recipe-pasta.html",
               "a": {
-                "Chicken breast": 205.3,
-                "Whole wheat pasta, dry": 73,
+                "Chicken breast": 205.5,
+                "Whole wheat pasta, dry": 66.3,
                 "Tomato sauce": 150,
-                "Parmesan": 23.3,
-                "Extra virgin olive oil": 2.8,
+                "Parmesan": 23.8,
+                "Extra virgin olive oil": 4.8,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -4810,9 +4828,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 207.6,
-                "Apple": 179.2,
-                "Smooth almond butter": 20.8
+                "Plain nonfat Greek yogurt": 208.7,
+                "Apple": 178,
+                "Smooth almond butter": 23
               }
             }
           ]
@@ -4839,23 +4857,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 151.2,
-                "Whole wheat pita": 85,
+                "Liquid egg whites": 148.4,
+                "Whole wheat pita": 83.7,
                 "Spinach": 40,
-                "Feta": 22.2,
+                "Feta": 23,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-pasta.html",
               "a": {
-                "Chicken breast": 171.4,
-                "Whole wheat pasta, dry": 92.7,
+                "Chicken breast": 172.7,
+                "Whole wheat pasta, dry": 90.1,
                 "Tomato sauce": 150,
-                "Parmesan": 20.8,
-                "Extra virgin olive oil": 2.8,
+                "Parmesan": 22.1,
+                "Extra virgin olive oil": 3.8,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -4865,11 +4883,11 @@
             {
               "p": "recipe-pesto.html",
               "a": {
-                "Chicken breast": 183.2,
-                "Whole grain bread": 105.8,
+                "Chicken breast": 182.3,
+                "Whole grain bread": 104.8,
                 "Tomato": 100,
-                "Basil pesto": 21,
-                "Extra virgin olive oil": 2.8,
+                "Basil pesto": 23.9,
+                "Extra virgin olive oil": 3.6,
                 "Garlic": 6,
                 "Black pepper": 0.3,
                 "Fine salt": 0.6
@@ -4878,9 +4896,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 201.5,
-                "Apple": 189.9,
-                "Smooth almond butter": 17.9
+                "Plain nonfat Greek yogurt": 200.4,
+                "Apple": 187.8,
+                "Smooth almond butter": 21.4
               }
             }
           ]
@@ -4907,23 +4925,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 148.3,
+                "Liquid egg whites": 144.4,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 21.7,
-                "Whole grain bread": 86.7,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 22.9,
+                "Whole grain bread": 86.2,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-pesto.html",
               "a": {
-                "Chicken breast": 178.2,
-                "Whole grain bread": 110.5,
+                "Chicken breast": 179,
+                "Whole grain bread": 109.2,
                 "Tomato": 100,
-                "Basil pesto": 20.4,
-                "Extra virgin olive oil": 2.8,
+                "Basil pesto": 23.9,
+                "Extra virgin olive oil": 3.2,
                 "Garlic": 6,
                 "Black pepper": 0.3,
                 "Fine salt": 0.6
@@ -4932,11 +4950,11 @@
             {
               "p": "recipe-pasta.html",
               "a": {
-                "Chicken breast": 164.4,
-                "Whole wheat pasta, dry": 103.2,
+                "Chicken breast": 168.1,
+                "Whole wheat pasta, dry": 99.7,
                 "Tomato sauce": 150,
-                "Parmesan": 20.1,
-                "Extra virgin olive oil": 2.8,
+                "Parmesan": 21.7,
+                "Extra virgin olive oil": 3.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -4946,9 +4964,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 199.2,
-                "Apple": 190.7,
-                "Smooth almond butter": 16.4
+                "Plain nonfat Greek yogurt": 199.6,
+                "Apple": 188.3,
+                "Smooth almond butter": 21.2
               }
             }
           ]
@@ -4980,23 +4998,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 144.4,
+                "Liquid egg whites": 140.4,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 24.4,
-                "Whole grain bread": 100.4,
-                "Extra virgin olive oil": 2.2,
+                "Feta": 24.1,
+                "Whole grain bread": 99.7,
+                "Extra virgin olive oil": 2.4,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-dijon.html",
               "a": {
-                "Chicken breast": 153.9,
-                "Whole grain bread": 127.4,
+                "Chicken breast": 155.9,
+                "Whole grain bread": 126.7,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 75.7,
-                "Extra virgin olive oil": 5.3,
+                "Plain nonfat Greek yogurt": 78.8,
+                "Extra virgin olive oil": 5.5,
                 "Dijon mustard": 10,
                 "Lemon juice": 15,
                 "Fine salt": 0.6,
@@ -5006,10 +5024,10 @@
             {
               "p": "recipe-provencal.html",
               "a": {
-                "Chicken breast": 183.8,
-                "Baby potatoes": 355.2,
+                "Chicken breast": 181.3,
+                "Baby potatoes": 350.1,
                 "Tomato": 150,
-                "Feta": 24.5,
+                "Feta": 24.1,
                 "Extra virgin olive oil": 5.5,
                 "Herbes de Provence": 1,
                 "Garlic": 6,
@@ -5020,9 +5038,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 192.7,
-                "Apple": 204.9,
-                "Smooth almond butter": 22.5
+                "Plain nonfat Greek yogurt": 196.1,
+                "Apple": 203.2,
+                "Smooth almond butter": 23.1
               }
             }
           ]
@@ -5048,20 +5066,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 82.2,
-                "Plain nonfat Greek yogurt": 172.6,
-                "Smooth almond butter": 18.8,
+                "Rolled oats": 80.5,
+                "Plain nonfat Greek yogurt": 171,
+                "Smooth almond butter": 19.6,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-provencal.html",
               "a": {
-                "Chicken breast": 201,
-                "Baby potatoes": 268.9,
+                "Chicken breast": 199.7,
+                "Baby potatoes": 255.1,
                 "Tomato": 150,
-                "Feta": 24.7,
-                "Extra virgin olive oil": 6.6,
+                "Feta": 24.8,
+                "Extra virgin olive oil": 7.4,
                 "Herbes de Provence": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -5071,11 +5089,11 @@
             {
               "p": "recipe-dijon.html",
               "a": {
-                "Chicken breast": 202.8,
-                "Whole grain bread": 106.2,
+                "Chicken breast": 199.8,
+                "Whole grain bread": 101.7,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 84.1,
-                "Extra virgin olive oil": 6.7,
+                "Plain nonfat Greek yogurt": 81.2,
+                "Extra virgin olive oil": 7.5,
                 "Dijon mustard": 10,
                 "Lemon juice": 15,
                 "Fine salt": 0.6,
@@ -5085,9 +5103,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 199.6,
-                "Apple": 182.7,
-                "Smooth almond butter": 23.9
+                "Plain nonfat Greek yogurt": 200.2,
+                "Apple": 180.8,
+                "Smooth almond butter": 24.6
               }
             }
           ]
@@ -5114,23 +5132,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 138.9,
-                "Whole wheat pita": 89.9,
+                "Liquid egg whites": 137.2,
+                "Whole wheat pita": 88.7,
                 "Spinach": 40,
-                "Feta": 24.1,
+                "Feta": 23.8,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 2.4,
+                "Extra virgin olive oil": 2.7,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-dijon.html",
               "a": {
-                "Chicken breast": 166.1,
-                "Whole grain bread": 122.3,
+                "Chicken breast": 164.1,
+                "Whole grain bread": 122,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 75.5,
-                "Extra virgin olive oil": 5.7,
+                "Plain nonfat Greek yogurt": 76.4,
+                "Extra virgin olive oil": 5.9,
                 "Dijon mustard": 10,
                 "Lemon juice": 15,
                 "Fine salt": 0.6,
@@ -5140,10 +5158,10 @@
             {
               "p": "recipe-provencal.html",
               "a": {
-                "Chicken breast": 187.6,
-                "Baby potatoes": 327.8,
+                "Chicken breast": 184.6,
+                "Baby potatoes": 323.8,
                 "Tomato": 150,
-                "Feta": 24.5,
+                "Feta": 24.2,
                 "Extra virgin olive oil": 5.8,
                 "Herbes de Provence": 1,
                 "Garlic": 6,
@@ -5154,9 +5172,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 203.1,
-                "Apple": 206.9,
-                "Smooth almond butter": 23.5
+                "Plain nonfat Greek yogurt": 204.1,
+                "Apple": 205,
+                "Smooth almond butter": 23.7
               }
             }
           ]
@@ -5183,22 +5201,22 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 144.4,
+                "Liquid egg whites": 140.4,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 24.4,
-                "Whole grain bread": 100.4,
-                "Extra virgin olive oil": 2.2,
+                "Feta": 24.1,
+                "Whole grain bread": 99.7,
+                "Extra virgin olive oil": 2.4,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-provencal.html",
               "a": {
-                "Chicken breast": 183.8,
-                "Baby potatoes": 355.2,
+                "Chicken breast": 181.3,
+                "Baby potatoes": 350.1,
                 "Tomato": 150,
-                "Feta": 24.5,
+                "Feta": 24.1,
                 "Extra virgin olive oil": 5.5,
                 "Herbes de Provence": 1,
                 "Garlic": 6,
@@ -5209,11 +5227,11 @@
             {
               "p": "recipe-dijon.html",
               "a": {
-                "Chicken breast": 153.9,
-                "Whole grain bread": 127.4,
+                "Chicken breast": 155.9,
+                "Whole grain bread": 126.7,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 75.7,
-                "Extra virgin olive oil": 5.3,
+                "Plain nonfat Greek yogurt": 78.8,
+                "Extra virgin olive oil": 5.5,
                 "Dijon mustard": 10,
                 "Lemon juice": 15,
                 "Fine salt": 0.6,
@@ -5223,9 +5241,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 192.7,
-                "Apple": 204.9,
-                "Smooth almond butter": 22.5
+                "Plain nonfat Greek yogurt": 196.1,
+                "Apple": 203.2,
+                "Smooth almond butter": 23.1
               }
             }
           ]
@@ -5251,20 +5269,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 82.2,
-                "Plain nonfat Greek yogurt": 172.6,
-                "Smooth almond butter": 18.8,
+                "Rolled oats": 80.5,
+                "Plain nonfat Greek yogurt": 171,
+                "Smooth almond butter": 19.6,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-dijon.html",
               "a": {
-                "Chicken breast": 202.8,
-                "Whole grain bread": 106.2,
+                "Chicken breast": 199.8,
+                "Whole grain bread": 101.7,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 84.1,
-                "Extra virgin olive oil": 6.7,
+                "Plain nonfat Greek yogurt": 81.2,
+                "Extra virgin olive oil": 7.5,
                 "Dijon mustard": 10,
                 "Lemon juice": 15,
                 "Fine salt": 0.6,
@@ -5274,11 +5292,11 @@
             {
               "p": "recipe-provencal.html",
               "a": {
-                "Chicken breast": 201,
-                "Baby potatoes": 268.9,
+                "Chicken breast": 199.7,
+                "Baby potatoes": 255.1,
                 "Tomato": 150,
-                "Feta": 24.7,
-                "Extra virgin olive oil": 6.6,
+                "Feta": 24.8,
+                "Extra virgin olive oil": 7.4,
                 "Herbes de Provence": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -5288,9 +5306,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 199.6,
-                "Apple": 182.7,
-                "Smooth almond butter": 23.9
+                "Plain nonfat Greek yogurt": 200.2,
+                "Apple": 180.8,
+                "Smooth almond butter": 24.6
               }
             }
           ]
@@ -5317,22 +5335,22 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 138.9,
-                "Whole wheat pita": 89.9,
+                "Liquid egg whites": 137.2,
+                "Whole wheat pita": 88.7,
                 "Spinach": 40,
-                "Feta": 24.1,
+                "Feta": 23.8,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 2.4,
+                "Extra virgin olive oil": 2.7,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-provencal.html",
               "a": {
-                "Chicken breast": 187.6,
-                "Baby potatoes": 327.8,
+                "Chicken breast": 184.6,
+                "Baby potatoes": 323.8,
                 "Tomato": 150,
-                "Feta": 24.5,
+                "Feta": 24.2,
                 "Extra virgin olive oil": 5.8,
                 "Herbes de Provence": 1,
                 "Garlic": 6,
@@ -5343,11 +5361,11 @@
             {
               "p": "recipe-dijon.html",
               "a": {
-                "Chicken breast": 166.1,
-                "Whole grain bread": 122.3,
+                "Chicken breast": 164.1,
+                "Whole grain bread": 122,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 75.5,
-                "Extra virgin olive oil": 5.7,
+                "Plain nonfat Greek yogurt": 76.4,
+                "Extra virgin olive oil": 5.9,
                 "Dijon mustard": 10,
                 "Lemon juice": 15,
                 "Fine salt": 0.6,
@@ -5357,9 +5375,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 203.1,
-                "Apple": 206.9,
-                "Smooth almond butter": 23.5
+                "Plain nonfat Greek yogurt": 204.1,
+                "Apple": 205,
+                "Smooth almond butter": 23.7
               }
             }
           ]
@@ -5386,23 +5404,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 144.4,
+                "Liquid egg whites": 140.4,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 24.4,
-                "Whole grain bread": 100.4,
-                "Extra virgin olive oil": 2.2,
+                "Feta": 24.1,
+                "Whole grain bread": 99.7,
+                "Extra virgin olive oil": 2.4,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-dijon.html",
               "a": {
-                "Chicken breast": 153.9,
-                "Whole grain bread": 127.4,
+                "Chicken breast": 155.9,
+                "Whole grain bread": 126.7,
                 "Spinach": 100,
-                "Plain nonfat Greek yogurt": 75.7,
-                "Extra virgin olive oil": 5.3,
+                "Plain nonfat Greek yogurt": 78.8,
+                "Extra virgin olive oil": 5.5,
                 "Dijon mustard": 10,
                 "Lemon juice": 15,
                 "Fine salt": 0.6,
@@ -5412,10 +5430,10 @@
             {
               "p": "recipe-provencal.html",
               "a": {
-                "Chicken breast": 183.8,
-                "Baby potatoes": 355.2,
+                "Chicken breast": 181.3,
+                "Baby potatoes": 350.1,
                 "Tomato": 150,
-                "Feta": 24.5,
+                "Feta": 24.1,
                 "Extra virgin olive oil": 5.5,
                 "Herbes de Provence": 1,
                 "Garlic": 6,
@@ -5426,9 +5444,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 192.7,
-                "Apple": 204.9,
-                "Smooth almond butter": 22.5
+                "Plain nonfat Greek yogurt": 196.1,
+                "Apple": 203.2,
+                "Smooth almond butter": 23.1
               }
             }
           ]
@@ -5460,23 +5478,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 161.7,
+                "Liquid egg whites": 172,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 22.2,
-                "Whole grain bread": 84.1,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 19.8,
+                "Whole grain bread": 86,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-hummus-bowl.html",
               "a": {
-                "Chicken breast": 202.9,
-                "Brown rice, dry": 83.7,
+                "Chicken breast": 204.7,
+                "Brown rice, dry": 83.3,
                 "Cucumber": 150,
-                "Hummus": 66.7,
-                "Extra virgin olive oil": 2.8,
+                "Hummus": 52.3,
+                "Extra virgin olive oil": 1.6,
                 "Ground cumin": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -5486,11 +5504,11 @@
             {
               "p": "recipe-steak-kebab.html",
               "a": {
-                "Sirloin steak": 183.8,
-                "Baby potatoes": 280,
+                "Sirloin steak": 176,
+                "Baby potatoes": 289.2,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 88.2,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 98.4,
+                "Extra virgin olive oil": 1.6,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -5500,9 +5518,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 209.6,
-                "Apple": 185,
-                "Smooth almond butter": 17.3
+                "Plain nonfat Greek yogurt": 221.9,
+                "Apple": 187.2,
+                "Smooth almond butter": 13.1
               }
             }
           ]
@@ -5528,20 +5546,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 76.2,
-                "Plain nonfat Greek yogurt": 180.6,
-                "Smooth almond butter": 16,
+                "Rolled oats": 75.9,
+                "Plain nonfat Greek yogurt": 186.5,
+                "Smooth almond butter": 13.1,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-steak-kebab.html",
               "a": {
-                "Sirloin steak": 211,
-                "Baby potatoes": 237.1,
+                "Sirloin steak": 205.4,
+                "Baby potatoes": 237.6,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 95.8,
-                "Extra virgin olive oil": 3,
+                "Plain nonfat Greek yogurt": 98.4,
+                "Extra virgin olive oil": 1.6,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -5551,11 +5569,11 @@
             {
               "p": "recipe-hummus-bowl.html",
               "a": {
-                "Chicken breast": 237.8,
-                "Brown rice, dry": 55.1,
+                "Chicken breast": 237.3,
+                "Brown rice, dry": 52.1,
                 "Cucumber": 150,
-                "Hummus": 67,
-                "Extra virgin olive oil": 2.9,
+                "Hummus": 58.8,
+                "Extra virgin olive oil": 1.6,
                 "Ground cumin": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -5565,9 +5583,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 212,
-                "Apple": 176.7,
-                "Smooth almond butter": 21
+                "Plain nonfat Greek yogurt": 219.9,
+                "Apple": 177.6,
+                "Smooth almond butter": 18.4
               }
             }
           ]
@@ -5594,23 +5612,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 161.6,
-                "Whole wheat pita": 82.5,
+                "Liquid egg whites": 172.1,
+                "Whole wheat pita": 84.5,
                 "Spinach": 40,
-                "Feta": 22.7,
+                "Feta": 20.3,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-hummus-bowl.html",
               "a": {
-                "Chicken breast": 207.6,
-                "Brown rice, dry": 74.4,
+                "Chicken breast": 207.2,
+                "Brown rice, dry": 73.6,
                 "Cucumber": 150,
-                "Hummus": 66.8,
-                "Extra virgin olive oil": 2.8,
+                "Hummus": 53.1,
+                "Extra virgin olive oil": 1.6,
                 "Ground cumin": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -5620,11 +5638,11 @@
             {
               "p": "recipe-steak-kebab.html",
               "a": {
-                "Sirloin steak": 190.3,
-                "Baby potatoes": 266.3,
+                "Sirloin steak": 180.6,
+                "Baby potatoes": 274.4,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 87.9,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 96.2,
+                "Extra virgin olive oil": 1.6,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -5634,9 +5652,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 209.3,
-                "Apple": 184.4,
-                "Smooth almond butter": 18.8
+                "Plain nonfat Greek yogurt": 221,
+                "Apple": 187.4,
+                "Smooth almond butter": 14.3
               }
             }
           ]
@@ -5663,23 +5681,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 161.7,
+                "Liquid egg whites": 172,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 22.2,
-                "Whole grain bread": 84.1,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 19.8,
+                "Whole grain bread": 86,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-steak-kebab.html",
               "a": {
-                "Sirloin steak": 183.8,
-                "Baby potatoes": 280,
+                "Sirloin steak": 176,
+                "Baby potatoes": 289.2,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 88.2,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 98.4,
+                "Extra virgin olive oil": 1.6,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -5689,11 +5707,11 @@
             {
               "p": "recipe-hummus-bowl.html",
               "a": {
-                "Chicken breast": 202.9,
-                "Brown rice, dry": 83.7,
+                "Chicken breast": 204.7,
+                "Brown rice, dry": 83.3,
                 "Cucumber": 150,
-                "Hummus": 66.7,
-                "Extra virgin olive oil": 2.8,
+                "Hummus": 52.3,
+                "Extra virgin olive oil": 1.6,
                 "Ground cumin": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -5703,9 +5721,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 209.6,
-                "Apple": 185,
-                "Smooth almond butter": 17.3
+                "Plain nonfat Greek yogurt": 221.9,
+                "Apple": 187.2,
+                "Smooth almond butter": 13.1
               }
             }
           ]
@@ -5731,20 +5749,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 76.2,
-                "Plain nonfat Greek yogurt": 180.6,
-                "Smooth almond butter": 16,
+                "Rolled oats": 75.9,
+                "Plain nonfat Greek yogurt": 186.5,
+                "Smooth almond butter": 13.1,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-hummus-bowl.html",
               "a": {
-                "Chicken breast": 237.8,
-                "Brown rice, dry": 55.1,
+                "Chicken breast": 237.3,
+                "Brown rice, dry": 52.1,
                 "Cucumber": 150,
-                "Hummus": 67,
-                "Extra virgin olive oil": 2.9,
+                "Hummus": 58.8,
+                "Extra virgin olive oil": 1.6,
                 "Ground cumin": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -5754,11 +5772,11 @@
             {
               "p": "recipe-steak-kebab.html",
               "a": {
-                "Sirloin steak": 211,
-                "Baby potatoes": 237.1,
+                "Sirloin steak": 205.4,
+                "Baby potatoes": 237.6,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 95.8,
-                "Extra virgin olive oil": 3,
+                "Plain nonfat Greek yogurt": 98.4,
+                "Extra virgin olive oil": 1.6,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -5768,9 +5786,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 212,
-                "Apple": 176.7,
-                "Smooth almond butter": 21
+                "Plain nonfat Greek yogurt": 219.9,
+                "Apple": 177.6,
+                "Smooth almond butter": 18.4
               }
             }
           ]
@@ -5797,23 +5815,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 161.6,
-                "Whole wheat pita": 82.5,
+                "Liquid egg whites": 172.1,
+                "Whole wheat pita": 84.5,
                 "Spinach": 40,
-                "Feta": 22.7,
+                "Feta": 20.3,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-steak-kebab.html",
               "a": {
-                "Sirloin steak": 190.3,
-                "Baby potatoes": 266.3,
+                "Sirloin steak": 180.6,
+                "Baby potatoes": 274.4,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 87.9,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 96.2,
+                "Extra virgin olive oil": 1.6,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -5823,11 +5841,11 @@
             {
               "p": "recipe-hummus-bowl.html",
               "a": {
-                "Chicken breast": 207.6,
-                "Brown rice, dry": 74.4,
+                "Chicken breast": 207.2,
+                "Brown rice, dry": 73.6,
                 "Cucumber": 150,
-                "Hummus": 66.8,
-                "Extra virgin olive oil": 2.8,
+                "Hummus": 53.1,
+                "Extra virgin olive oil": 1.6,
                 "Ground cumin": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -5837,9 +5855,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 209.3,
-                "Apple": 184.4,
-                "Smooth almond butter": 18.8
+                "Plain nonfat Greek yogurt": 221,
+                "Apple": 187.4,
+                "Smooth almond butter": 14.3
               }
             }
           ]
@@ -5866,23 +5884,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 161.7,
+                "Liquid egg whites": 172,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 22.2,
-                "Whole grain bread": 84.1,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 19.8,
+                "Whole grain bread": 86,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-hummus-bowl.html",
               "a": {
-                "Chicken breast": 202.9,
-                "Brown rice, dry": 83.7,
+                "Chicken breast": 204.7,
+                "Brown rice, dry": 83.3,
                 "Cucumber": 150,
-                "Hummus": 66.7,
-                "Extra virgin olive oil": 2.8,
+                "Hummus": 52.3,
+                "Extra virgin olive oil": 1.6,
                 "Ground cumin": 1,
                 "Garlic": 6,
                 "Fine salt": 0.6,
@@ -5892,11 +5910,11 @@
             {
               "p": "recipe-steak-kebab.html",
               "a": {
-                "Sirloin steak": 183.8,
-                "Baby potatoes": 280,
+                "Sirloin steak": 176,
+                "Baby potatoes": 289.2,
                 "Bell pepper": 150,
-                "Plain nonfat Greek yogurt": 88.2,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 98.4,
+                "Extra virgin olive oil": 1.6,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -5906,9 +5924,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 209.6,
-                "Apple": 185,
-                "Smooth almond butter": 17.3
+                "Plain nonfat Greek yogurt": 221.9,
+                "Apple": 187.2,
+                "Smooth almond butter": 13.1
               }
             }
           ]
@@ -5940,23 +5958,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 144.4,
+                "Liquid egg whites": 145.5,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 23.2,
-                "Whole grain bread": 82.9,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 22.8,
+                "Whole grain bread": 82.4,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-lemon-wrap.html",
               "a": {
-                "Chicken breast": 169.7,
-                "Whole wheat pita": 102.2,
+                "Chicken breast": 175.5,
+                "Whole wheat pita": 100.2,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 72.5,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 76.3,
+                "Extra virgin olive oil": 3.5,
                 "Lemon juice": 15,
                 "Smoked paprika": 1,
                 "Fine salt": 0.6,
@@ -5966,11 +5984,11 @@
             {
               "p": "recipe-meatballs.html",
               "a": {
-                "93% lean ground turkey": 173,
-                "Whole wheat pasta, dry": 89.6,
+                "93% lean ground turkey": 176.7,
+                "Whole wheat pasta, dry": 87.8,
                 "Tomato sauce": 150,
-                "Parmesan": 22.6,
-                "Extra virgin olive oil": 2.9,
+                "Parmesan": 22.2,
+                "Extra virgin olive oil": 3.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -5980,9 +5998,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 197.9,
-                "Apple": 185.2,
-                "Smooth almond butter": 20.8
+                "Plain nonfat Greek yogurt": 201.4,
+                "Apple": 183.9,
+                "Smooth almond butter": 21.4
               }
             }
           ]
@@ -6008,20 +6026,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 76.9,
-                "Plain nonfat Greek yogurt": 175.1,
-                "Smooth almond butter": 17,
+                "Rolled oats": 76.3,
+                "Plain nonfat Greek yogurt": 175.6,
+                "Smooth almond butter": 17.8,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-meatballs.html",
               "a": {
-                "93% lean ground turkey": 192.1,
-                "Whole wheat pasta, dry": 69.6,
+                "93% lean ground turkey": 193.9,
+                "Whole wheat pasta, dry": 65.4,
                 "Tomato sauce": 150,
-                "Parmesan": 23.5,
-                "Extra virgin olive oil": 3.6,
+                "Parmesan": 23.8,
+                "Extra virgin olive oil": 4.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -6031,11 +6049,11 @@
             {
               "p": "recipe-lemon-wrap.html",
               "a": {
-                "Chicken breast": 211.8,
-                "Whole wheat pita": 73.7,
+                "Chicken breast": 215.7,
+                "Whole wheat pita": 67.8,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 83.2,
-                "Extra virgin olive oil": 3.7,
+                "Plain nonfat Greek yogurt": 83.8,
+                "Extra virgin olive oil": 4.4,
                 "Lemon juice": 15,
                 "Smoked paprika": 1,
                 "Fine salt": 0.6,
@@ -6045,9 +6063,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 211.9,
-                "Apple": 177.3,
-                "Smooth almond butter": 22.4
+                "Plain nonfat Greek yogurt": 214.7,
+                "Apple": 176.3,
+                "Smooth almond butter": 23.3
               }
             }
           ]
@@ -6074,23 +6092,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 151.5,
-                "Whole wheat pita": 82,
+                "Liquid egg whites": 153.6,
+                "Whole wheat pita": 81.9,
                 "Spinach": 40,
-                "Feta": 23.5,
+                "Feta": 23.2,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-lemon-wrap.html",
               "a": {
-                "Chicken breast": 176.8,
-                "Whole wheat pita": 93.2,
+                "Chicken breast": 181.1,
+                "Whole wheat pita": 91,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 72.6,
-                "Extra virgin olive oil": 3.2,
+                "Plain nonfat Greek yogurt": 74.6,
+                "Extra virgin olive oil": 3.8,
                 "Lemon juice": 15,
                 "Smoked paprika": 1,
                 "Fine salt": 0.6,
@@ -6100,11 +6118,11 @@
             {
               "p": "recipe-meatballs.html",
               "a": {
-                "93% lean ground turkey": 177,
-                "Whole wheat pasta, dry": 83.7,
+                "93% lean ground turkey": 178.4,
+                "Whole wheat pasta, dry": 82.2,
                 "Tomato sauce": 150,
-                "Parmesan": 22.9,
-                "Extra virgin olive oil": 3.4,
+                "Parmesan": 22.5,
+                "Extra virgin olive oil": 3.7,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -6114,9 +6132,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 198.2,
-                "Apple": 183.1,
-                "Smooth almond butter": 21.1
+                "Plain nonfat Greek yogurt": 198.9,
+                "Apple": 181.9,
+                "Smooth almond butter": 21.5
               }
             }
           ]
@@ -6143,23 +6161,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 144.4,
+                "Liquid egg whites": 145.5,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 23.2,
-                "Whole grain bread": 82.9,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 22.8,
+                "Whole grain bread": 82.4,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-meatballs.html",
               "a": {
-                "93% lean ground turkey": 173,
-                "Whole wheat pasta, dry": 89.6,
+                "93% lean ground turkey": 176.7,
+                "Whole wheat pasta, dry": 87.8,
                 "Tomato sauce": 150,
-                "Parmesan": 22.6,
-                "Extra virgin olive oil": 2.9,
+                "Parmesan": 22.2,
+                "Extra virgin olive oil": 3.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -6169,11 +6187,11 @@
             {
               "p": "recipe-lemon-wrap.html",
               "a": {
-                "Chicken breast": 169.7,
-                "Whole wheat pita": 102.2,
+                "Chicken breast": 175.5,
+                "Whole wheat pita": 100.2,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 72.5,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 76.3,
+                "Extra virgin olive oil": 3.5,
                 "Lemon juice": 15,
                 "Smoked paprika": 1,
                 "Fine salt": 0.6,
@@ -6183,9 +6201,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 197.9,
-                "Apple": 185.2,
-                "Smooth almond butter": 20.8
+                "Plain nonfat Greek yogurt": 201.4,
+                "Apple": 183.9,
+                "Smooth almond butter": 21.4
               }
             }
           ]
@@ -6211,20 +6229,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 76.9,
-                "Plain nonfat Greek yogurt": 175.1,
-                "Smooth almond butter": 17,
+                "Rolled oats": 76.3,
+                "Plain nonfat Greek yogurt": 175.6,
+                "Smooth almond butter": 17.8,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-lemon-wrap.html",
               "a": {
-                "Chicken breast": 211.8,
-                "Whole wheat pita": 73.7,
+                "Chicken breast": 215.7,
+                "Whole wheat pita": 67.8,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 83.2,
-                "Extra virgin olive oil": 3.7,
+                "Plain nonfat Greek yogurt": 83.8,
+                "Extra virgin olive oil": 4.4,
                 "Lemon juice": 15,
                 "Smoked paprika": 1,
                 "Fine salt": 0.6,
@@ -6234,11 +6252,11 @@
             {
               "p": "recipe-meatballs.html",
               "a": {
-                "93% lean ground turkey": 192.1,
-                "Whole wheat pasta, dry": 69.6,
+                "93% lean ground turkey": 193.9,
+                "Whole wheat pasta, dry": 65.4,
                 "Tomato sauce": 150,
-                "Parmesan": 23.5,
-                "Extra virgin olive oil": 3.6,
+                "Parmesan": 23.8,
+                "Extra virgin olive oil": 4.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -6248,9 +6266,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 211.9,
-                "Apple": 177.3,
-                "Smooth almond butter": 22.4
+                "Plain nonfat Greek yogurt": 214.7,
+                "Apple": 176.3,
+                "Smooth almond butter": 23.3
               }
             }
           ]
@@ -6277,23 +6295,23 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 151.5,
-                "Whole wheat pita": 82,
+                "Liquid egg whites": 153.6,
+                "Whole wheat pita": 81.9,
                 "Spinach": 40,
-                "Feta": 23.5,
+                "Feta": 23.2,
                 "Cherry tomatoes": 80,
-                "Extra virgin olive oil": 1.8,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-meatballs.html",
               "a": {
-                "93% lean ground turkey": 177,
-                "Whole wheat pasta, dry": 83.7,
+                "93% lean ground turkey": 178.4,
+                "Whole wheat pasta, dry": 82.2,
                 "Tomato sauce": 150,
-                "Parmesan": 22.9,
-                "Extra virgin olive oil": 3.4,
+                "Parmesan": 22.5,
+                "Extra virgin olive oil": 3.7,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -6303,11 +6321,11 @@
             {
               "p": "recipe-lemon-wrap.html",
               "a": {
-                "Chicken breast": 176.8,
-                "Whole wheat pita": 93.2,
+                "Chicken breast": 181.1,
+                "Whole wheat pita": 91,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 72.6,
-                "Extra virgin olive oil": 3.2,
+                "Plain nonfat Greek yogurt": 74.6,
+                "Extra virgin olive oil": 3.8,
                 "Lemon juice": 15,
                 "Smoked paprika": 1,
                 "Fine salt": 0.6,
@@ -6317,9 +6335,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 198.2,
-                "Apple": 183.1,
-                "Smooth almond butter": 21.1
+                "Plain nonfat Greek yogurt": 198.9,
+                "Apple": 181.9,
+                "Smooth almond butter": 21.5
               }
             }
           ]
@@ -6346,23 +6364,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 144.4,
+                "Liquid egg whites": 145.5,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 23.2,
-                "Whole grain bread": 82.9,
-                "Extra virgin olive oil": 1.8,
+                "Feta": 22.8,
+                "Whole grain bread": 82.4,
+                "Extra virgin olive oil": 1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-lemon-wrap.html",
               "a": {
-                "Chicken breast": 169.7,
-                "Whole wheat pita": 102.2,
+                "Chicken breast": 175.5,
+                "Whole wheat pita": 100.2,
                 "Tomato": 150,
-                "Plain nonfat Greek yogurt": 72.5,
-                "Extra virgin olive oil": 2.8,
+                "Plain nonfat Greek yogurt": 76.3,
+                "Extra virgin olive oil": 3.5,
                 "Lemon juice": 15,
                 "Smoked paprika": 1,
                 "Fine salt": 0.6,
@@ -6372,11 +6390,11 @@
             {
               "p": "recipe-meatballs.html",
               "a": {
-                "93% lean ground turkey": 173,
-                "Whole wheat pasta, dry": 89.6,
+                "93% lean ground turkey": 176.7,
+                "Whole wheat pasta, dry": 87.8,
                 "Tomato sauce": 150,
-                "Parmesan": 22.6,
-                "Extra virgin olive oil": 2.9,
+                "Parmesan": 22.2,
+                "Extra virgin olive oil": 3.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -6386,9 +6404,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 197.9,
-                "Apple": 185.2,
-                "Smooth almond butter": 20.8
+                "Plain nonfat Greek yogurt": 201.4,
+                "Apple": 183.9,
+                "Smooth almond butter": 21.4
               }
             }
           ]
@@ -6420,23 +6438,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 147.9,
+                "Liquid egg whites": 147.6,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 24.1,
-                "Whole grain bread": 85.6,
-                "Extra virgin olive oil": 2.2,
+                "Feta": 23.8,
+                "Whole grain bread": 85.2,
+                "Extra virgin olive oil": 2.1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-herb-steak.html",
               "a": {
-                "Sirloin steak": 177.2,
-                "Brown rice, dry": 87.3,
+                "Sirloin steak": 177.5,
+                "Brown rice, dry": 84.9,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 86.2,
-                "Extra virgin olive oil": 5.7,
+                "Plain nonfat Greek yogurt": 87.9,
+                "Extra virgin olive oil": 5.6,
                 "Dried parsley": 1,
                 "Garlic": 6,
                 "Lemon juice": 15,
@@ -6447,10 +6465,10 @@
             {
               "p": "recipe-roast-garlic.html",
               "a": {
-                "Chicken breast": 182.8,
-                "Baby potatoes": 281.2,
+                "Chicken breast": 183.9,
+                "Baby potatoes": 278.2,
                 "Broccoli": 150,
-                "Plain nonfat Greek yogurt": 80.6,
+                "Plain nonfat Greek yogurt": 82.7,
                 "Extra virgin olive oil": 5.1,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -6461,9 +6479,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 198.8,
-                "Apple": 186.8,
-                "Smooth almond butter": 22.9
+                "Plain nonfat Greek yogurt": 200.3,
+                "Apple": 186.1,
+                "Smooth almond butter": 23.1
               }
             }
           ]
@@ -6489,20 +6507,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 77.7,
-                "Plain nonfat Greek yogurt": 172.3,
-                "Smooth almond butter": 18.4,
+                "Rolled oats": 77.1,
+                "Plain nonfat Greek yogurt": 170.5,
+                "Smooth almond butter": 19.1,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-roast-garlic.html",
               "a": {
-                "Chicken breast": 212.2,
-                "Baby potatoes": 241.6,
+                "Chicken breast": 211.6,
+                "Baby potatoes": 233.5,
                 "Broccoli": 150,
-                "Plain nonfat Greek yogurt": 83.1,
-                "Extra virgin olive oil": 6,
+                "Plain nonfat Greek yogurt": 80.9,
+                "Extra virgin olive oil": 6.7,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -6512,11 +6530,11 @@
             {
               "p": "recipe-herb-steak.html",
               "a": {
-                "Sirloin steak": 210.7,
-                "Brown rice, dry": 58.3,
+                "Sirloin steak": 211.3,
+                "Brown rice, dry": 52.3,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 83.5,
-                "Extra virgin olive oil": 6.1,
+                "Plain nonfat Greek yogurt": 80.2,
+                "Extra virgin olive oil": 6.8,
                 "Dried parsley": 1,
                 "Garlic": 6,
                 "Lemon juice": 15,
@@ -6527,9 +6545,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 204.2,
-                "Apple": 178.4,
-                "Smooth almond butter": 23.6
+                "Plain nonfat Greek yogurt": 204.4,
+                "Apple": 177.5,
+                "Smooth almond butter": 24.3
               }
             }
           ]
@@ -6556,10 +6574,10 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 149.8,
-                "Whole wheat pita": 83,
+                "Liquid egg whites": 149.4,
+                "Whole wheat pita": 82.8,
                 "Spinach": 40,
-                "Feta": 24.2,
+                "Feta": 24,
                 "Cherry tomatoes": 80,
                 "Extra virgin olive oil": 2.6,
                 "Black pepper": 0.3
@@ -6568,10 +6586,10 @@
             {
               "p": "recipe-herb-steak.html",
               "a": {
-                "Sirloin steak": 183.1,
-                "Brown rice, dry": 78.4,
+                "Sirloin steak": 181.4,
+                "Brown rice, dry": 75.9,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 84.3,
+                "Plain nonfat Greek yogurt": 84.7,
                 "Extra virgin olive oil": 5.9,
                 "Dried parsley": 1,
                 "Garlic": 6,
@@ -6583,11 +6601,11 @@
             {
               "p": "recipe-roast-garlic.html",
               "a": {
-                "Chicken breast": 188.7,
-                "Baby potatoes": 269,
+                "Chicken breast": 187.9,
+                "Baby potatoes": 266,
                 "Broccoli": 150,
-                "Plain nonfat Greek yogurt": 80.6,
-                "Extra virgin olive oil": 5.4,
+                "Plain nonfat Greek yogurt": 81.5,
+                "Extra virgin olive oil": 5.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -6597,8 +6615,8 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 200.7,
-                "Apple": 187.1,
+                "Plain nonfat Greek yogurt": 201.6,
+                "Apple": 186.3,
                 "Smooth almond butter": 23
               }
             }
@@ -6626,22 +6644,22 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 147.9,
+                "Liquid egg whites": 147.6,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 24.1,
-                "Whole grain bread": 85.6,
-                "Extra virgin olive oil": 2.2,
+                "Feta": 23.8,
+                "Whole grain bread": 85.2,
+                "Extra virgin olive oil": 2.1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-roast-garlic.html",
               "a": {
-                "Chicken breast": 182.8,
-                "Baby potatoes": 281.2,
+                "Chicken breast": 183.9,
+                "Baby potatoes": 278.2,
                 "Broccoli": 150,
-                "Plain nonfat Greek yogurt": 80.6,
+                "Plain nonfat Greek yogurt": 82.7,
                 "Extra virgin olive oil": 5.1,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -6652,11 +6670,11 @@
             {
               "p": "recipe-herb-steak.html",
               "a": {
-                "Sirloin steak": 177.2,
-                "Brown rice, dry": 87.3,
+                "Sirloin steak": 177.5,
+                "Brown rice, dry": 84.9,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 86.2,
-                "Extra virgin olive oil": 5.7,
+                "Plain nonfat Greek yogurt": 87.9,
+                "Extra virgin olive oil": 5.6,
                 "Dried parsley": 1,
                 "Garlic": 6,
                 "Lemon juice": 15,
@@ -6667,9 +6685,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 198.8,
-                "Apple": 186.8,
-                "Smooth almond butter": 22.9
+                "Plain nonfat Greek yogurt": 200.3,
+                "Apple": 186.1,
+                "Smooth almond butter": 23.1
               }
             }
           ]
@@ -6695,20 +6713,20 @@
             {
               "p": "w1-oats.html",
               "a": {
-                "Rolled oats": 77.7,
-                "Plain nonfat Greek yogurt": 172.3,
-                "Smooth almond butter": 18.4,
+                "Rolled oats": 77.1,
+                "Plain nonfat Greek yogurt": 170.5,
+                "Smooth almond butter": 19.1,
                 "Strawberries": 150
               }
             },
             {
               "p": "recipe-herb-steak.html",
               "a": {
-                "Sirloin steak": 210.7,
-                "Brown rice, dry": 58.3,
+                "Sirloin steak": 211.3,
+                "Brown rice, dry": 52.3,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 83.5,
-                "Extra virgin olive oil": 6.1,
+                "Plain nonfat Greek yogurt": 80.2,
+                "Extra virgin olive oil": 6.8,
                 "Dried parsley": 1,
                 "Garlic": 6,
                 "Lemon juice": 15,
@@ -6719,11 +6737,11 @@
             {
               "p": "recipe-roast-garlic.html",
               "a": {
-                "Chicken breast": 212.2,
-                "Baby potatoes": 241.6,
+                "Chicken breast": 211.6,
+                "Baby potatoes": 233.5,
                 "Broccoli": 150,
-                "Plain nonfat Greek yogurt": 83.1,
-                "Extra virgin olive oil": 6,
+                "Plain nonfat Greek yogurt": 80.9,
+                "Extra virgin olive oil": 6.7,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -6733,9 +6751,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 204.2,
-                "Apple": 178.4,
-                "Smooth almond butter": 23.6
+                "Plain nonfat Greek yogurt": 204.4,
+                "Apple": 177.5,
+                "Smooth almond butter": 24.3
               }
             }
           ]
@@ -6762,10 +6780,10 @@
               "p": "w1-wrap.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 149.8,
-                "Whole wheat pita": 83,
+                "Liquid egg whites": 149.4,
+                "Whole wheat pita": 82.8,
                 "Spinach": 40,
-                "Feta": 24.2,
+                "Feta": 24,
                 "Cherry tomatoes": 80,
                 "Extra virgin olive oil": 2.6,
                 "Black pepper": 0.3
@@ -6774,11 +6792,11 @@
             {
               "p": "recipe-roast-garlic.html",
               "a": {
-                "Chicken breast": 188.7,
-                "Baby potatoes": 269,
+                "Chicken breast": 187.9,
+                "Baby potatoes": 266,
                 "Broccoli": 150,
-                "Plain nonfat Greek yogurt": 80.6,
-                "Extra virgin olive oil": 5.4,
+                "Plain nonfat Greek yogurt": 81.5,
+                "Extra virgin olive oil": 5.3,
                 "Garlic": 6,
                 "Dried oregano": 1,
                 "Fine salt": 0.6,
@@ -6788,10 +6806,10 @@
             {
               "p": "recipe-herb-steak.html",
               "a": {
-                "Sirloin steak": 183.1,
-                "Brown rice, dry": 78.4,
+                "Sirloin steak": 181.4,
+                "Brown rice, dry": 75.9,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 84.3,
+                "Plain nonfat Greek yogurt": 84.7,
                 "Extra virgin olive oil": 5.9,
                 "Dried parsley": 1,
                 "Garlic": 6,
@@ -6803,8 +6821,8 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 200.7,
-                "Apple": 187.1,
+                "Plain nonfat Greek yogurt": 201.6,
+                "Apple": 186.3,
                 "Smooth almond butter": 23
               }
             }
@@ -6832,23 +6850,23 @@
               "p": "w1-eggs.html",
               "a": {
                 "Eggs": 100,
-                "Liquid egg whites": 147.9,
+                "Liquid egg whites": 147.6,
                 "Spinach": 40,
                 "Cherry tomatoes": 80,
-                "Feta": 24.1,
-                "Whole grain bread": 85.6,
-                "Extra virgin olive oil": 2.2,
+                "Feta": 23.8,
+                "Whole grain bread": 85.2,
+                "Extra virgin olive oil": 2.1,
                 "Black pepper": 0.3
               }
             },
             {
               "p": "recipe-herb-steak.html",
               "a": {
-                "Sirloin steak": 177.2,
-                "Brown rice, dry": 87.3,
+                "Sirloin steak": 177.5,
+                "Brown rice, dry": 84.9,
                 "Cucumber": 150,
-                "Plain nonfat Greek yogurt": 86.2,
-                "Extra virgin olive oil": 5.7,
+                "Plain nonfat Greek yogurt": 87.9,
+                "Extra virgin olive oil": 5.6,
                 "Dried parsley": 1,
                 "Garlic": 6,
                 "Lemon juice": 15,
@@ -6859,10 +6877,10 @@
             {
               "p": "recipe-roast-garlic.html",
               "a": {
-                "Chicken breast": 182.8,
-                "Baby potatoes": 281.2,
+                "Chicken breast": 183.9,
+                "Baby potatoes": 278.2,
                 "Broccoli": 150,
-                "Plain nonfat Greek yogurt": 80.6,
+                "Plain nonfat Greek yogurt": 82.7,
                 "Extra virgin olive oil": 5.1,
                 "Garlic": 6,
                 "Dried oregano": 1,
@@ -6873,9 +6891,9 @@
             {
               "p": "w1-snack.html",
               "a": {
-                "Plain nonfat Greek yogurt": 198.8,
-                "Apple": 186.8,
-                "Smooth almond butter": 22.9
+                "Plain nonfat Greek yogurt": 200.3,
+                "Apple": 186.1,
+                "Smooth almond butter": 23.1
               }
             }
           ]
@@ -7126,7 +7144,7 @@
     },
     "Chickpeas, drained": {
       "cap": 240,
-      "price": 1.96,
+      "price": 2.08,
       "size": "15.5 oz can",
       "url": "https://www.heb.com/product-detail/goya-organics-chick-peas/2090645",
       "pantry": false,
@@ -7270,45 +7288,125 @@
     }
   },
   "images": {
-    "w1-lemon.html": {
-      "u": "https://www.themediterraneandish.com/wp-content/uploads/2020/04/greek-chicken-recipe-8-768x1152.jpg",
-      "s": "https://www.themediterraneandish.com/greek-chicken-recipe/",
-      "credit": "The Mediterranean Dish"
-    },
-    "w1-souvlaki.html": {
-      "s": "https://www.snapcalorie.com/nutrition/greek_rice_bowl_nutrition.html",
-      "u": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/greek_rice_bowl.jpg",
-      "credit": "snapcalorie.com"
+    "w1-eggs.html": {
+      "u": "assets/recipes/w1-eggs.jpg",
+      "local": true
     },
     "w1-oats.html": {
-      "s": "https://www.keepitsimpelle.com/3-race-day-breakfasts-that-i-swear-by/",
-      "u": "https://2.bp.blogspot.com/-oC_ggs_O_YQ/VypefAEjkAI/AAAAAAAAKFU/voXf1P_FFZwwdiKg92kZk73SKTMkoyXMACLcB/s1600/IMG_0316.jpg",
-      "credit": "keepitsimpelle.com"
+      "u": "assets/recipes/w1-oats.jpg",
+      "local": true
     },
-    "recipe-caprese.html": {
-      "s": "https://www.snapcalorie.com/nutrition/chicken_caprese_sandwich_nutrition.html",
-      "u": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/chicken_caprese_sandwich.jpg",
-      "credit": "snapcalorie.com"
+    "w1-lemon.html": {
+      "u": "assets/recipes/w1-lemon.jpg",
+      "local": true
     },
-    "recipe-moroccan.html": {
-      "s": "https://www.snapcalorie.com/recipes/magical_moroccan_chicken_and_chickpeas.html",
-      "u": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/magical_moroccan_chicken_and_chickpeas.jpg",
-      "credit": "snapcalorie.com"
+    "w1-souvlaki.html": {
+      "u": "assets/recipes/w1-souvlaki.jpg",
+      "local": true
     },
-    "recipe-steak-bites.html": {
-      "s": "https://chefmelt.com/",
-      "u": "https://chefmelt.com/assets/images/1783645855711-hero-7l7bdc.png",
-      "credit": "chefmelt.com"
+    "recipe-provencal.html": {
+      "u": "assets/recipes/recipe-provencal.jpg",
+      "local": true
+    },
+    "recipe-beef-skillet.html": {
+      "u": "assets/recipes/recipe-beef-skillet.jpg",
+      "local": true
     },
     "w1-gyro.html": {
-      "s": "https://www.snapcalorie.com/learn/foods/chicken_gyro.html",
-      "u": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/chicken_gyro.jpg",
-      "credit": "snapcalorie.com"
+      "u": "assets/recipes/w1-gyro.jpg",
+      "local": true
     },
     "recipe-meatballs.html": {
-      "s": "https://www.snapcalorie.com/recipes/greek_pasta_with_meatballs_and_feta_cheese.html",
-      "u": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/greek_pasta_with_meatballs_and_feta_cheese.jpg",
-      "credit": "snapcalorie.com"
+      "u": "assets/recipes/recipe-meatballs.jpg",
+      "local": true
+    },
+    "recipe-tuscan.html": {
+      "u": "assets/recipes/recipe-tuscan.jpg",
+      "local": true
+    },
+    "recipe-shawarma.html": {
+      "u": "assets/recipes/recipe-shawarma.jpg",
+      "local": true
+    },
+    "w1-snack.html": {
+      "u": "assets/recipes/w1-snack.jpg",
+      "local": true
+    },
+    "recipe-moroccan.html": {
+      "u": "assets/recipes/recipe-moroccan.jpg",
+      "local": true
+    },
+    "w1-burger.html": {
+      "u": "assets/recipes/w1-burger.jpg",
+      "local": true
+    },
+    "recipe-caprese.html": {
+      "u": "assets/recipes/recipe-caprese.jpg",
+      "local": true
+    },
+    "recipe-dijon.html": {
+      "u": "assets/recipes/recipe-dijon.jpg",
+      "local": true
+    },
+    "recipe-paprika.html": {
+      "u": "assets/recipes/recipe-paprika.jpg",
+      "local": true
+    },
+    "w1-wrap.html": {
+      "u": "assets/recipes/w1-wrap.jpg",
+      "local": true
+    },
+    "recipe-hummus-bowl.html": {
+      "u": "assets/recipes/recipe-hummus-bowl.jpg",
+      "local": true
+    },
+    "recipe-pesto.html": {
+      "u": "assets/recipes/recipe-pesto.jpg",
+      "local": true
+    },
+    "recipe-steak-bites.html": {
+      "u": "assets/recipes/recipe-steak-bites.jpg",
+      "local": true
+    },
+    "recipe-roast-garlic.html": {
+      "u": "assets/recipes/recipe-roast-garlic.jpg",
+      "local": true
+    },
+    "recipe-lemon-wrap.html": {
+      "u": "assets/recipes/recipe-lemon-wrap.jpg",
+      "local": true
+    },
+    "recipe-parmesan.html": {
+      "u": "assets/recipes/recipe-parmesan.jpg",
+      "local": true
+    },
+    "recipe-pasta.html": {
+      "u": "assets/recipes/recipe-pasta.jpg",
+      "local": true
+    },
+    "recipe-steak-kebab.html": {
+      "u": "assets/recipes/recipe-steak-kebab.jpg",
+      "local": true
+    },
+    "w1-drinks.html": {
+      "u": "assets/recipes/w1-drinks.jpg",
+      "local": true
+    },
+    "recipe-herb-steak.html": {
+      "u": "assets/recipes/recipe-herb-steak.jpg",
+      "local": true
+    },
+    "recipe-kebab-wrap.html": {
+      "u": "assets/recipes/recipe-kebab-wrap.jpg",
+      "local": true
+    },
+    "recipe-skewers.html": {
+      "u": "assets/recipes/recipe-skewers.jpg",
+      "local": true
+    },
+    "w1-hummus.html": {
+      "u": "assets/recipes/w1-hummus.jpg",
+      "local": true
     }
   },
   "css": "*{box-sizing:border-box}body{margin:0;background:#f7f4eb;color:#304b37;font:17px/1.6 system-ui}main,header{max-width:1100px;margin:auto;padding:24px}h1,h2,h3{font-family:Georgia;font-weight:400;line-height:1.1}h1{font-size:clamp(40px,7vw,76px);margin:16px 0}h2{font-size:34px}header{display:flex;flex-wrap:wrap;gap:18px;align-items:center}header a{color:inherit;text-decoration:none}header strong{margin-right:auto;letter-spacing:2px;font-size:12px}.hero{background:#304b37;color:#fff9e9;border-radius:24px;padding:clamp(24px,5vw,64px)}small{letter-spacing:2px;text-transform:uppercase}section{margin:32px 0}details,.card{background:#fffdf8;border:1px solid #dedace;border-radius:16px;padding:20px;margin:12px 0}summary{cursor:pointer;font-weight:600}a.button{display:inline-block;background:#304b37;color:white;padding:12px 20px;border-radius:30px;text-decoration:none}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.card img{width:100%;height:220px;object-fit:cover;border-radius:12px}select,input{font:inherit;padding:10px;border:1px solid #aaa;border-radius:8px;background:white;color:#304b37;max-width:100%}.muted{color:#64705f}footer{padding:24px;text-align:center}"

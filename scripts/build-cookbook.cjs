@@ -11,7 +11,7 @@ function portions(paths){
  const adjustment={
  "Chicken breast":[.68,1.8,95],"93% lean ground beef":[.72,1.5,75],"93% lean ground turkey":[.72,1.65,85],"Sirloin steak":[.72,1.5,80],
  "Liquid egg whites":[.7,2.1,95],"Plain nonfat Greek yogurt":[.75,2.4,90],"Whole grain bread":[.65,1.5,35],"Rolled oats":[.55,1.5,30],"Brown rice, dry":[.65,1.8,35],"Whole wheat pasta, dry":[.65,1.6,35],"Baby potatoes":[.65,1.6,100],"Whole wheat pita":[.48,1.5,35],"Apple":[.7,1.6,70],"Chickpeas, drained":[.65,1.6,70],
- "Extra virgin olive oil":[.35,3.5,12],"Smooth almond butter":[.5,2,15],"Butter":[.5,1.4,5],"Feta":[.6,1.55,15],"Parmesan":[.6,1.55,15],"Mozzarella":[.6,1.55,20],"Basil pesto":[.6,1.55,12],"Hummus":[.65,1.6,25]
+ "Extra virgin olive oil":[.2,3.5,12],"Smooth almond butter":[.4,2,15],"Butter":[.5,1.4,5],"Feta":[.6,1.55,15],"Parmesan":[.6,1.55,15],"Mozzarella":[.6,1.55,20],"Basil pesto":[.6,1.55,12],"Hummus":[.45,1.6,25]
  };
  for(const meal of meals)for(const [n,q] of Object.entries(meal.a)){if(adjustment[n]){const [l,h,s]=adjustment[n];slots.push({meal,n,q,l:q*l,h:q*h,penalty:2/s**2});}}
  slots.sort((a,b)=>a.meal.p.localeCompare(b.meal.p)||a.n.localeCompare(b.n));
@@ -87,9 +87,99 @@ if (search) {
     document.querySelector("#empty").hidden = cards.some(card => !card.hidden);
   });
 }
+
+const plan = window.cookbookShopping;
+const market = document.querySelector("[data-market]");
+if (plan && market) {
+  const week = Number(market.dataset.week);
+  const load = key => {
+    try { return JSON.parse(localStorage.getItem(key)) || {}; } catch { return {}; }
+  };
+  const save = (key, value) => {
+    try { localStorage.setItem(key, JSON.stringify(value)); } catch {}
+  };
+  const shakes = load("cookbook-extra-shakes");
+  const inventory = load("cookbook-opening-inventory");
+  const money = value => "$" + value.toFixed(2);
+  const qty = value => Number(value.toFixed(1));
+  const product = plan.shake;
+  const controls = document.createElement("details");
+  controls.innerHTML = '<summary>Set opening pantry inventory</summary><p>Enter what you already have at the start of Week 1. Quantities are saved on this browser and applied across all 12 weeks.</p>';
+  for (const [name, item] of Object.entries(plan.catalog).filter(([, item]) => item.pantry)) {
+    const label = document.createElement("label");
+    const field = document.createElement("input");
+    field.type = "number";
+    field.min = "0";
+    field.step = name === product ? "1" : "0.1";
+    field.value = inventory[name] || 0;
+    label.append(name + (name === product ? " (bottles) " : " (g) "), field);
+    label.style.display = "block";
+    field.addEventListener("change", () => {
+      const entered = Math.max(0, Number(field.value) || 0);
+      inventory[name] = name === product ? Math.floor(entered) : qty(entered);
+      field.value = inventory[name];
+      save("cookbook-opening-inventory", inventory);
+      render();
+    });
+    controls.append(label);
+  }
+  market.querySelector(".controls").before(controls);
+  for (const toggle of document.querySelectorAll("[data-extra-shake]")) {
+    const date = toggle.dataset.extraShake;
+    toggle.checked = !!shakes[date];
+    toggle.addEventListener("change", () => {
+      shakes[date] = toggle.checked;
+      save("cookbook-extra-shakes", shakes);
+      render();
+    });
+  }
+  function render() {
+    const stock = {...inventory};
+    let cumulative = 0;
+    let weekly = 0;
+    let current;
+    for (let i = 0; i < week; i++) {
+      current = new Map();
+      weekly = 0;
+      const extras = plan.days[i].filter(date => shakes[date]).length;
+      for (const row of plan.markets[i]) {
+        const item = plan.catalog[row.n];
+        const need = row.need + (row.n === product ? extras : 0);
+        const own = item.pantry ? Number(stock[row.n]) || 0 : 0;
+        const buy = item.cap ? Math.max(0, Math.ceil((need - own - 1e-7) / item.cap)) : need;
+        const left = item.pantry ? qty(Math.max(0, own + buy * item.cap - need)) : 0;
+        const cost = item.price === null ? 0 : buy * item.price;
+        weekly += cost;
+        if (item.pantry) stock[row.n] = left;
+        current.set(row.n, {need, own, buy, left, cost, item});
+      }
+      cumulative += weekly;
+    }
+    for (const row of market.querySelectorAll("[data-product]")) {
+      const name = row.dataset.product;
+      const {need, own, buy, left, cost, item} = current.get(name);
+      const unit = name === product ? " bottles" : " g";
+      row.querySelector("[data-need]").textContent = qty(need) + unit + " needed";
+      row.querySelector("[data-purchase]").textContent =
+        (item.url ? (buy ? buy + " × " + item.size + " · " + money(item.price) + " each · " + money(cost) : "Use pantry stock") : "Buy separately") +
+        (item.est ? " · estimated yield/weight" : "") +
+        (item.pantry ? " · " + qty(own) + unit + " on hand · " + qty(left) + unit + " carried forward" : "");
+    }
+    market.querySelector("[data-cost]").textContent = "Estimated week " + money(weekly) + " · through Week " + week + " " + money(cumulative);
+    for (const total of document.querySelectorAll("[data-nutrition]")) {
+      const base = JSON.parse(total.dataset.nutrition);
+      const extra = shakes[base[0]] ? [160,30,3,3] : [0,0,0,0];
+      total.textContent = base.slice(1).map((value,i) => (i === 0 ? Math.round(value + extra[i]).toLocaleString("en-US") : qty(value + extra[i])) + [" kcal"," g protein"," g carbs"," g fat"][i]).join(" · ");
+    }
+  }
+  render();
+}
+
 const today = document.querySelector("[data-today]");
 if (today) {
-  const date = new Intl.DateTimeFormat("en-CA", {year:"numeric", month:"2-digit", day:"2-digit"}).format(new Date());
+  const dateParts = new Intl.DateTimeFormat("en-US", {timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());
+  const parts = Object.fromEntries(dateParts.map(part => [part.type,part.value]));
+  const date = [parts.year,parts.month,parts.day].join("-");
   const days = JSON.parse(today.dataset.today);
   const index = days.indexOf(date);
   if (index >= 0) {
@@ -118,7 +208,7 @@ for (const link of document.querySelectorAll("[data-back]")) {
 const photo=(p,rel="",hero=false)=>{
  const im=imgs[p];
  if(!im)return "";
- return '<figure><img src="'+esc(im.u)+'" alt="'+esc("Serving inspiration for "+r[p].n)+'" '+(hero?'':'loading="lazy" ')+'width="650" height="365"><figcaption>Serving inspiration · <a href="'+esc(im.s)+'">'+esc(im.credit)+'</a></figcaption></figure>';
+ return '<figure><img src="'+esc((im.local?rel:"")+im.u)+'" alt="'+esc("Serving inspiration for "+r[p].n)+'" '+(hero?'':'loading="lazy" ')+'width="650" height="365"><figcaption>'+(im.local ? "AI-generated serving illustration" : 'Serving inspiration · <a href="'+esc(im.s)+'">'+esc(im.credit)+'</a>')+'</figcaption></figure>';
 };
 function page(title,body,{schema=null,rel=""}={}){
  const json=schema?'<script type="application/ld+json">'+JSON.stringify(schema).replace(/</g,"\\u003c")+'</script>':"";
@@ -129,15 +219,23 @@ const times={
  "w1-eggs":[5,8],"w1-wrap":[5,8],"w1-oats":[5,8],"w1-lemon":[10,40],"w1-souvlaki":[15,55],"w1-gyro":[10,15],"w1-burger":[12,35],"w1-snack":[5,0],"w1-hummus":[5,2],"w1-drinks":[5,0],
  "recipe-caprese":[10,20],"recipe-tuscan":[12,55],"recipe-shawarma":[12,55],"recipe-steak-bites":[12,55],"recipe-paprika":[12,55],"recipe-parmesan":[12,40],"recipe-moroccan":[12,20],"recipe-beef-skillet":[12,55],"recipe-kebab-wrap":[10,15],"recipe-skewers":[15,38],"recipe-pesto":[10,20],"recipe-pasta":[10,22],"recipe-dijon":[10,20],"recipe-provencal":[10,42],"recipe-hummus-bowl":[10,55],"recipe-steak-kebab":[12,45],"recipe-lemon-wrap":[10,20],"recipe-meatballs":[12,22],"recipe-herb-steak":[12,55],"recipe-roast-garlic":[12,42]
 };
+const storageSource="https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts";
+function storage(path) {
+  if (path === "w1-drinks.html") return "Brew the coffee ahead and chill it in a covered container. Keep the unopened shake according to its label. Mix immediately before serving and refrigerate any opened shake according to its label.";
+  const cold = /snack|hummus\.html/.test(path);
+  return "For meal prep, store sauces and fresh toppings separately. Refrigerate perishables at 40°F (4°C) or below within 2 hours, or within 1 hour above 90°F (32°C). Use cooked leftovers within 3–4 days. " +
+    (cold ? "Keep cut produce and yogurt refrigerated. Assemble this snack just before eating." :
+    "Freeze cooked portions you will not eat within that window. Leave fresh greens and yogurt sauces out of the freezer. Thaw in the refrigerator and heat cooked leftovers to 165°F (74°C) before adding fresh toppings.");
+}
 const rawHint='Weigh meat raw, eggs without shells, chickpeas drained, and grains and pasta dry. Weigh fruits and vegetables after trimming.';
 function recipe(path,a,output=path,week=null){
  const {n,s}=r[path];const rel=output.includes("/")?"../":"";
  const m=macros(a), b=a["H-E-B 30g Protein Nutritional Shake, Vanilla"]||0;
  const [prep,cook]=times[path.replace(".html","")];
  const schema={"@context":"https://schema.org","@type":"Recipe",name:n,url:origin+output,description:n+", one measured serving from Deonte’s Mediterranean Kitchen.",author:{"@type":"Organization",name:"Deonte’s Mediterranean Kitchen"},recipeYield:"1 serving",recipeCuisine:"Mediterranean",prepTime:"PT"+prep+"M",cookTime:"PT"+cook+"M",totalTime:"PT"+(prep+cook)+"M",recipeIngredient:list(a),recipeInstructions:s.map((step,i)=>({"@type":"HowToStep",position:i+1,text:step})),nutrition:{"@type":"NutritionInformation",calories:Math.round(kcal(m,b))+" calories",proteinContent:fmt(m[0])+" g",carbohydrateContent:fmt(m[1])+" g",fatContent:fmt(m[2])+" g"}};
- if(imgs[path])schema.image=[imgs[path].u];
+ if(imgs[path])schema.image=[imgs[path].local ? origin+imgs[path].u : imgs[path].u];
  const link=week?"week"+week+".html":"recipe-library.html";
- return page(n,'<main>'+nav(rel,link,'<a href="'+rel+'recipe-library.html">Recipe library</a>')+'<h1>'+esc(n)+'</h1><p>1 serving · '+(prep+cook)+' min · '+esc(line(m,b))+'</p>'+photo(path,rel,true)+'<section class="card"><h2>Ingredients</h2><p class="muted">'+rawHint+'</p><ul>'+list(a).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></section><section class="card"><h2>Cooking instructions</h2><ol class="steps">'+s.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ol></section>'+(b?'<p>Optional second bottle: +160 kcal · 30 g protein · 3 g carbs · 3 g fat.</p>':'<p class="muted">Use a food thermometer for meat and egg dishes. <a href="'+safety+'">Safe cooking temperatures</a>.</p>')+'</main>',{schema,rel});
+ return page(n,'<main>'+nav(rel,link,'<a href="'+rel+'recipe-library.html">Recipe library</a>')+'<h1>'+esc(n)+'</h1><p>1 serving · '+prep+' min prep · '+cook+' min cook · '+(prep+cook)+' min total · '+esc(line(m,b))+'</p>'+photo(path,rel,true)+'<section class="card"><h2>Ingredients</h2><p class="muted">'+rawHint+'</p><ul>'+list(a).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></section><section class="card"><h2>Cooking instructions</h2><ol class="steps">'+s.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ol></section><section class="card"><h2>Meal prep and storage</h2><p>'+esc(storage(path))+'</p><a href="'+storageSource+'">Food storage guidance</a></section>'+(b?'<p>Optional second bottle: +160 kcal · 30 g protein · 3 g carbs · 3 g fat.</p>':'<p class="muted">Use a food thermometer for meat and egg dishes. <a href="'+safety+'">Safe cooking temperatures</a>.</p>')+'</main>',{schema,rel});
 }
 for(const p of Object.keys(r))files[p]=recipe(p,r[p].a);
 files["lemon-chicken.html"]=recipe("w1-lemon.html",r["w1-lemon.html"].a,"lemon-chicken.html");
@@ -159,10 +257,10 @@ function marketRows(ingredients,week){
    rows.push({n,need,own,buy,left,subtotal:c.price===null?null:buy*c.price});
  }
  marketByWeek.push(rows);
- return '<section class="card" id="market" data-market><h2>Weekly H-E-B grocery checklist</h2><p><strong>Estimated subtotal '+currency(subtotal)+'</strong> for priced items. Online H-E-B prices and package sizes checked December 15, 2026. The displayed store was generally Victoria H-E-B plus! Check your selected store for price and stock.</p><p>Pantry quantities assume you start Week 1 with an empty pantry and keep unused dry goods and shelf-stable staples. “On hand” is the planned amount at the start of each week. Unopened shelf-stable shakes carry forward. Fresh items are budgeted weekly. Approximate yields and variable-weight packs can affect quantities.</p><div class="controls"><span data-status aria-live="polite"></span><button type="button" data-reset>Reset Week '+week+' checklist</button></div>'+rows.map(({n,need,own,buy,left,subtotal})=>{
+ return '<section class="card" id="market" data-market data-week="'+week+'"><h2>Weekly H-E-B grocery checklist</h2><p><strong data-cost>Estimated subtotal '+currency(subtotal)+'</strong> for priced items. Online H-E-B prices and package sizes checked December 15, 2026. The displayed store was generally Victoria H-E-B plus! Prices are reference estimates. Check Tech Ridge H-E-B in Austin for local price and stock.</p><p>Pantry quantities assume you start Week 1 with an empty pantry and keep unused dry goods and shelf-stable staples. “On hand” is the planned amount at the start of each week. Unopened shelf-stable shakes carry forward. Fresh items are budgeted weekly. Edited quantities represent stock on hand before the plan starts. Approximate yields and variable-weight packs can affect quantities.</p><div class="controls"><span data-status aria-live="polite"></span><button type="button" data-reset>Reset Week '+week+' checklist</button></div>'+rows.map(({n,need,own,buy,left,subtotal})=>{
   const c=catalog[n];
   const buyText=c.url?(buy?buy+' × '+c.size+' · '+currency(c.price)+' each · '+currency(subtotal):'Use pantry stock'):'Buy '+grams(n,buy)+' separately · no matching H-E-B SKU verified';
-  return '<div class="market-row"><label><input type="checkbox" data-key="'+esc("med-kitchen:"+week+":"+n)+'"><span><strong>'+esc(n)+'</strong> · '+esc(grams(n,need))+' needed</span></label><p class="market-meta">'+esc(buyText)+(c.est?' · estimated yield/weight':'')+(c.pantry?' · '+esc(grams(n,own))+' on hand · '+esc(grams(n,left))+' carried forward':'')+(c.url?' · <a href="'+esc(c.url)+'">H-E-B product</a>':'')+'</p></div>';
+  return '<div class="market-row" data-product="'+esc(n)+'"><label><input type="checkbox" data-key="'+esc("med-kitchen:"+week+":"+n)+'"><span><strong>'+esc(n)+'</strong> · <span data-need>'+esc(grams(n,need))+' needed</span></span></label><p class="market-meta"><span data-purchase>'+esc(buyText)+(c.est?' · estimated yield/weight':'')+(c.pantry?' · '+esc(grams(n,own))+' on hand · '+esc(grams(n,left))+' carried forward':'')+'</span>'+(c.url?' · <a href="'+esc(c.url)+'">H-E-B product</a>':'')+'</p></div>';
  }).join("")+'<p class="muted">Seven bottles cover the morning coffees. Optional shakes are extra. If you drink any from the same pack, subtract them from the planned carryover.</p></section>';
 }
 const options=weeks.map((_,i)=>'<option value="'+(i+1)+'">Week '+(i+1)+'</option>').join("");
@@ -188,9 +286,9 @@ for(const [wi,w] of weeks.entries()){
   });
   const m=total(d.meals);
   baseData.push({week,date:d.date,meals,macros:m});
-  return '<details id="day-'+(di+1)+'"><summary>'+esc(d.label)+'<br><small>'+esc(line(m,1))+'</small></summary>'+meals.map(({type,p,path,a})=>'<article class="card"><h3>'+type+' · '+esc(r[p].n)+'</h3><p>'+esc(line(macros(a),a["H-E-B 30g Protein Nutritional Shake, Vanilla"]||0))+'</p><ul>'+list(a).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul><a href="'+path+'">Open recipe and steps</a></article>').join("")+'<p><strong>Optional second H-E-B shake</strong> · adds 160 kcal, 30 g protein, 3 g carbs and 3 g fat.</p></details>';
+  return '<details id="day-'+(di+1)+'"><summary>'+esc(d.label)+'<br><small data-nutrition="'+esc(JSON.stringify([d.date,kcal(m,1),...m]))+'">'+esc(line(m,1))+'</small></summary>'+meals.map(({type,p,path,a})=>'<article class="card"><h3>'+type+' · '+esc(r[p].n)+'</h3><p>'+esc(line(macros(a),a["H-E-B 30g Protein Nutritional Shake, Vanilla"]||0))+'</p><ul>'+list(a).map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul><a href="'+path+'">Open recipe and steps</a></article>').join("")+'<p><label><input type="checkbox" data-extra-shake="'+d.date+'"> Optional second H-E-B shake</label> · adds 160 kcal, 30 g protein, 3 g carbs and 3 g fat.</p></details>';
  }).join("\n");
- files["week"+week+".html"]=page(w.name,'<main>'+nav("","index.html#calendar",'<a href="#market">Market</a>'+(week>1?'<a href="week'+(week-1)+'.html">Previous week</a>':'')+(week<12?'<a href="week'+(week+1)+'.html">Next week</a>':''))+'<h1>'+esc(w.name)+'</h1><p>'+esc(dates(w))+'</p><p>Daily targets: 2,400 kcal · 215 g protein · 228 g carbs · 70 g fat. The morning H-E-B vanilla shake is included. The second bottle is optional and shown separately.</p><p class="muted">Nutrition is estimated from the ingredient weights. Calories use 4/4/9 for foods and 160 kcal per H-E-B vanilla shake. Individual product labels and cooking losses can vary.</p>'+menu+marketRows(ingredients,week)+'</main>');
+ files["week"+week+".html"]=page(w.name,'<main>'+nav("","index.html#calendar",'<a href="#market">Market</a>'+(week>1?'<a href="week'+(week-1)+'.html">Previous week</a>':'')+(week<12?'<a href="week'+(week+1)+'.html">Next week</a>':''))+'<h1>'+esc(w.name)+'</h1><p>'+esc(dates(w))+'</p><p>Daily targets: 2,400 kcal · 215 g protein · 228 g carbs · 70 g fat. The morning H-E-B vanilla shake is included. The second bottle is optional and shown separately.</p><p class="muted">Nutrition estimates use the listed ingredient weights and verified labels where available. Calories use 4/4/9 for foods and 160 kcal per H-E-B vanilla shake. Individual product labels and cooking losses can vary.</p>'+menu+marketRows(ingredients,week)+'<script src="shopping-data.js"></script></main>');
 }
 const recipeCards=Object.entries(r).map(([p,{n}])=>'<article class="card" data-recipe="'+esc(n)+'">'+photo(p)+'<h3>'+esc(n)+'</h3><a class="button" href="'+p+'">View recipe</a></article>').join("\n");
 const searchbox='<label>Search recipes <input id="search" type="search" placeholder="Chicken, steak, breakfast…"></label>';
@@ -198,6 +296,7 @@ files["recipe-library.html"]=page("Recipe library",'<main>'+nav("","index.html#r
 files["groceries.html"]=page("Weekly market",'<main>'+nav("","index.html#market")+'<h1>Your weekly groceries</h1><p>Open a weekly checklist for the measured ingredients, estimated package counts, pantry carryover and H-E-B product links.</p>'+picker("#market")+'</main>');
 const calendar=weeks.map((w,i)=>'<details><summary>'+esc(w.name.replace(" kitchen",""))+' · '+esc(dates(w))+'</summary><div class="controls"><a class="button" href="week'+(i+1)+'.html">Open weekly menu</a><a href="week'+(i+1)+'.html#market">Grocery checklist</a></div></details>').join("\n");
 files["index.html"]=page("Deonte’s Mediterranean Kitchen",'<header><strong>DEONTE\'S KITCHEN</strong><a href="#today">Today</a><a href="#calendar">Calendar</a><a href="#recipes">Recipes</a><a href="#market">Market</a></header><main><div class="hero"><small>THE 12-WEEK COLLECTION · DEC 21 — MAR 14</small><h1>Deonte\'s<br>Mediterranean Kitchen</h1><p>Good food. Bold flavors. Your own kitchen.</p></div><figure class="card"><img src="assets/mediterranean-table.jpg" width="1050" height="700" alt="Lemon chicken with potatoes, a souvlaki rice bowl and a caprese sandwich"><figcaption>Mediterranean table · generated serving inspiration</figcaption></figure><section id="today"><h2>Daily menu</h2><div class="card"><p>Daily targets: 2,400 calories · 215 g protein · 228 g carbs · 70 g fat.</p><a class="button" data-today="'+esc(JSON.stringify(baseData.map(d=>d.date)))+'" href="week1.html#day-1">Start with Week 1</a></div></section><section id="calendar"><h2>Explore your weeks</h2>'+calendar+'</section><section id="recipes"><h2>Recipe library</h2>'+searchbox+'<div class="grid">'+recipeCards+'</div><p id="empty" hidden>No recipes match your search.</p></section><section id="market"><h2>The weekly market</h2><div class="card">'+picker("#market")+'</div></section></main>');
+files["shopping-data.js"]="window.cookbookShopping = "+JSON.stringify({catalog,markets:marketByWeek,days:weeks.map(w=>w.days.map(d=>d.date)),shake:"H-E-B 30g Protein Nutritional Shake, Vanilla"})+";\n";
 files["meal-plan.json"]=JSON.stringify({targets:{calories:2400,protein:215,carbohydrate:228,fat:70},units:["g protein","g carbohydrates","g fat"],items,catalog,days:baseData,markets:marketByWeek},null,1)+"\n";
 
 const check = process.argv.includes("--check");
